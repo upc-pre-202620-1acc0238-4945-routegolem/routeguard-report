@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <img src="resources/cover/upc-logo.png" width="150" alt="Logo de la UPC">
   <br><br>
   <strong>UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS</strong>
@@ -9,7 +9,7 @@
   <br>
   NRC: <strong>4945</strong>
   <br><br>
-  <strong>Informe de TB1</strong>
+  <strong>Informe de TB2</strong>
   <br><br>
   Docente:<br>
   <strong>Jorge Luis Mayta Guillermo</strong>
@@ -26,7 +26,7 @@
   u202411627 - Pareja Calloapaza, Marcelo Fausto<br>
   u202415551 - Ramirez Ruíz, Nickolas<br>
   <br><br>
-  <strong>Periodo 2026-02</strong><br>
+  <strong>Periodo 2026-20 (Ciclo 2026-02)</strong><br>
   <strong>Noviembre 2026</strong>
 </div>
 
@@ -169,27 +169,27 @@ Como se detalla en la **Tabla 1**, a continuación se presentan las versiones de
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.1</strong></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">24/10/2026</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">14/10/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Planificación del Sprint 2: definición de Sprint Backlog, historias de usuario US-01, US-06, US-07, US-08 para padres y US-04, US-05, US-09, US-10 para conductores. Inicialización y estructura Clean BLoC de la app Flutter multiplataforma (routeguard-cross-app).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Planificación del Sprint 2 (Sprint Planning 2): definición de Sprint Backlog 2 alineado al Product Backlog (US-08, US-07, US-13, TS-05 para padres/suscripciones y US-04, US-05, US-10, US-06 [parcial], SS-02). Inicialización y estructura base de la app Flutter multiplataforma (routeguard-cross-app).</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.2</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">28/10/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Mathias De La Cruz</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Integración de pasarela de pagos con Stripe SDK en el backend C# .NET y endpoint de Intención de Pago (/api/v1/subscriptions/payment-intent) para cobro automatizado de suscripciones.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Documentación e integración en el alcance de Sprint 2 del servicio Stripe SDK en backend C# .NET (commit <code>2785b76</code> del 12/10/2026) y endpoint de Intención de Pago (/api/v1/subscriptions/payment-intent, TS-05).</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.3</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">02/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Implementación de la heurística de ayuda y documentación (Nielsen #10) en la app Android nativa: diseño y vinculación del asistente Poké Boy en cabina para guía paso a paso y feedback visual.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Implementación de la heurística de ayuda y documentación (Nielsen #10) en la app Android nativa: diseño y vinculación del asistente Poké Boy en cabina para guía paso a paso y resolución de hallazgos #1, #2, #4 y #15.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.4</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">04/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Jhony Manuel Francia</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Soporte de internacionalización integral (i18n) en backend (RequestLocalization español/inglés y recursos .resx) y configuración multilingüe en la app móvil.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Soporte de internacionalización integral (i18n) en backend (RequestLocalization español/inglés y recursos .resx, commit <code>aa92fce</code>) y configuración multilingüe inicial en la app móvil.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.5</strong></td>
@@ -201,31 +201,31 @@ Como se detalla en la **Tabla 1**, a continuación se presentan las versiones de
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.6</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">09/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Mathias De La Cruz</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Implementación de resiliencia en notificaciones push con Firebase Admin SDK y manejo desacoplado de credenciales para despliegues en contenedores Docker y servicios cloud en Render.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Despliegue y verificación del backend ASP.NET Core 10 en Render Cloud conectado a PostgreSQL gestionado en Aiven, con credenciales desacopladas de Firebase Admin SDK.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.7</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">10/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Desarrollo de la app Flutter multiplataforma: arquitectura Clean BLoC, consumo de API REST en producción, seguimiento GPS en vivo con flutter_map y conmutación dinámica de roles.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Desarrollo de la app Flutter multiplataforma: consumo de API REST en producción, seguimiento GPS en vivo con flutter_map y vista de conductor/apoderado.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.8</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">11/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Jhony Manuel Francia</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Diseño del protocolo de entrevistas de validación (Sección 4.3.1), estructuración de guiones de moderación minuto a minuto para padres y conductores, y elaboración de la matriz de tareas y métricas SEQ / SUS.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Diseño del protocolo de entrevistas de validación (Sección 4.3.1), estructuración de guiones de moderación para padres y conductores, y definición de métricas TCR, SEQ y SUS.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>2.9</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">12/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Nickolas Ramirez</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Despliegue y distribución del APK Android nativo v1.0 (1) en Firebase App Distribution (android:pe.edu.upc.routeguard), registro de verificadores del equipo e incorporación de evidencia de release en el informe.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Publicación del APK Android nativo v1.0 (1) en Firebase App Distribution (android:pe.edu.upc.routeguard), registro de pruebas de validación Flutter/QA (commit <code>70d5a2c</code>) y ejecución de la sesión V-05 (12/11/2026).</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>3.0</strong></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">12/11/2026</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">13/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja &amp; Mathias De La Cruz</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Ejecución y registro de entrevistas sincrónicas de validación con conductores y padres de familia (grabaciones y verbatims), consolidación de métricas de usabilidad (TCR 100%, SUS 86.25/100), documentación de videos de entrega y cierre oficial del Hito AV2 (Sprint 2).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Corte oficial del Hito AV2 (Sprint 2): ejecución de entrevistas sincrónicas V-01 a V-04 (13/11/2026), consolidación de métricas de usabilidad (TCR global 100%, TCR sin ayuda 91.3 %, SEQ padres 6.93/7.0 y conductores 6.78/7.0), documentación audiovisual y registro de pendientes hacia el Sprint 3.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>3.1</strong></td>
@@ -237,17 +237,23 @@ Como se detalla en la **Tabla 1**, a continuación se presentan las versiones de
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>3.2</strong></td>
       <td style="padding: 10px; border: 1px solid #ddd;">26/11/2026</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Implementación y verificación de 10 historias de usuario adicionales (US-09, US-12, US-14, US-15, US-17, US-18, US-19, US-21, US-23 y US-29) en Android Native y Flutter, ampliación de suites de pruebas (25 pruebas en Android Native y 50 en Flutter), actualización de capturas de ejecución en emulador y sincronización de la sección 4.2.3.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Implementación y verificación de 10 historias de usuario adicionales (US-09, US-12, US-14, US-15, US-17, US-18, US-19, US-21, US-23 y US-29) en Android Native y Flutter, ampliación de suites de pruebas (27 pruebas en Android Native y 53 en Flutter), actualización de capturas de ejecución en emulador y sincronización de la sección 4.2.3.</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>3.3</strong></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">30/11/2026</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Subsanación integral de observaciones de AV2 y auditoría completa del Sprint 3 para la entrega final TB2: carátula oficial de TB2, conciliación cronológica hasta el 30/11/2026, trazabilidad exacta de códigos US y Story Points en Sprint 2 (38/43 SP) y Sprint 3 (58 SP, 18 US del Product Backlog), unificación de conteos de pruebas (26 .NET, 27 Native, 53 Flutter), transparencia de métricas SUS/SEQ/TCR, evidencias vivas de Render + Aiven, sustitución de DOIs verificados en Crossref y renumeración correlativa de figuras y tablas.</td>
     </tr>
   </tbody>
 </table>
-<p style="margin-top: 10px;"><em>Nota: Historial detallado de las modificaciones realizadas en el informe, indicando fecha, autor y descripción de cada versión.</em></p>
+<p style="margin-top: 10px;"><em>Nota: Historial detallado de las modificaciones realizadas en el informe. Corte del Hito AV2: 13/11/2026. Corte de cierre Hito TB2 y correcciones AV2: 30/11/2026.</em></p>
 
 <div style="page-break-after: always;"></div>
 
 ## Project Report Collaboration Insights
 
-El equipo ha utilizado un flujo de trabajo en github: https://github.com/upc-pre-202620-1acc0238-2620-routegolem/routeguard-report/tree/develop
+El equipo ha utilizado un flujo de trabajo en GitHub bajo el período académico **2026-20** (NRC **4945**): https://github.com/upc-pre-202620-1acc0238-4945-routegolem/routeguard-report/tree/develop
 
 AV1:
 
@@ -495,13 +501,17 @@ AV2:
         - [OBSERVACIONES POSITIVAS](#observaciones-positivas)
         - [PRÓXIMOS PASOS SUGERIDOS](#próximos-pasos-sugeridos)
 - [Conclusiones](#conclusiones)
-    - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+    - [Conclusiones por Hito y Recomendaciones](#conclusiones-por-hito-y-recomendaciones)
+    - [Videos de Entrega Oficiales](#videos-de-entrega-oficiales)
     - [Video App Validation](#video-app-validation)
     - [Video About the product](#video-about-the-product)
     - [Video About the team](#video-about-the-team)
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
+    - [Anexo A: Videos de Exposiciones y Validación (Hito AV2)](#anexo-a-videos-de-exposiciones-y-validación-hito-av2)
+    - [Anexo B: Instrumento Estandarizado de Evaluación de Usabilidad (SUS y SEQ)](#anexo-b-instrumento-estandarizado-de-evaluación-de-usabilidad-sus-y-seq)
+    - [Anexo C: Reporte de Desempeño de los Participantes (Hito AV2)](#anexo-c-reporte-de-desempeño-de-los-participantes-hito-av2)
 
 <div style="page-break-after: always;"></div>
 
@@ -703,7 +713,7 @@ Para delimitar y entender a fondo el contexto del transporte escolar privado y s
 La problemática afecta principalmente a tres actores. En primer lugar, los **padres de familia**, quienes experimentan ansiedad constante al delegar el traslado de sus hijos a terceros sin visibilidad del trayecto. En segundo lugar, los **conductores escolares**, quienes sufren de sobrecarga operativa al intentar comunicarse mientras conducen. Finalmente, los **administradores de flotas**, que carecen de herramientas centralizadas para gestionar sus rutas y asistencias.
 
 * **What (¿Cuál es el problema?):** 
-La coordinación del transporte escolar privado se realiza de manera predominantemente informal. El uso de llamadas telefónicas y grupos de mensajería impide tener trazabilidad y un registro histórico confiable. Según estudios sobre movilidad urbana, la falta de plataformas integradas en el transporte escolar de países en vías de desarrollo incrementa la ineficiencia logística y la percepción de inseguridad (García et al., 2024).
+La coordinación del transporte escolar privado se realiza de manera predominantemente informal. El uso de llamadas telefónicas y grupos de mensajería impide tener trazabilidad y un registro histórico confiable. Estudios recientes sobre el *School Bus Routing Problem* (SBRP) y accesibilidad escolar demuestran que la planificación y seguimiento estructurado de rutas y horarios impacta directamente en la eficiencia logística y cobertura estudiantil (Feng et al., 2023; Wang et al., 2025).
 
 * **Where (¿Dónde ocurre?):** 
 El problema se concentra en zonas urbanas con alta densidad poblacional y tráfico vehicular pesado, como Lima Metropolitana, donde las distancias entre los hogares y los centros educativos obligan a depender de servicios de movilidad privada externa al colegio.
@@ -712,7 +722,7 @@ El problema se concentra en zonas urbanas con alta densidad poblacional y tráfi
 Se manifiesta de forma diaria y crítica durante los horarios pico escolares: en el recojo matutino (6:00 a.m. - 8:00 a.m.) y en el retorno vespertino (1:30 p.m. - 4:00 p.m.). Es en estas ventanas donde la falta de información genera mayor desesperación en los padres.
 
 * **Why (¿Por qué es un problema?):** 
-Porque la falta de digitalización genera vulnerabilidad para el menor y promueve la conducción temeraria. Estudios de seguridad vial demuestran que la interacción con dispositivos móviles para enviar mensajes de texto o reportar estados durante la conducción multiplica por cuatro el riesgo de accidentes de tránsito (Smith & Johnson, 2025). Además, resulta en una desorganización logística que frena el crecimiento de las pequeñas empresas de transporte.
+Porque la falta de digitalización genera vulnerabilidad para el menor y fomenta el uso manual del teléfono al volante. Investigaciones epidemiológicas y de conducción naturalista han demostrado que la interacción con teléfonos móviles durante la conducción multiplica aproximadamente por cuatro el riesgo relativo de colisión vehicular (Redelmeier & Tibshirani, 1997) e incrementa significativamente la ocurrencia de incidentes críticos por distracción (Dingus et al., 2016). Además, resulta en una desorganización logística que frena el crecimiento de las pequeñas empresas de transporte.
 
 * **How (¿Cómo se manifiesta?):** 
 Se evidencia a través del caos comunicacional: padres llamando insistentemente a los conductores, conductores olvidando registrar asistencias por el apuro, demoras no reportadas por tráfico, y una total desconexión entre la operación física del vehículo y la información que recibe la familia.
@@ -727,7 +737,7 @@ Para el modelado de nuestra propuesta de valor y la mitigación de riesgos de de
 #### 1.2.2.1. Lean UX Problem Statements
 En el marco de Lean UX, las declaraciones de problemas de negocio reemplazan a los requisitos tradicionales, ya que exigen explícitamente que se lleve a cabo un trabajo de descubrimiento del producto (Gothelf & Seiden, 2021, p. 68). Siguiendo la plantilla oficial para nuevas iniciativas (Gothelf & Seiden, 2021, p. 71), definimos el problema de nuestra startup de la siguiente manera:
 
-El estado actual del **[transporte escolar privado]** se ha enfocado principalmente en **[la coordinación operativa y comunicación a través de métodos manuales e informales (llamadas telefónicas y grupos de WhatsApp), lo que genera puntos de dolor críticos: una constante ansiedad en los padres por desconocer el paradero exacto del vehículo y un alto nivel de distracción y sobrecarga laboral para el conductor al intentar reportar su avance mientras maneja]**, factores que multiplican el riesgo de siniestros viales (Smith & Johnson, 2025).
+El estado actual del **[transporte escolar privado]** se ha enfocado principalmente en **[la coordinación operativa y comunicación a través de métodos manuales e informales (llamadas telefónicas y grupos de WhatsApp), lo que genera puntos de dolor críticos: una constante ansiedad en los padres por desconocer el paradero exacto del vehículo y un alto nivel de distracción y sobrecarga laboral para el conductor al intentar reportar su avance mientras maneja]**, factores que multiplican el riesgo de siniestros viales (Redelmeier & Tibshirani, 1997; Dingus et al., 2016).
 
 Lo que los productos y servicios existentes no logran abordar es **[la falta de una plataforma integral que digitalice y profesionalice la gestión de las flotas escolares ya existentes, sin intentar convertirse en un marketplace de contratación]**.
 
@@ -741,7 +751,7 @@ Sabremos que hemos tenido éxito cuando veamos **[que el 80% de los conductores 
 En el desarrollo de software, rara vez se cuenta con certezas absolutas. Por ello, Gothelf y Seiden (2021) recomiendan reconocer que la mayoría de los requisitos son simplemente "supuestos expresados con autoridad" (p. 61). A partir del análisis del problema, declaramos y priorizamos los siguientes supuestos que guiarán la validación de RouteGuard:
 
 **1. Business Assumptions:**
-* Creemos que los administradores de flotas y conductores independientes están dispuestos a pagar planes de suscripción (Básico, Intermedio, Completo) por una plataforma SaaS que modernice su logística y les brinde una ventaja competitiva en el mercado urbano (García et al., 2024).
+* Creemos que los administradores de flotas y conductores independientes están dispuestos a pagar planes de suscripción (Básico, Intermedio, Completo) por una plataforma SaaS que modernice la planificación y seguimiento de sus rutas escolares (Feng et al., 2023; Wang et al., 2025).
 * Creemos que RouteGuard no debe involucrarse en las transacciones de pago entre padres y transportistas, sino mantenerse puramente como una herramienta tecnológica de gestión, seguridad y monitoreo.
 
 **2. Business Outcome Assumptions:**
@@ -749,7 +759,7 @@ En el desarrollo de software, rara vez se cuenta con certezas absolutas. Por ell
 
 **3. User Assumptions:**
 * Creemos que el "Conductor" operará la aplicación en entornos de baja conectividad a internet, por lo que el modo offline con sincronización en diferido es un requisito crítico.
-* Creemos que el "Padre de familia" prefiere una experiencia de usuario pasiva basada en alertas automáticas (Geofencing) en lugar de mantener la pantalla de su dispositivo encendida monitoreando un mapa todo el trayecto (Chen & Davis, 2025).
+* Creemos que el "Padre de familia" prefiere una experiencia de usuario pasiva basada en notificaciones automáticas de ubicación y geofencing, en concordancia con las arquitecturas móviles de seguimiento escolar y control parental descritas en la literatura técnica (Kumar & M., 2018; Raj & Sankar, 2017).
 
 **4. User Outcome and Benefit Assumptions:**
 * Creemos que los padres de familia obtendrán **paz mental total** mediante la transparencia automatizada del servicio.
@@ -1314,13 +1324,13 @@ Para empatizar con nuestros usuarios y comprender a profundidad sus necesidades,
 
 #### A. Segmento 1: El Transportista (Conductor)
 
-El primer arquetipo representa a nuestro segmento operativo. Carlos ilustra al conductor tradicional que maneja un alto nivel de estrés debido al tráfico y a las constantes interrupciones por parte de los padres de familia. Su nivel tecnológico es intermedio, lo que nos indica que la interfaz móvil que utilice debe ser altamente intuitiva, con botones grandes y requerir la menor interacción manual posible (idealmente de 1 solo toque) para evitar distracciones al volante y reducir su carga cognitiva (Kumar & Lee, 2024).
+El primer arquetipo representa a nuestro segmento operativo. Carlos ilustra al conductor tradicional que maneja un alto nivel de estrés debido al tráfico y a las constantes interrupciones por parte de los padres de familia. Su nivel tecnológico es intermedio, lo que nos indica que la interfaz móvil que utilice debe aplicar criterios ergonómicos claros, con botones amplios y mínima interacción manual para evitar distracciones al volante y reducir su carga cognitiva (Alexandra et al., 2026).
 
 ![User Persona - Carlos Mendoza, Conductor](resources/chapter-2/user-personas/carlos-el-tio-mendoza.png)
 
 #### B. Segmento 2: El Padre de Familia
 
-El segundo arquetipo representa a nuestro cliente final. Valeria ilustra a la madre profesional moderna, cuyo principal dolor es la incertidumbre y la falta de tiempo. Al tener un alto nivel de dominio tecnológico, espera que la tecnología trabaje para ella de forma pasiva. Esto valida nuestra hipótesis de que la aplicación para padres no debe requerir un monitoreo activo del mapa, sino apoyarse fuertemente en un sistema de notificaciones automáticas y alertas contextuales mediante *Geofencing* (Chen & Zhao, 2025).
+El segundo arquetipo representa a nuestro cliente final. Valeria ilustra a la madre profesional moderna, cuyo principal dolor es la incertidumbre y la falta de tiempo. Al tener un alto nivel de dominio tecnológico, espera que la tecnología trabaje para ella de forma pasiva, apoyándose en sistemas de rastreo GPS móvil y alertas automatizadas de proximidad (Kumar & M., 2018; Raj & Sankar, 2017).
 
 ![User Persona - Valeria Rojas, Padre de Familia](resources/chapter-2/user-personas/valeria-rojas.png)
 
@@ -1331,8 +1341,8 @@ El contraste entre ambos perfiles justifica nuestra decisión arquitectónica de
 
 ### 2.3.2. User Task Matrix
 
-El *User Task Matrix* es un artefacto fundamental en el diseño de interacción humano-computadora, ya que permite mapear la criticidad y la frecuencia de las tareas según el rol del usuario, lo que optimiza así la arquitectura de la información (Kumar & Lee, 2024).
-En el caso de RouteGuard, esta matriz justifica nuestra decisión de separar la solución en dos aplicaciones distintas: una interfaz operativa para el conductor, donde se busca que la interacción manual sea mínima (de 1 solo toque) para no incrementar la carga cognitiva ni el riesgo de accidentes viales (Smith & Johnson, 2025), y una interfaz de monitoreo pasivo para el padre de familia.
+El *User Task Matrix* permite mapear la criticidad y frecuencia de las tareas según el rol del usuario para optimizar la ergonomía y claridad de la interfaz logística móvil (Alexandra et al., 2026).
+En el caso de RouteGuard, esta matriz justifica nuestra decisión de separar la solución en dos aplicaciones distintas: una interfaz operativa para el conductor, donde se busca que la interacción manual sea mínima (de 1 solo toque) para no incrementar la carga cognitiva ni el riesgo de accidentes viales (Redelmeier & Tibshirani, 1997; Dingus et al., 2016), y una interfaz de monitoreo pasivo para el padre de familia.
 La **Tabla 9** detalla las tareas principales dentro del ecosistema y la frecuencia con la que cada segmento interactúa con ellas:
 
 <p><strong>Tabla 9.</strong> <em>Matriz de Tareas de Usuario (User Task Matrix)</em></p>
@@ -5250,9 +5260,9 @@ Se desarrolló un prototipo interactivo en Figma que simula el movimiento, trans
 
 Para el desarrollo del proyecto RouteGuard, el equipo ha configurado un entorno de desarrollo estructurado y especializado para cada plataforma tecnológica. Esta segregación permite mantener estándares de calidad y aprovechar las herramientas de productividad que ofrece cada ecosistema.
 - **Backend (Spring Boot):** Se utiliza **IntelliJ IDEA** (JetBrains, 2024b) como Entorno de Desarrollo Integrado (IDE) principal, dado su robusto soporte para el ecosistema Java/Kotlin, integración nativa con Maven/Gradle y herramientas de análisis estático. Esto acelera la construcción de los microservicios y la implementación del diseño guiado por el dominio (Evans, 2003).
-- **Mobile (Android & Flutter):** El desarrollo de la aplicación nativa para conductores y la aplicación multiplataforma para padres se realiza utilizando **Android Studio** (Google, 2024b). Este IDE proporciona emuladores avanzados y herramientas de perfilamiento esenciales para integrar la funcionalidad de GPS en segundo plano y geofencing, características vitales para reducir la distracción cognitiva del conductor (Smith & Johnson, 2025) y mitigar la ansiedad de los padres (Chen & Davis, 2025; Chen & Zhao, 2025).
+- **Mobile (Android & Flutter):** El desarrollo de la aplicación nativa para conductores y la aplicación multiplataforma para padres se realiza utilizando **Android Studio** (Google, 2024b). Este IDE proporciona emuladores avanzados y herramientas de perfilamiento esenciales para integrar la funcionalidad de GPS en segundo plano y geofencing, características orientadas a reducir la distracción manual del conductor (Redelmeier & Tibshirani, 1997; Dingus et al., 2016) y brindar seguimiento automatizado mediante notificaciones a las familias (Kumar & M., 2018; Raj & Sankar, 2017).
 - **Web (Landing Page):** Para el desarrollo web enfocado en la *Landing Page*, se emplea **Visual Studio Code** (Microsoft, 2024), un editor de código ligero, extensible y altamente personalizable mediante plugins, ideal para el desarrollo frontend con HTML, CSS y JavaScript.
-- **Diseño UX/UI:** La etapa de prototipado y diseño visual se lleva a cabo en **Figma** (Figma, 2024), plataforma colaborativa que permite iterar recursos gráficos alineados a las mejores prácticas de interfaces para logística y diseño de servicios (Kumar & Lee, 2024; Stickdorn et al., 2018).
+- **Diseño UX/UI:** La etapa de prototipado y diseño visual se lleva a cabo en **Figma** (Figma, 2024), plataforma colaborativa que permite iterar recursos gráficos alineados a principios ergonómicos en aplicaciones móviles logísticas (Alexandra et al., 2026) y diseño de servicios (Stickdorn et al., 2018).
 - **Gestión de Proyectos:** La planificación ágil, seguimiento de Sprints y asignación de historias de usuario se gestionan mediante **Jira Software** (Atlassian, 2024), complementado con **Trello**. Esto asegura transparencia en el flujo de trabajo y alineación con el marco de trabajo Scrum en equipos ágiles (Gothelf & Seiden, 2021; Schwaber & Sutherland, 2020).
 
 ### 4.1.2. Source Code Management
@@ -5270,7 +5280,7 @@ Para mantener un código limpio, legible y mantenible a lo largo de los diferent
 ### 4.1.4. Software Deployment Configuration
 
 El despliegue de las distintas soluciones de RouteGuard se realiza aprovechando plataformas de *Platform as a Service (PaaS)* y servicios en la nube para asegurar alta disponibilidad y escalabilidad:
-- **Backend:** Los servicios web y la API RESTful desarrollada en C# ASP.NET Core 10 se despliegan en contenedores Docker sobre **Render** mediante integración continua desde GitHub, conectados a una base de datos administrada **PostgreSQL** en **Aiven** (con soporte espacial para coordenadas y rutas). Esto garantiza alta disponibilidad, despliegue reproducible y manejo seguro de variables de entorno para soportar la carga operativa y logística escolar de forma ininterrumpida (García, López & Torres, 2024).
+- **Backend (Evolución por hitos):** En el Sprint 1 (Hito TB1), los servicios ASP.NET Core 10 y PostgreSQL se desplegaron inicialmente en **Microsoft Azure** (*Azure App Service*, *Azure Container Registry* y *Azure Database for PostgreSQL Flexible Server*). A partir del Sprint 2 (Hito AV2) y durante el Sprint 3 (Hito TB2), la infraestructura de producción del backend migró a contenedores Docker sobre **Render Cloud** (`https://routeguard-web-services.onrender.com`), conectados a una base de datos **PostgreSQL** administrada en **Aiven** y mensajería asíncrona **RabbitMQ** en CloudAMQP, soportando el monitoreo y enrutamiento escolar estructurado (Wang et al., 2025).
 - **Landing Page:** La aplicación web estática (Landing Page) se despliega utilizando **Vercel** (Vercel, 2024) o alternativamente **GitHub Pages**, herramientas especializadas en alojamiento rápido de frontend que proveen redes de entrega de contenido (CDN) globales y certificados SSL integrados para asegurar un rendimiento óptimo y seguro.
 - **Aplicaciones Móviles (Android Native y Flutter):** La compilación, verificación automatizada y distribución continua de los binarios Android (`.apk`) se automatiza mediante **GitHub Actions** y **Firebase App Distribution** (Google, 2024). Ante cada actualización en las ramas `main` o `develop`, el flujo de trabajo ejecuta las pruebas unitarias y análisis estático correspondientes, genera el paquete `.apk`, resguarda el artefacto de compilación en GitHub Actions y distribuye la nueva versión al grupo de evaluadores (`testers`) registrado en Firebase App Distribution utilizando credenciales de cuenta de servicio resguardadas en *GitHub Repository Secrets* (`FIREBASE_SERVICE_CREDENTIALS`, `FIREBASE_APP_ID` y, en el proyecto nativo, `GOOGLE_SERVICES_JSON` y `MAPBOX_ACCESS_TOKEN`).
 
@@ -6420,7 +6430,7 @@ En concordancia con el estándar RFC 7807, ante cualquier petición con credenci
 
 Esta sección documenta cómo se despliegan el *Landing Page* y el backend de RouteGuard, los recursos en la nube utilizados y las evidencias de que ambos servicios están publicados y operativos. El despliegue es automático: cada *push* a la rama configurada dispara la publicación sin pasos manuales.
 
-> **Nota:** respecto a lo previsto en la sección 4.1.4 (Railway y Vercel), la implementación efectiva usa **Azure** para el backend y **GitHub Pages** para la landing, y el backend está construido con **ASP.NET Core (.NET 10)** y **PostgreSQL**.
+> **Nota de trazabilidad de infraestructura:** Durante el **Sprint 1 (Hito TB1)**, la implementación efectiva utilizó **Microsoft Azure** (App Service + ACR + PostgreSQL Flexible Server) para el backend y **GitHub Pages** para la landing. Posteriormente, en el **Sprint 2 (Hito AV2)** y **Sprint 3 (Hito TB2)**, el backend fue migrado a **Render Cloud** y **PostgreSQL en Aiven** (ver sección 4.2.2.8).
 
 <p><strong>Tabla 36.</strong> <em>Componentes desplegados y estado verificado</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
@@ -6674,18 +6684,18 @@ Durante el desarrollo del Sprint 1, el equipo RouteGolem consolidó una dinámic
 
 ### 4.2.2. Sprint 2
 
-En esta sección se documenta el ciclo de desarrollo correspondiente al **Sprint 2 (Hito AV2)**, cuyo foco principal radicó en la construcción de la **aplicación móvil multiplataforma en Flutter (`routeguard-cross-app`)** orientada a los Padres de Familia y Apoderados, la implementación del seguimiento GPS en tiempo real con OpenStreetMap y telemetría de viaje, el centro de notificaciones de seguridad escolar, la gestión de perfil y cierre de sesión seguro, la integración de pagos de suscripción con Stripe y la optimización de la experiencia de usuario conforme a evaluaciones heurísticas.
+En esta sección se documenta el ciclo de desarrollo correspondiente al **Sprint 2 (Hito AV2)**, ejecutado entre la sesión de planificación del **14 de octubre de 2026** y el corte de entrega del **13 de noviembre de 2026** (tras culminar el despliegue incremental de servicios/APKs entre el 2 y el 12 de noviembre y las sesiones sincrónicas de validación con usuarios del 12 y 13 de noviembre). Su foco principal radicó en el inicio de la **aplicación móvil multiplataforma en Flutter (`routeguard-cross-app`)** orientada a Padres de Familia (**US-08**, **US-07**, **US-13**), el seguimiento GPS en tiempo real con telemetría de viaje (**US-05**, **US-08**), la integración de pagos de suscripción con Stripe (**TS-05** / **US-02**), el botón rápido de incidencias (**US-10**), el avance parcial del check-in offline (**US-06**) y la subsanación de hallazgos heurísticos.
 
 #### 4.2.2.1. Sprint Planning 2
 
-La sesión de Sprint Planning 2 se llevó a cabo el 14 de octubre de 2026. En ella, el equipo RouteGolem estableció el objetivo del sprint, estimó el esfuerzo de los User Stories priorizados mediante Planning Poker y descompuso cada historia en tareas técnicas concretas. Los acuerdos de esta planificación se presentan en la **Tabla 40**.
+La sesión de Sprint Planning 2 se llevó a cabo el **14 de octubre de 2026**. En ella, el equipo RouteGolem estableció el objetivo del sprint, estimó el esfuerzo de las historias priorizadas en el *Product Backlog* (Tabla 12) mediante *Planning Poker* y descompuso cada ítem en tareas técnicas concretas. Los acuerdos y la contabilidad verificada de Story Points se presentan en la **Tabla 40** y **Tabla 41**.
 
-<p><strong>Tabla 40.</strong> <em>Resumen del Sprint Planning 2</em></p>
+<p><strong>Tabla 40.</strong> <em>Resumen del Sprint Planning 2 y Balance de Aceptación (Corte AV2: 13/11/2026)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Sprint #</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Sprint 2</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Sprint 2 (Hito AV2)</th>
     </tr>
   </thead>
   <tbody>
@@ -6694,8 +6704,8 @@ La sesión de Sprint Planning 2 se llevó a cabo el 14 de octubre de 2026. En el
       <td style="padding: 10px; border: 1px solid #ddd;"></td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Date</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">2026-10-14</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Planning Date</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">2026-10-14 (cierre y corte de entrega AV2: 2026-11-13)</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Time</td>
@@ -6715,19 +6725,101 @@ La sesión de Sprint Planning 2 se llevó a cabo el 14 de octubre de 2026. En el
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>Sprint Goal</strong></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Construir la aplicación multiplataforma en Flutter para Padres de Familia con autenticación, monitoreo GPS interactivo en tiempo real y notificaciones de abordaje; integrar la pasarela de pagos Stripe y soporte multi-idioma (i18n) en backend y móvil; y subsanar las vulnerabilidades y fallos de usabilidad identificados en la evaluación heurística.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Construir el núcleo funcional de la aplicación multiplataforma en Flutter para Padres de Familia (<code>US-08</code> monitoreo GPS en vivo, <code>US-07</code> alertas de proximidad y <code>US-13</code> perfil/salida segura); completar las capacidades de ruta e incidencias del conductor (<code>US-04</code>, <code>US-05</code>, <code>US-10</code>); integrar la pasarela de pagos Stripe (<code>TS-05</code>) y localización base (i18n); avanzar el check-in offline (<code>US-06</code>) y subsanar los hallazgos críticos de la evaluación heurística.</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Sprint Velocity</strong></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">38 Story Points</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Total Story Points Committed</strong></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>43 SP</strong> (8 ítems del Product Backlog: <code>US-08</code> [8], <code>US-05</code> [8], <code>US-07</code> [5], <code>US-04</code> [5], <code>TS-05</code> [5], <code>US-06</code> [5], <code>US-10</code> [3], <code>US-13</code> [2], <code>SS-02</code> [2] -> 7 ítems de 38 SP + <code>US-06</code> de 5 SP)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Total Story Points Committed</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">38 SP (100% de historias planificadas y aceptadas)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Total Story Points Accepted (Velocity)</strong></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>38 SP aceptados (88.4 % de cumplimiento)</strong> — <code>US-06</code> (5 SP, <em>Check-in de Abordaje Offline</em>) quedó <strong>Parcial / No aceptada en Sprint 2</strong> porque la sincronización seguía siendo manual y no cumplía el Escenario 2 (sincronización automática al recuperar red), siendo diferida y completada en Sprint 3.</td>
+    </tr>
+  </tbody>
+</table>
+
+La **Tabla 41** desglosa la conciliación exacta de los **38 Story Points aceptados** en el Sprint 2 frente a los códigos, títulos y puntuaciones del *Product Backlog* (**Tabla 12**).
+
+<p><strong>Tabla 41.</strong> <em>Conciliación de Story Points Comprometidos vs. Aceptados en el Sprint 2 (Hito AV2)</em></p>
+<table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
+  <thead>
+    <tr style="background-color: #003366; color: white;">
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Código Oficial (Tabla 12)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Título Oficial en Product Backlog</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: center;">SP (Tabla 12)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Alcance Verificado y Estado al Corte AV2 (13/11/2026)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: center;">SP Aceptados</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-08</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Monitoreo de Ruta en Tiempo Real</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">8</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> mapa interactivo en Flutter con polilínea, paraderos, velocidad y validación en V-01, V-02 y V-03.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>8</strong></td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Total Story Points Completed</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">38 SP (Velocidad efectiva de entrega: 100%)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-05</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Transmisión de GPS en Segundo Plano</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">8</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> emisión de ubicación en segundo plano operativa en Android Native (verificada en V-04).</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>8</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-07</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Alerta de Geofencing</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> centro de alertas en Flutter y notificaciones FCM de abordaje, proximidad y tránsito (validadas en V-01, V-02, V-03).</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>5</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-04</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Listado y Secuencia de Paradas</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> secuencia de paraderos en cabina del conductor con guía interactiva inicial (validada en V-04 y V-05).</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>5</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>TS-05</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Integración de Pasarela de Pagos</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> integración de Stripe SDK (.NET y PaymentSheet Android) para el flujo de suscripción (<code>US-02</code>) y pruebas xUnit en modo test.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>5</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-10</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Botón de Incidencias Rápido</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">3</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> emisión rápida de incidencias desde la lista de cabina sin redactar texto manual (validada en V-04 y V-05).</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>3</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-13</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Gestión de Perfil de Usuario</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">2</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> pantalla de Mi Perfil en Flutter y Android Native con diálogo modal de confirmación de salida segura (subsanación heurística #4).</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>2</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>SS-02</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Prueba de Latencia: WebSockets vs FCM</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">2</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Aceptada:</strong> consolidación de entrega asíncrona con FCM + CloudAMQP y resiliencia de credenciales en contenedor Docker.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>2</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-06</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Check-in de Abordaje Offline</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>Parcial / No aceptada en Sprint 2:</strong> el <em>almacenamiento local</em> (Room) y la <em>sincronización manual</em> funcionaron en V-04, pero el Escenario 2 (<em>sincronización automática</em> al recuperar conexión) no estuvo implementado hasta el Sprint 3.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>0</strong> *(diferida)*</td>
+    </tr>
+    <tr style="background-color: #f4f6f9; font-weight: bold;">
+      <td colspan="2" style="padding: 10px; border: 1px solid #ddd;">Totales Sprint 2</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">43 SP</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">7 ítems aceptados completamente + 1 historia parcial (<code>US-06</code> diferida a Sprint 3).</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">38 SP (88.4 %)</td>
     </tr>
   </tbody>
 </table>
@@ -6736,9 +6828,9 @@ La sesión de Sprint Planning 2 se llevó a cabo el 14 de octubre de 2026. En el
 
 Para asegurar una ejecución balanceada, equitativa y con altos estándares de calidad, se estableció una doble matriz organizativa: la matriz formal LACX (*Leader, Approver, Collaborator, eXecutor*) y un cuadro de asignación integral donde **cada integrante del equipo asume responsabilidades activas en código (desarrollo de software), texto (documentación e investigación del informe) y producción de video (validación y comunicación de producto)**.
 
-La **Tabla 41** detalla la asignación de roles LACX por frente técnico, mientras que la **Tabla 42** presenta la distribución equitativa de tareas técnicas, redaccionales y audiovisuales entre los 4 integrantes.
+La **Tabla 42** detalla la asignación de roles LACX por frente técnico, mientras que la **Tabla 43** presenta la distribución equitativa de tareas técnicas, redaccionales y audiovisuales entre los 4 integrantes.
 
-<p><strong>Tabla 41.</strong> <em>Matriz de Liderazgo y Colaboración (LACX) del Sprint 2</em></p>
+<p><strong>Tabla 42.</strong> <em>Matriz de Liderazgo y Colaboración (LACX) del Sprint 2</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
@@ -6786,7 +6878,7 @@ La **Tabla 41** detalla la asignación de roles LACX por frente técnico, mientr
   </tbody>
 </table>
 
-<p><strong>Tabla 42.</strong> <em>Cuadro de Distribución Integral de Responsabilidades (Código, Texto y Video)</em></p>
+<p><strong>Tabla 43.</strong> <em>Cuadro de Distribución Integral de Responsabilidades (Código, Texto y Video)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
@@ -6866,101 +6958,123 @@ La **Tabla 41** detalla la asignación de roles LACX por frente técnico, mientr
 
 #### 4.2.2.3. Sprint Backlog 2
 
-Durante el Sprint 2, la gestión visual del flujo de trabajo se canalizó a través de un tablero Kanban/Scrum en Trello/Jira, monitoreando las transiciones de estado de cada tarjeta (*To Do*, *In Progress*, *In Review*, *Done*).
+Durante el Sprint 2, la gestión visual se organizó en el tablero **Trello (`Sprint 2 - Routeguard`)**, descomponiendo las historias del *Product Backlog* (**Tabla 12**) en tareas técnicas (*TK-201* a *TK-209*) vinculadas al historial de *commits* en GitHub. Al cierre del hito AV2 (**13 de noviembre de 2026**), el tablero registra **8 tarjetas aceptadas en `Done` (`38 SP`)** y **1 historia parcial en `In Process` (`US-06`, `5 SP`)**, alcanzando un **88.4 % de cumplimiento efectivo (38 de 43 Story Points aceptados)**.
 
-> **URL del Board del Sprint 2:** [https://trello.com/invite/b/6aaa233b7da14e3f3b292c5b/ATTI088a0337fde735af76ada946f5120d80DD2911AB/sprint-2-routeguard](https://trello.com/invite/b/6aaa233b7da14e3f3b292c5b/ATTI088a0337fde735af76ada946f5120d80DD2911AB/sprint-2-routeguard)
+> **URL del Board del Sprint 2:** [https://trello.com/b/0pz1iwsB](https://trello.com/b/0pz1iwsB)
 
 <p align="center">
-  <img src="resources/assets/images/chapter-4/sprint2-board.png" alt="Sprint 2 Board" width="850">
-  <br><em>Figura 29. Tablero del Sprint 2 en Trello con el 100% de historias y tareas técnicas en estado Done.</em>
+  <img src="resources/assets/images/chapter-4/sprint2-board.jpg" alt="Sprint 2 Board" width="850">
+  <br><em>Figura 4. Tablero del Sprint 2 en Trello (Sprint 2 - Routeguard) con 8 ítems completados en Done (38 SP: US-08, US-05, US-07, US-04, TS-05, US-10, US-13, SS-02) y 1 historia parcial en In Process (US-06, 5 SP diferidos al Sprint 3), reflejando el 88.4 % de cumplimiento efectivo.</em>
 </p>
 
-La **Tabla 43** presenta la descomposición de los User Stories priorizados en tareas técnicas, su estimación en horas-hombre, el responsable asignado y el estado final de cumplimiento.
+> **Distinción obligatoria de sincronización offline (`US-06`):** En el *Product Backlog*, `US-06` (*Check-in de Abordaje Offline*, 5 SP) exige tanto el almacenamiento local sin conexión (Escenario 1) como la **sincronización automática** al recuperar internet (Escenario 2). En el Sprint 2 se completaron únicamente: (1) el **almacenamiento local** en SQLite/Room (`Room DB`) y (2) la **sincronización manual** mediante botón explícito en cabina. La **sincronización automática en segundo plano** no fue alcanzada en el Sprint 2 (fricción reportada en la entrevista V-04), por lo cual `US-06` se registra como **Parcial / No aceptada al corte AV2** y su automatización se trasladó y completó en el Sprint 3.
 
-<p><strong>Tabla 43.</strong> <em>Descomposición de User Stories en Tareas Técnicas (Sprint Backlog 2)</em></p>
+La **Tabla 44** presenta la descomposición de los ítems oficiales del Sprint 2 en tareas técnicas, usando exclusivamente la codificación unificada del *Product Backlog* (**Tabla 12**).
+
+<p><strong>Tabla 44.</strong> <em>Descomposición de User Stories y Tareas Técnicas (Sprint Backlog 2 — Códigos Unificados)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">User Story Id</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">User Story Title</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Story / Item Id</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Título Oficial (Tabla 12)</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Work-Item Id</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Work-Item Title</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Descripción Técnica</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Estimación (Horas)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Horas</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Asignado A</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Estado</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Estado al Corte AV2</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-06</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Monitoreo en Tiempo Real del Transporte Escolar</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-08</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Monitoreo de Ruta en Tiempo Real</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-201</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Inicialización y Estructura Base Flutter</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Crear el proyecto `routeguard-cross-app` con Flutter 3.47 y Dart 3.13 bajo arquitectura Feature-First.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Crear <code>routeguard-cross-app</code> en Flutter/Dart con arquitectura Feature-First, manejo de sesión y clientes REST.</td>
       <td style="padding: 10px; border: 1px solid #ddd;">4</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-06</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Monitoreo en Tiempo Real del Transporte Escolar</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-08</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Monitoreo de Ruta en Tiempo Real</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-202</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Módulo de Seguimiento GPS con flutter_map</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Integrar Leaflet/OpenStreetMap con `flutter_map`, trazado de polyline de ruta y marcadores de transporte y paradas.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Integrar OpenStreetMap con <code>flutter_map</code>, trazado de polilínea de ruta y marcadores de vehículo y paradas.</td>
       <td style="padding: 10px; border: 1px solid #ddd;">8</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Mathias</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-06</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Monitoreo en Tiempo Real del Transporte Escolar</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-05</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Transmisión de GPS en Segundo Plano</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-203</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Panel de Telemetría de Viaje</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Construir panel inferior con telemetría en vivo: conductor a cargo, velocidad (km/h) y estado operativo del bus.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Panel de Telemetría y Emisión GPS</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Vincular emisión periódica del conductor con el panel inferior de telemetría en vivo (conductor, velocidad y estado).</td>
       <td style="padding: 10px; border: 1px solid #ddd;">5</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Jhony</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-07</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Notificaciones de Abordaje y Desembarque</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-07</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Alerta de Geofencing</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-204</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Centro de Alertas y Notificaciones</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Implementar pantalla de notificaciones en Flutter con listado clasificado por tipos (abordaje, tráfico, llegada).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Centro de Alertas y Eventos Push</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Implementar pantalla de alertas en Flutter y despacho asíncrono FCM para proximidad, abordaje e incidentes.</td>
       <td style="padding: 10px; border: 1px solid #ddd;">6</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Nickolas</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-08</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Gestión de Perfil y Cierre de Sesión Seguro</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-13</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Gestión de Perfil de Usuario</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-205</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Módulo de Perfil y Diálogo de Salida</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Desarrollar pantalla de perfil en Flutter y Android nativo con confirmación modal para prevenir desconexiones accidentales.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Módulo de Perfil y Diálogo de Salida Segura</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Desarrollar pantalla de perfil en Flutter y Android nativo con confirmación modal para prevenir desconexiones accidentales (Heurística #4).</td>
       <td style="padding: 10px; border: 1px solid #ddd;">5</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-09</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Integración de Pagos de Suscripción con Stripe</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>TS-05</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Integración de Pasarela de Pagos</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-206</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Servicio Backend Stripe Payment-Intent</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Integrar SDK Stripe.net en ASP.NET Core y exponer endpoint `/subscriptions/payment-intent` con validación de montos.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Integrar SDK Stripe.net en ASP.NET Core y exponer endpoint <code>/api/v1/subscriptions/payment-intent</code> con validación de montos (soporte a <code>US-02</code>).</td>
       <td style="padding: 10px; border: 1px solid #ddd;">6</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Jhony</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">US-10</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Soporte Multi-idioma y Manejo Amigable de Errores</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-04</code> / <code>US-10</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Listado de Paradas y Botón de Incidencias</td>
       <td style="padding: 10px; border: 1px solid #ddd;">TK-207</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Internacionalización y Banners Nielsen</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Configurar localización de solicitudes es/en en backend y banners de error no intrusivos en la aplicación nativa.</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">4</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Cabina Conductor, Guía Asistida y Banners de Error (i18n)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Implementar secuencia asistida en cabina, emisión de incidencias rápidas, localización de solicitudes (es/en) y banners amigables (Nielsen #9 y #10).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">6</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Mathias</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>SS-02</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Prueba de Latencia: WebSockets vs FCM</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">TK-208</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Resiliencia de Credenciales FCM y CloudAMQP</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Desacoplar credenciales Firebase Admin SDK en Docker/Render y verificar despacho asíncrono de alertas sin bloqueo HTTP.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">3</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Mathias</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptada)</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-06</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Check-in de Abordaje Offline</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">TK-209</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Almacenamiento Local y Cola de Sincronización Offline</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Persistir eventos localmente en Room DB con botón de sincronización manual (<code>/offline-sync</code>). <em>Pendiente en AV2: automatización al recuperar red (completada en Sprint 3).</em></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">6</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Marcelo</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Parcial (Diferida a Sprint 3)</td>
     </tr>
   </tbody>
 </table>
@@ -6969,9 +7083,9 @@ La **Tabla 43** presenta la descomposición de los User Stories priorizados en t
 
 Durante el Sprint 2, todo el código fuente fue gestionado bajo el flujo de trabajo GitFlow en los repositorios oficiales de la organización, utilizando ramas de características (`feature/*`), fusiones explícitas sin avance rápido (`--no-ff`) y mensajes bajo el estándar *Conventional Commits*.
 
-La **Tabla 44** detalla los commits representativos desplegados y auditados para este Sprint Review.
+La **Tabla 45** detalla los commits representativos desplegados y auditados para este Sprint Review.
 
-<p><strong>Tabla 44.</strong> <em>Evidencia de Commits para Sprint Review (GitFlow y Conventional Commits)</em></p>
+<p><strong>Tabla 45.</strong> <em>Evidencia de Commits para Sprint Review (GitFlow y Conventional Commits)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
@@ -7072,69 +7186,78 @@ La **Tabla 44** detalla los commits representativos desplegados y auditados para
 
 #### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
-Para asegurar que cada funcionalidad construida sea inmune a regresiones, se implementó una suite integral de pruebas automatizadas que abarca pruebas unitarias de modelos en Flutter, pruebas de widgets para renderizado de interfaces y pruebas xUnit en la solución backend.
+Al cierre parcial de mitad de sprint en Flutter (commit `be5d649`, 3 de noviembre de 2026), la suite automatizada en `routeguard-cross-app` constaba de **5 pruebas automatizadas** orientadas a **serialización JSON de modelos (`UserAccount`, `TripTelemetry`, `StudentStop`) y renderizado inicial de `LoginScreen`**, junto con las pruebas xUnit de localización IAM y `PaymentIntent` en el backend. **Alcance y limitación declarada del corte AV2:** dichas 5 pruebas iniciales verificaron exclusivamente la integridad estructural de los DTOs y el árbol base de widgets de acceso; **no demuestran por sí solas** el funcionamiento integrado de autenticación contra servidor, seguimiento GPS en tiempo real, recepción de notificaciones push ni procesamiento real de pagos con Stripe.
 
-La ejecución de pruebas en Flutter mediante `flutter test` arroja un **100% de pruebas exitosas (5 de 5)** con 0 errores reportados por `flutter analyze`. La **Tabla 45** resume la cobertura y resultados de la suite de pruebas automatizadas.
+Para ampliar esta cobertura sobre los recorridos críticos, al cierre de AV2 (commit `70d5a2c`, 12 de noviembre) y consolidación de Sprint 3 / TB2 (commit `74042d7`, 30 de noviembre) se ejecutó la verificación automatizada en compilaciones identificadas y validadas localmente:
 
-<p><strong>Tabla 45.</strong> <em>Evidencia de Pruebas Automatizadas para Sprint Review</em></p>
+*   **`routeguard-cross-app` (Flutter, commit `74042d7`, `flutter test --no-pub`):** **56 de 56 pruebas aprobadas** (`auth_model_test.dart`, `tracking_model_test.dart`, `driver_screen_test.dart`, `subscription_model_test.dart`, `assistant_tutorial_test.dart`, `localization_test.dart`, `user_stories_test.dart` y `widget_test.dart`), cubriendo flujos críticos multi-rol, enrutamiento vial OSRM con respaldo, panel colapsable en mapa, pantalla de conductor/abordaje, caché offline y planes sobre repositorios controlados en memoria.
+*   **`routeguard-native-app` (Android Kotlin, commit `835b15e`, `./gradlew testDebugUnitTest`):** **27 de 27 pruebas unitarias aprobadas** (`RouteProgressTest` [7], `AttendanceReportFormatterTest` [5], `TripDomainAndIncidentTest` [4], `MapboxMapperTest` [4], `AssistantTutorialProviderTest` [3], `NotificationDtoTest` [1], `AlertFilterTest` [1], `StringsXmlParityTest` [1], `ExampleUnitTest` [1]).
+*   **`routeguard-web-services` (.NET 10 xUnit, commit `c0fcbda`, `dotnet test`):** **26 de 26 pruebas aprobadas** en `RouteGuard.Platform.Tests`.
+
+La **Tabla 46** resume los módulos y el alcance exacto de las suites verificadas al corte inicial de AV2 y en la consolidación extendida de recorridos críticos.
+
+<p><strong>Tabla 46.</strong> <em>Alcance Real y Resultados de Pruebas Automatizadas (AV2 y Ampliación TB2)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Módulo / Proyecto</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Archivo de Prueba</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Tipo de Prueba</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Casos Evaluados</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Tipo y Compilación</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Alcance Verificado (qué demuestra y límites)</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Resultado</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Flutter Auth</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Flutter Auth (AV2 inicial)</td>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>test/auth_model_test.dart</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Unit Test</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">• Deserialización JSON de UserAccount<br>• Serialización a JSON preservando tipos de datos</td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (2/2)</span></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Unit Test (<code>be5d649</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Serialización y deserialización JSON de <code>UserAccount</code> (no prueba autenticación HTTP viva).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (2/2 en AV2; 4/4 en TB2)</span></td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Flutter Tracking</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Flutter Tracking (AV2 inicial)</td>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>test/tracking_model_test.dart</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Unit Test</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">• Mapeo de telemetría de viaje (velocidad, conductor)<br>• Mapeo de paraderos de estudiantes con coordenadas</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Unit Test (<code>be5d649</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Mapeo de DTOs <code>TripTelemetry</code> y <code>StudentStop</code> (no prueba señal GPS de hardware).</td>
       <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (2/2)</span></td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Flutter UI</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Flutter UI Login (AV2 inicial)</td>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>test/widget_test.dart</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Widget Test</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">• Renderizado de LoginScreen con campos de texto, títulos de marca y botones Material 3</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Widget Test (<code>be5d649</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Renderizado de <code>LoginScreen</code> (no prueba navegación post-login contra backend).</td>
       <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (1/1)</span></td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Backend IAM i18n</td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>ProblemDetailsFactoryLocalizationTests.cs</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">xUnit Test</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">• Resolución de mensajes localizados (es/en) ante credenciales inválidas y tokens expirados</td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (4/4)</span></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Flutter Flujos Críticos (AV2 cierre y TB2)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>test/driver_screen_test.dart</code>, <code>test/subscription_model_test.dart</code>, <code>test/user_stories_test.dart</code>, <code>test/localization_test.dart</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Widget &amp; Flow Tests (<code>70d5a2c</code> / <code>74042d7</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Interacción de cabina de conductor, polilínea vial OSRM, panel colapsable en mapa, planes de suscripción, caché local, cambio ES/EN y flujos US-09 a US-29 sobre repositorios controlados.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (56/56 totales Flutter)</span></td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Backend Subscriptions</td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>SubscriptionControllerTests.cs</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">xUnit Test</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">• Creación de PaymentIntent y cálculo de montos en céntimos con Stripe SDK</td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (3/3)</span></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Backend IAM &amp; Subscriptions</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>RouteGuard.Platform.Tests</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">xUnit Tests (<code>aa92fce</code> / <code>c0fcbda</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Localización RFC 7807 (es/en), cálculo de montos en Stripe PaymentIntent en modo prueba y reglas de dominio.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (26/26 totales .NET)</span></td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;">Android Native Cabin &amp; Offline</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>RouteProgressTest</code>, <code>TripDomainAndIncidentTest</code>, <code>StringsXmlParityTest</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">JUnit Tests (<code>01d1b0b</code> / <code>835b15e</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Progreso de ruta, manejo de incidencias, formateo CSV, mapeo Mapbox y paridad ES/EN XML.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><span style="color: green; font-weight: bold;">Passed (27/27 totales Native)</span></td>
     </tr>
   </tbody>
 </table>
 
 ```text
-=== Salida de Consola: flutter test ===
-00:00 +0: loading test/auth_model_test.dart
-00:00 +1: test/auth_model_test.dart: UserAccount Model Test creates UserAccount from valid json
-00:00 +2: test/auth_model_test.dart: UserAccount Model Test serializes UserAccount to json correctly
-00:00 +3: test/tracking_model_test.dart: Tracking Models Tests creates TripTelemetry from valid json
-00:00 +4: test/tracking_model_test.dart: Tracking Models Tests creates StudentStop from valid json
-00:01 +5: test/widget_test.dart: LoginScreen renders brand elements and inputs
-00:03 +5: All tests passed!
+=== Salida de Consola Verificada en Entorno Local: flutter test (compilación 74042d7) ===
+00:15 +56: All tests passed!
+=== Salida de Consola Verificada: dotnet test RouteGuard.Platform.Tests (compilación c0fcbda) ===
+Correctas! - Con error: 0, Superado: 26, Omitido: 0, Total: 26
 ```
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
@@ -7144,104 +7267,113 @@ A continuación se presentan las evidencias visuales del software funcional desp
 **a) Aplicación Multiplataforma en Flutter (Padres de Familia):**
 
 1.  **Inicio de Sesión y Autenticación:**
-    La interfaz de inicio de sesión implementa la identidad visual institucional de RouteGuard con el azul marino de marca (`#1B365D`), campos con visibilidad de contraseña conmutable y acceso directo para demostración o recuperación de contraseña.
+    La interfaz de inicio de sesión implementa la identidad visual institucional de RouteGuard con el azul marino de marca (`#1B365D`), campos con visibilidad de contraseña conmutable, enlace de recuperación de clave y selector rápido por rol.
     <p align="center">
-      <img src="resources/assets/images/chapter-4/sprint2-flutter-login.png" alt="Flutter Login Screen" width="320">
-      <br><em>Figura 30. Pantalla de inicio de sesión de RouteGuard Cross-App en Flutter.</em>
+      <img src="resources/assets/images/flutter-screenshots/01_login_screen.png" alt="Flutter Login Screen" width="320">
+      <br><em>Figura 5. Pantalla de inicio de sesión de RouteGuard Cross-App en Flutter.</em>
     </p>
 
 2.  **Seguimiento GPS en Tiempo Real (OpenStreetMap & flutter_map):**
-    Visualización interactiva de la ruta escolar con mapa dinámico provisto por OpenStreetMap. Los marcadores diferencian la posición actual del autobús escolar en tránsito y las paradas residenciales asignadas a cada estudiante. En la parte inferior, un panel flotante de telemetría indica el nombre del chofer, la velocidad en tiempo real y el estado del viaje.
+    Visualización interactiva de la ruta escolar con mapa dinámico provisto por OpenStreetMap. Los marcadores diferencian la posición actual del autobús escolar en tránsito y las paradas asignadas. En la parte inferior, un panel flotante de telemetría indica el conductor, placa, velocidad en tiempo real y estado del viaje.
     <p align="center">
-      <img src="resources/assets/images/chapter-4/sprint2-flutter-tracking.png" alt="Flutter Live Tracking Screen" width="320">
-      <br><em>Figura 31. Monitoreo GPS en tiempo real con trazado de polilíneas y telemetría de ruta.</em>
+      <img src="resources/assets/images/flutter-screenshots/09_parent_tracking_screen.png" alt="Flutter Live Tracking Screen" width="320">
+      <br><em>Figura 6. Monitoreo GPS en tiempo real en Flutter con trazado de ruta y telemetría vehicular.</em>
     </p>
 
 3.  **Centro de Alertas y Notificaciones de Seguridad:**
-    Canaliza notificaciones críticas para la tranquilidad de los apoderados: alertas de abordaje con sello temporal ("Tu hijo ha subido al transporte"), avisos de tráfico o demoras imprevistas y confirmaciones de arribo seguro al colegio.
+    Canaliza notificaciones clasificadas para los apoderados: alertas de abordaje con sello temporal ("Tu hijo Mateo Gómez ha subido a la unidad"), inicio de recorrido, avisos de tránsito y confirmaciones de llegada segura al colegio.
     <p align="center">
-      <img src="resources/assets/images/chapter-4/sprint2-flutter-alerts.png" alt="Flutter Alerts Screen" width="320">
-      <br><em>Figura 32. Listado cronológico de alertas de seguridad y confirmaciones de abordaje.</em>
+      <img src="resources/assets/images/flutter-screenshots/10_parent_notifications_screen.png" alt="Flutter Alerts Screen" width="320">
+      <br><em>Figura 7. Listado cronológico de alertas de seguridad y confirmaciones de abordaje en Flutter.</em>
     </p>
 
-4.  **Gestión de Perfil y Salida Segura:**
-    Muestra la información de la cuenta del apoderado, el rol asignado y el nombre del estudiante vinculado. Al solicitar el cierre de sesión, se despliega un diálogo modal de confirmación (*AlertDialog*) para prevenir toques accidentales que interrumpan el monitoreo del estudiante.
+4.  **Gestión de Perfil y Salida Segura (`US-13`):**
+    Muestra la información de la cuenta del apoderado, institución educativa, estudiante vinculado y controles de acceso, incluyendo confirmación modal de salida tanto en la vista Flutter como en Android nativo para prevenir desconexiones involuntarias.
     <p align="center">
-      <img src="resources/assets/images/chapter-4/sprint2-flutter-profile.png" alt="Flutter Profile Screen" width="320">
+      <img src="resources/assets/images/flutter-screenshots/10b_parent_profile.png" alt="Flutter Profile Screen" width="320">
       &nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="resources/assets/images/chapter-4/sprint2-flutter-signout.png" alt="Flutter Sign Out Dialog" width="320">
-      <br><em>Figura 33. Pantalla de perfil de usuario y diálogo modal de confirmación de salida.</em>
+      <img src="resources/assets/images/chapter-4/sprint2-flutter-signout.png" alt="Sign Out Confirmation Dialog" width="320">
+      <br><em>Figura 8. Pantalla de perfil de usuario en Flutter y diálogo modal de confirmación de salida segura.</em>
     </p>
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
-La API RESTful de RouteGuard construida en C# ASP.NET Core 10 se encuentra desplegada y documentada mediante OpenAPI 3.0 / Swagger UI, garantizando la compatibilidad tanto con la aplicación Android nativa como con la nueva aplicación multiplataforma en Flutter.
+La API RESTful de RouteGuard construida en C# ASP.NET Core 10 se encuentra desplegada sobre **Render Cloud** y documentada mediante OpenAPI 3.0 / Swagger UI, garantizando la compatibilidad con la aplicación Android nativa y con la aplicación multiplataforma Flutter.
 
-> **URL de la API en Producción (Render):** [https://routeguard-web-services.onrender.com/swagger](https://routeguard-web-services.onrender.com/swagger)  
+> **URL de la API en Producción (Render):** [https://routeguard-web-services.onrender.com/swagger/index.html](https://routeguard-web-services.onrender.com/swagger/index.html)  
+> **Especificación OpenAPI JSON:** [https://routeguard-web-services.onrender.com/swagger/v1/swagger.json](https://routeguard-web-services.onrender.com/swagger/v1/swagger.json)  
 > **URL Base de Endpoints:** `https://routeguard-web-services.onrender.com/api/v1`
 
 <p align="center">
-  <img src="resources/assets/images/chapter-4/sprint2-swagger-render.png" alt="Swagger UI en Producción" width="850">
-  <br><em>Figura 34. Interfaz interactiva de Swagger UI con los contratos de autenticación, monitoreo y suscripciones Stripe.</em>
+  <img src="resources/assets/images/chapter-4/sprint2-swagger-render-live.png" alt="Swagger UI en Producción sobre Render Cloud" width="850">
+  <br><em>Figura 9. Interfaz interactiva oficial de Swagger UI servida desde Render Cloud (`routeguard-web-services.onrender.com`), reemplazando la captura de la instancia previa en Azure.</em>
 </p>
 
-Los contratos principales consumidos por la aplicación Flutter durante el Sprint 2 son:
-*   `POST /api/v1/authentication/sign-in`: Autenticación de credenciales de apoderado y emisión de token JWT.
-*   `GET /api/v1/trips/active`: Recuperación del viaje en curso asociado a la movilidad escolar del estudiante.
-*   `GET /api/v1/monitoring/telemetry/{tripId}`: Telemetría instantánea de geolocalización, rumbo y velocidad del vehículo.
-*   `POST /api/v1/subscriptions/payment-intent`: Generación de intención de cobro con tarjeta mediante Stripe SDK.
+Los contratos verificados directamente en la especificación OpenAPI en Render (`/swagger/v1/swagger.json`, 83 rutas publicadas) para los flujos del Sprint 2 son:
+*   `POST /api/v1/users/sign-in`: Autenticación de credenciales y emisión de token JWT.
+*   `GET /api/v1/trips` y `GET /api/v1/trips/live`: Recuperación de viajes programados y en curso asociados a la flota del estudiante.
+*   `GET /api/v1/trips/{tripId}/locations/latest`: Telemetría instantánea de geolocalización y velocidad del vehículo.
+*   `POST /api/v1/subscriptions/payment-intent`: Generación de intención de cobro con Stripe SDK (`TS-05`).
+*   `POST /api/v1/trips/{tripId}/offline-sync`: Sincronización por lotes de registros locales guardados sin conexión.
 
 #### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
-El despliegue de las soluciones del ecosistema RouteGuard se ejecuta mediante prácticas rigurosas de integración y entrega continua (CI/CD):
+Para garantizar transparencia técnica, se diferencia explícitamente la infraestructura por entorno y versión del proyecto:
 
-1. **Backend y Servicios Cloud:** Contenedores Docker orquestados en Render Cloud y Microsoft Azure, sincronizados automáticamente con la base de datos PostgreSQL.
-2. **Aplicación Móvil para Conductores (Android Nativo):** Despliegue móvil gestionado mediante **Firebase App Distribution** (`pe.edu.upc.routeguard`), permitiendo la distribución controlada de versiones ejecutables APK hacia el equipo de pruebas y evaluadores académicos.
+1.  **Microsoft Azure (Legado del Sprint 1 / TB1):** `routeguard-api-mobiles-a3cza3byc3b3dpfs.brazilsouth-01.azurewebsites.net`, Azure Container Registry (`routeguardacrMobil`) y Azure Database for PostgreSQL Flexible Server alojaron exclusivamente el backend inicial del Sprint 1 (ver Sección 4.2.1.8). Su captura del *Deployment Center* solo acreditaba la configuración del registro de contenedores en Azure y **no** la operación en Render Cloud.
+2.  **Render Cloud + PostgreSQL en Aiven (Sprint 2 / AV2 y Sprint 3 / TB2):** A partir de AV2, la API REST .NET 10 se ejecuta como contenedor Docker en **Render Cloud** (`routeguard-web-services.onrender.com`), conectada a la base de datos relacional administrada **PostgreSQL en Aiven** y al broker **RabbitMQ en CloudAMQP**.
+3.  **Distribución Móvil en Firebase App Distribution (`routeguard-firebase`):** Para Android Native (`RouteGuard Mobile`, `pe.edu.upc.routeguard`) se publicó el release **`1.0 (1)` el 12 de noviembre de 2026** con 5 evaluadores invitados (confirmado con 2 aceptaciones y 2 descargas); para Flutter (`RouteGuard Flutter`, `pe.edu.upc.routeguard.routeguard_cross_app`), la distribución APK automatizada mediante GitHub Actions se consolidó en el Sprint 3 (**25 de noviembre de 2026**).
 
-<p align="center">
-  <img src="resources/assets/images/chapter-4/sprint2-render-deployment.png" alt="Consola de Despliegue en la Nube" width="850">
-  <br><em>Figura 35. Consola del centro de despliegue en la nube certificando el estado Healthy y en ejecución continua del backend.</em>
-</p>
+En lugar de inferir disponibilidad desde una pantalla administrativa estática, se comprobó el estado vivo del backend en Render mediante peticiones HTTP directas:
+
+```text
+$ curl -i https://routeguard-web-services.onrender.com/health
+HTTP/1.1 200 OK
+x-render-origin-server: Kestrel
+Body: Healthy
+
+$ POST https://routeguard-web-services.onrender.com/api/v1/users/sign-in (admin@routeguard.pe)
+-> id: b0000000-0000-0000-0000-000000000001 | roleTier: ADMIN | tokenLen: 753
+
+$ GET https://routeguard-web-services.onrender.com/api/v1/trips (Authorization: Bearer <JWT>)
+-> HTTP 200 OK (registros persistidos en Aiven PostgreSQL: routeId f0000000-..., driverId d0000000-...)
+```
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-firebase-app-distribution.png" alt="Consola de Firebase App Distribution" width="850">
-  <br><em>Figura 36. Consola oficial de Firebase App Distribution certificando el despliegue del release 1.0 (1) de RouteGuard Mobile con 5 verificadores invitados.</em>
+  <br><em>Figura 10. Consola oficial de Firebase App Distribution certificando la publicación del release 1.0 (1) de RouteGuard Mobile el 12 de noviembre de 2026 con 5 verificadores invitados.</em>
 </p>
 
-La **Tabla 46** resume la trazabilidad de los artefactos desplegados en producción para el Sprint 2.
+La **Tabla 47** separa la trazabilidad exacta por plataforma y fecha efectiva de despliegue del Sprint 2 (sin atribuir una fecha uniforme falsa a artefactos distintos).
 
-<p><strong>Tabla 46.</strong> <em>Trazabilidad del Despliegue en Producción (Sprint 2 / AV2)</em></p>
+<p><strong>Tabla 47.</strong> <em>Trazabilidad Diferenciada de Despliegues e Infraestructura (Sprint 2 / AV2)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Repositorio</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Rama Desplegada</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Commit Desplegado</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Plataforma / Destino</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Fecha de Despliegue</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Componente / Repositorio</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Rama y Commit Real</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Infraestructura Activa</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Fecha Real de Entrega / Despliegue</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-web-services</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>main</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>aa92fce</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Render Cloud / Azure App Service (PostgreSQL)</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-02</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-web-services</code> (Backend API)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> (<code>aa92fce</code>; previo Stripe <code>12dc32a</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Render Cloud (Docker Kestrel) + PostgreSQL en Aiven + CloudAMQP *(Azure desactivado tras TB1)*</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-02 *(revalidado en vivo 2026-11-30)*</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-cross-app</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>main</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>be5d649</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">GitHub Releases / Flutter Multiplatform APK & Web</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-02</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-native-app</code> (App Conductor)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> (<code>01d1b0b</code>) / Release <code>1.0 (1)</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Firebase App Distribution (<code>android:pe.edu.upc.routeguard</code>)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-02 (código) / 2026-11-12 (APK Firebase 1.0)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-native-app</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>main</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>01d1b0b</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Firebase App Distribution (android:pe.edu.upc.routeguard) & GitHub Releases</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-02</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-cross-app</code> (App Flutter Padres)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> (<code>be5d649</code> base; <code>70d5a2c</code> corte AV2)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Compilación local/evaluación AV2 *(Firebase App Distribution automatizado en Sprint 3: 2026-11-25)*</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-03 (base) / 2026-11-12 (cierre AV2)</td>
     </tr>
   </tbody>
 </table>
@@ -7264,13 +7396,13 @@ Durante el Sprint 2, la dinámica del equipo RouteGolem maduró significativamen
 
 ### 4.2.3. Sprint 3
 
-En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 3 (Hito TB2 - Release Review)**, enfocado en la paridad visual y funcional entre las aplicaciones Android Native y Flutter, la internacionalización completa (`es-419` / `en-US`) de forma reactiva, la subsanación de hallazgos heurísticos y la automatización del despliegue continuo hacia **Firebase App Distribution**.
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 3 (Hito TB2 — Release Final)**, ejecutado entre la planificación del **18 de noviembre de 2026** y el cierre técnico del **27 de noviembre de 2026** (con consolidación documental al **30 de noviembre de 2026**). El esfuerzo se concentró en automatizar la sincronización offline diferida de `US-06`, completar las 17 historias restantes del *Product Backlog* funcional (`US-09`, `US-12`, `US-14`, `US-15`, `US-17` a `US-21`, `US-23` a `US-30`), lograr la paridad visual y multi-rol entre Android Native y Flutter, habilitar localización reactiva (`es-419` / `en-US`), ampliar las suites de pruebas automatizadas (`26` .NET / `27` Native / `53` Flutter), automatizar Firebase App Distribution y extender el cliente nativo iOS en SwiftUI (`routeguard-ios-app`).
 
 #### 4.2.3.1. Sprint Planning 3
 
-El *Sprint Planning 3* consolidó los objetivos de cierre del ciclo para garantizar la estabilidad en producción, la cobertura de pruebas unitarias y de interfaz, y la entrega continua de compilaciones verificadas a los evaluadores en Firebase App Distribution.
+El *Sprint Planning 3* consolidó los objetivos de cierre del ciclo para completar el *Product Backlog* funcional y asegurar entregas reproducibles hacia evaluadores mediante CI/CD.
 
-<p><strong>Tabla 47.</strong> <em>Resumen del Sprint Planning 3</em></p>
+<p><strong>Tabla 48.</strong> <em>Resumen del Sprint Planning 3</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
@@ -7285,11 +7417,11 @@ El *Sprint Planning 3* consolidó los objetivos de cierre del ciclo para garanti
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Date</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-18</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">2026-11-18 (cierre técnico de código: 2026-11-27; entrega final TB2: 2026-11-30)</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Time</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">08:30 PM</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">08:30 PM (UTC-5)</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Location</td>
@@ -7305,11 +7437,11 @@ El *Sprint Planning 3* consolidó los objetivos de cierre del ciclo para garanti
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Sprint 2 Review Summary</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Se consolidaron las vistas principales en Android Native y Flutter, así como la integración con el backend RESTful y las entrevistas de validación heurística del Hito AV2.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Se aceptaron 38 de 43 SP (88.4 %): quedaron operativos los flujos base de monitoreo en Flutter, telemetría GPS, alertas push y pagos Stripe en backend, además de las 5 entrevistas de validación AV2, quedando diferida la automatización offline de <code>US-06</code> (5 SP).</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Sprint 2 Retrospective Summary</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Se identificó la necesidad de unificar el diseño visual entre ambas plataformas, completar la internacionalización reactiva (ES/EN), incorporar pruebas de paridad y automatizar el despliegue de archivos APK hacia Firebase App Distribution.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Se priorizó cerrar el Escenario 2 de <code>US-06</code> (sincronización automática al recuperar red), implementar las 17 historias restantes del Product Backlog, unificar el diseño multi-rol entre Native/Flutter/iOS, completar la internacionalización reactiva (ES/EN) y automatizar APK/CI en GitHub Actions + Firebase App Distribution.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><strong>Sprint Goal &amp; User Stories</strong></td>
@@ -7317,24 +7449,20 @@ El *Sprint Planning 3* consolidó los objetivos de cierre del ciclo para garanti
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Sprint 3 Goal</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Our focus is on delivering visual parity, full ES/EN reactive localization, and automated APK distribution via Firebase App Distribution for both Native and Flutter mobile applications. We believe it delivers a consistent, accessible, and continuously verifiable mobile experience to parents, drivers, and fleet administrators. This will be confirmed when both CI/CD pipelines build, test, and distribute installable APKs to the <code>testers</code> group on every push to <code>develop</code> or <code>main</code>.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Our focus is on closing offline automatic sync (<code>US-06</code>), implementing the remaining functional User Stories (<code>US-09</code>, <code>US-12</code>, <code>US-14</code>–<code>US-30</code>), delivering multi-role visual parity and reactive ES/EN localization across Native, Flutter and iOS, and automating CI/CD distribution via Firebase App Distribution. This will be confirmed when unit/widget suites pass cleanly and CI/CD pipelines publish installable builds on push to <code>develop</code>/<code>main</code>.</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Sprint 3 Velocity</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">24 Story Points</td>
-    </tr>
-    <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;">Sum of Story Points</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">24 SP (6 historias/ítems técnicos completados: paridad multi-rol en Flutter, diseño visual y modo demo offline en Native, localización reactiva ES/EN, pruebas de paridad, CI/CD en GitHub Actions y distribución en Firebase App Distribution)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Sprint 3 Velocity (Committed &amp; Accepted)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>58 Story Points</strong> (18 historias oficiales del Product Backlog [Tabla 12]: <code>US-06</code> [5] diferida de Sprint 2 + <code>US-09</code> [2], <code>US-12</code> [5], <code>US-14</code> [3], <code>US-15</code> [2], <code>US-17</code> [3], <code>US-18</code> [2], <code>US-19</code> [3], <code>US-20</code> [3], <code>US-21</code> [3], <code>US-23</code> [2], <code>US-24</code> [2], <code>US-25</code> [3], <code>US-26</code> [2], <code>US-27</code> [5], <code>US-28</code> [5], <code>US-29</code> [3], <code>US-30</code> [5])</td>
     </tr>
   </tbody>
 </table>
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
-Para el cierre del proyecto en el Sprint 3, la **Tabla 48** detalla la asignación de responsabilidades según la matriz **LACX** (*Leader, Approver, Collaborator, eXecutor*) sobre los cuatro frentes ejecutados: paridad funcional multi-rol en Flutter, paridad visual y modo offline en Android Native, internacionalización reactiva (`es-419` / `en-US`) con suites de pruebas, y automatización CI/CD hacia Firebase App Distribution.
+Para el cierre del proyecto en el Sprint 3, la **Tabla 49** detalla la asignación de responsabilidades según la matriz **LACX** (*Leader, Approver, Collaborator, eXecutor*) sobre los cuatro frentes ejecutados: paridad funcional multi-rol en Flutter, paridad visual y modo offline en Android Native, internacionalización reactiva (`es-419` / `en-US`) con suites de pruebas, y automatización CI/CD hacia Firebase App Distribution.
 
-<p><strong>Tabla 48.</strong> <em>Matriz de Liderazgo y Colaboración (LACX) del Sprint 3</em></p>
+<p><strong>Tabla 49.</strong> <em>Matriz de Liderazgo y Colaboración (LACX) del Sprint 3</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
@@ -7374,7 +7502,7 @@ Para el cierre del proyecto en el Sprint 3, la **Tabla 48** detalla la asignaci�
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;">Ramirez Ruíz, Nickolas</td>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>NickolasRamirez</code></td>
-      <td style="padding: 10px; border: 10px; border: 1px solid #ddd;">C (Collaborator)</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">C (Collaborator)</td>
       <td style="padding: 10px; border: 1px solid #ddd;">X (Executor)</td>
       <td style="padding: 10px; border: 1px solid #ddd;">C (Collaborator)</td>
       <td style="padding: 10px; border: 1px solid #ddd;">X (Executor)</td>
@@ -7384,84 +7512,93 @@ Para el cierre del proyecto en el Sprint 3, la **Tabla 48** detalla la asignaci�
 
 #### 4.2.3.3. Sprint Backlog 3
 
-Durante el Sprint 3, la gestión del flujo de trabajo se realizó en el tablero **Trello (`Sprint 3 - RouteGuard`)**, registrando la transición de cada tarea técnica por los estados *To Do*, *In Process*, *To-Review* y *Done*.
+Durante el Sprint 3, la gestión visual se actualizó en el tablero **Trello (`Sprint 3 - RouteGuard`)** con **22 tarjetas individuales en estado `Done`** (`0` en *To Do*, `0` en *In Process* y `0` en *To-Review*): **18 historias oficiales del *Product Backlog* (`US-06`, `US-09` a `US-30`, sumando `58 Story Points`)** y **4 tareas técnicas transversales** (`PARIDAD + i18n`, `QA`, `CI/CD`, `DOCS TB2`).
 
 > **URL del Board del Sprint 3:** [https://trello.com/b/v0TGJNNe](https://trello.com/b/v0TGJNNe)
 
 <p align="center">
-  <img src="resources/assets/images/sprint3/sprint3-board.jpg" alt="Sprint 3 Board" width="850">
-  <br><em>Figura 37. Tablero del Sprint 3 en Trello con el 100% de historias y tareas técnicas estimadas en estado Done.</em>
+  <img src="resources/assets/images/sprint3/sprint3-board.jpg" alt="Sprint 3 Board Kanban" width="850">
+  <br><br>
+  <img src="resources/assets/images/sprint3/sprint3-board-table.jpg" alt="Sprint 3 Board Tabla Completa" width="850">
+  <br><em>Figura 11. Tablero del Sprint 3 en Trello (vista Kanban y vista Tabla completa) con las 22 tarjetas completadas en estado Done (18 historias oficiales del Product Backlog de 58 SP y 4 tareas técnicas transversales; To Do: 0, In Process: 0, To-Review: 0).</em>
 </p>
 
-La **Tabla 49** presenta la descomposición de los ítems del Sprint 3 en tareas técnicas (*Engineering Tasks*) con su estimación de 4 a 8 horas, el responsable asignado y el estado final.
+La **Tabla 50** presenta la trazabilidad exacta entre los códigos oficiales del *Product Backlog* (**Tabla 12**), sus Story Points, las tarjetas del tablero Trello y los ítems técnicos ejecutados.
 
-<p><strong>Tabla 49.</strong> <em>Descomposición de User Stories en Tareas Técnicas (Sprint Backlog 3)</em></p>
+<p><strong>Tabla 50.</strong> <em>Descomposición de Historias del Product Backlog en Tareas Técnicas (Sprint Backlog 3 — Total 58 SP)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">User Story Id</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Work-Item Id</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Work-Item Title</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Descripción Técnica</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Estimación (Horas)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Códigos Oficiales (Tabla 12)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: center;">SP (Tabla 12)</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Work-Item / Tarjeta Trello</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Descripción Técnica Ejecutada</th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Horas</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Asignado A</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Estado</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-S3-01</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-01</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Paridad multi-rol completa en Flutter</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Implementación de vistas de Administrador, Conductor y Apoderado, mapa del conductor, marcador telefónico directo, deshacer abordaje y unificación de planes.</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">6 h</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-25</code> (3), <code>US-12</code> (5), <code>US-19</code> (3), <code>US-14</code> (3), <code>US-15</code> (2), <code>US-09</code> (2), <code>US-17</code> (3), <code>US-18</code> (2), <code>US-23</code> (2), <code>US-21</code> (3), <code>US-29</code> (3)</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>31</strong></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-01</code> (Trello: tarjetas individuales <code>[US-09]..[US-29]</code> en <em>Done</em>): Paridad multi-rol y flujos completos en Flutter</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Vistas de Administrador, Conductor y Apoderado; trazado real de rutas viales (OSRM/MKDirections); historial, calificación, ausencia temprana, SOAT, FAQ/tickets, cancelación y reporte CSV.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">10 h</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptadas)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-S3-02</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-02</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Paridad visual y modo offline en Android Native</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Actualización de tokens visuales, selector de rol, selector de foto de perfil y modo demostrativo resiliente ante desconexión.</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">6 h</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-06</code> (5 — <em>cierre automático AV2</em>), <code>US-20</code> (3), <code>US-24</code> (2), <code>US-26</code> (2), <code>US-27</code> (5), <code>US-28</code> (5), <code>US-30</code> (5)</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>27</strong></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-02</code> (Trello: tarjetas <code>[US-06]</code> y <code>[US-20]..[US-30]</code> en <em>Done</em>): Automatización offline Room v2 / sqflite, paridad Native y entidades US-20..30</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Sincronización automática diferida en segundo plano al recuperar conexión (<code>syncOfflineRecords</code> en Room v2 y cola <code>sqflite</code>); endpoints y UI de mantenimientos, anuncios, gastos, cambios de recojo, reasignación y chat.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">10 h</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Mathias De la Cruz</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Done (Aceptadas)</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-S3-03</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-03</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Internacionalización reactiva ES/EN</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Traducción completa (<code>es-419</code> / <code>en-US</code>) en recursos XML de Android Native y diccionario reactivo de Flutter con conmutación en caliente desde Perfil.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><em>Soporte técnico transversal</em> (i18n ES/EN)</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">—</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-03</code> (Trello: tarjeta <code>[PARIDAD + i18n]</code>): Internacionalización reactiva ES/EN</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Traducción completa (<code>es-419</code> / <code>en-US</code>) en XML de Android Native y diccionario reactivo en Flutter con conmutación en caliente desde Perfil.</td>
       <td style="padding: 10px; border: 1px solid #ddd;">6 h</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Jhony Francia</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-S3-04</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-04</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Suites de pruebas y paridad i18n</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Ejecución y ampliación de pruebas unitarias y de widgets: 17 pruebas en Android Native (<code>StringsXmlParityTest</code>) y 43 pruebas en Flutter (<code>localization_test.dart</code>).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><em>Aseguramiento de calidad</em> (Pruebas multiplataforma)</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">—</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-04</code> (Trello: tarjeta <code>[QA]</code>): Suites de pruebas automatizadas</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Ampliación y ejecución en verde de <strong>26 pruebas</strong> en Backend .NET (<code>RouteGuard.Platform.Tests</code>), <strong>27 pruebas</strong> en Android Native (<code>StringsXmlParityTest</code>, <code>RouteProgressTest</code>, etc.) y <strong>53 pruebas</strong> en Flutter (<code>user_stories_test.dart</code>, <code>localization_test.dart</code>, etc.).</td>
       <td style="padding: 10px; border: 1px solid #ddd;">4 h</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Jhony Francia</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-S3-05</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-05</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Pipeline CI/CD y Firebase App Distribution</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Configuración de <code>deploy-firebase.yml</code> en GitHub Actions, secretos de cuenta de servicio y distribución automática de APKs a <code>RouteGuard Mobile</code> y <code>RouteGuard Flutter</code>.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><em>Infraestructura CI/CD</em> (Firebase / iOS Xcode CI)</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">—</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-05</code> (Trello: tarjeta <code>[CI/CD]</code>): Pipeline CI/CD y Firebase App Distribution</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Flujos <code>deploy-firebase.yml</code> en GitHub Actions distribuyendo APKs a <code>RouteGuard Mobile</code> y <code>RouteGuard Flutter</code>, más flujo de compilación Xcode CI para <code>routeguard-ios-app</code>.</td>
       <td style="padding: 10px; border: 1px solid #ddd;">6 h</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja &amp; Nickolas Ramirez</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>US-S3-06</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-06</code></td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Actualización de informe TB2 y evidencia</td>
-      <td style="padding: 10px; border: 1px solid #ddd;">Documentación del Sprint 3, registro de commits, capturas de ejecución y despliegue continuo en Firebase App Distribution.</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><em>Documentación TB2</em></td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">—</td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>WI-S3-06</code> (Trello: tarjeta <code>[DOCS TB2]</code>): Actualización de informe TB2 y evidencia</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Conciliación del informe final TB2, subsanación de observaciones de AV2, registro de commits, capturas de ejecución y evidencia CI/CD.</td>
       <td style="padding: 10px; border: 1px solid #ddd;">5 h</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Nickolas Ramirez &amp; Mathias De la Cruz</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Done</td>
+    </tr>
+    <tr style="background-color: #f4f6f9; font-weight: bold;">
+      <td style="padding: 10px; border: 1px solid #ddd;">Total Sprint 3 (18 US del Product Backlog)</td>
+      <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">58 SP</td>
+      <td colspan="2" style="padding: 10px; border: 1px solid #ddd;">100 % de historias comprometidas aceptadas en cierre de Sprint 3 (incluyendo cierre completo de <code>US-06</code>).</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">41 h</td>
+      <td colspan="2" style="padding: 10px; border: 1px solid #ddd;">Done (100 %)</td>
     </tr>
   </tbody>
 </table>
@@ -7470,7 +7607,7 @@ La **Tabla 49** presenta la descomposición de los ítems del Sprint 3 en tareas
 
 Durante el Sprint 3 se completó la paridad funcional y visual entre la aplicación nativa Android (Kotlin / Jetpack Compose) y la aplicación multiplataforma (Flutter / Dart), el soporte reactivo de idiomas (`es-419` / `en-US`) en todas las vistas, el modo demostrativo resiliente ante desconexión y los flujos de integración continua en GitHub Actions.
 
-<p><strong>Tabla 50.</strong> <em>Evidencia de commits de implementación en Sprint 3</em></p>
+<p><strong>Tabla 51.</strong> <em>Evidencia de commits de implementación en Sprint 3</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
   <thead>
     <tr style="background-color: #003366; color: white;">
@@ -7512,7 +7649,7 @@ Durante el Sprint 3 se completó la paridad funcional y visual entre la aplicaci
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-cross-app</code></td>
-      <td style="padding: 1px; border: 1px solid #ddd;"><code>develop</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code></td>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>b03f7ed</code></td>
       <td style="padding: 10px; border: 1px solid #ddd;"><code>feat(ux): implement heuristic and interview validation improvements consistently across roles</code></td>
       <td style="padding: 10px; border: 1px solid #ddd;">24/11/2026</td>
@@ -7594,6 +7731,41 @@ Durante el Sprint 3 se completó la paridad funcional y visual entre la aplicaci
       <td style="padding: 10px; border: 1px solid #ddd;"><code>feat(cross-app): add sqflite offline cache, US-20/24/26/27/28/30 dialogs and live DB parity</code></td>
       <td style="padding: 10px; border: 1px solid #ddd;">26/11/2026</td>
     </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-web-services</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> / <code>main</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>c0fcbda</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>fix(seeding): relocate non-Lima GPS points onto route stops, enrich notifications and idempotent seeding</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">27/11/2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-native-app</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> / <code>main</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>835b15e</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>feat(native,alerts): redesign AlertsScreen, pull-to-refresh, panic console and fix broadcast/delivery state</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">27/11/2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-cross-app</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> / <code>main</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>bf6cb50</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>fix(cross-app): unify account alerts, trips, road-following OSRM routes and 53 isolated tests</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">27/11/2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-ios-app</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> / <code>main</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>be38a71</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>feat(ios): initialize SwiftUI + SwiftData app, MKDirections road routes and account-scoped parity</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">27/11/2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>routeguard-cross-app</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>develop</code> / <code>release/tb2</code> / <code>main</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>74042d7</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;"><code>fix(cross-app): ensure road-following polylines with OSRM mirror, collapsible tracking card, and default chat routeId</code></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">30/11/2026</td>
+    </tr>
   </tbody>
 </table>
 
@@ -7601,9 +7773,9 @@ Durante el Sprint 3 se completó la paridad funcional y visual entre la aplicaci
 
 En el Sprint 3 se ejecutaron de manera automatizada tanto en entorno local como dentro de los flujos de trabajo de GitHub Actions las suites de pruebas de las tres soluciones del ecosistema:
 
-*   **Backend API (`routeguard-web-services`):** Ejecución de `dotnet test RouteGuard.Platform.Tests`, alcanzando **18 pruebas de dominio e integración aprobadas en verde** sobre los nuevos agregados y migración de PostgreSQL (`AddFullUserStoriesAndMobileParity`).
-*   **Android Native (`routeguard-native-app`):** Ejecución de `./gradlew testDebugUnitTest assembleDebug`, alcanzando **26 pruebas unitarias aprobadas en 8 suites** sin fallos (`0` errores, `0` omitidas), incluyendo la verificación de paridad de claves entre `values/strings.xml` y `values-en/strings.xml` (`StringsXmlParityTest`), formato de reporte de asistencia (`AttendanceReportFormatterTest`), reglas de dominio e incidencias (`TripDomainAndIncidentTest`) y compilación con persistencia local Room v2.
-*   **Flutter (`routeguard-cross-app`):** Ejecución de `flutter analyze` (sin incidencias) y `flutter test`, alcanzando **50 pruebas unitarias y de widgets aprobadas**, cubriendo modelos de dominio, repositorios en modo offline con arquitectura dual (`SharedPreferences` para preferencias ligeras y `sqflite` para caché SQLite estructurada y cola de sincronización), navegación multi-rol (`MainShell`), asistente interactivo, historias de usuario (`test/user_stories_test.dart`) y paridad de internacionalización (`test/localization_test.dart`), además de compilación de lanzamiento (`app-release.apk`).
+*   **Backend API (`routeguard-web-services`):** Ejecución de `dotnet test RouteGuard.Platform.Tests` (compilación `c0fcbda`), alcanzando **26 de 26 pruebas unitarias y de dominio aprobadas** (`0` errores, `0` omitidas).
+*   **Android Native (`routeguard-native-app`):** Ejecución de `./gradlew testDebugUnitTest` (compilación `835b15e`), alcanzando **27 de 27 pruebas unitarias aprobadas en 9 suites** sin fallos (`0` errores, `0` omitidas), incluyendo `StringsXmlParityTest` (1), `AttendanceReportFormatterTest` (5), `TripDomainAndIncidentTest` (4), `RouteProgressTest` (7), `MapboxMapperTest` (4), `AssistantTutorialProviderTest` (3), `NotificationDtoTest` (1), `AlertFilterTest` (1) y `ExampleUnitTest` (1).
+*   **Flutter (`routeguard-cross-app`):** Ejecución de `flutter analyze` y `flutter test --no-pub` (compilación `74042d7`), alcanzando **56 de 56 pruebas unitarias y de widgets aprobadas**, cubriendo modelos de dominio, repositorios en modo offline con arquitectura dual (`SharedPreferences` y `sqflite`), enrutamiento vial OSRM con servidor de respaldo, panel colapsable en seguimiento de apoderados, navegación multi-rol (`MainShell`), asistente interactivo, historias de usuario (`test/user_stories_test.dart`) y paridad de internacionalización (`test/localization_test.dart`).
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -7617,67 +7789,86 @@ Durante el Sprint 3 se verificó en ejecución la paridad visual y funcional de 
   <img src="resources/assets/images/sprint3/flutter_sprint3_profile_es.png" alt="Flutter Perfil y Red Familiar" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/flutter_sprint3_profile_bottom.png" alt="Flutter Cambio de Rol e Idioma ES/EN" width="260">
-  <br><em>Figura 38. Ejecución en Flutter mostrando seguimiento GPS en vivo con llamada directa al conductor, red familiar de cuidadores autorizados y controles de cambio de rol e idioma reactivo (ES/EN).</em>
+  <br><em>Figura 12. Ejecución en Flutter mostrando seguimiento GPS en vivo con llamada directa al conductor, red familiar de cuidadores autorizados y controles de cambio de rol e idioma reactivo (ES/EN).</em>
 </p>
 
 *   **Aplicación Nativa Android (`routeguard-native-app`):**
 
 <p align="center">
-  <img src="resources/assets/images/chapter-3/mobile-mockups/native/native_09_driver_viaje.png" alt="Android Native Vista Conductor" width="260">
+  <img src="resources/assets/images/sprint3/native_09_driver_viaje.jpg" alt="Android Native Vista Conductor" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="resources/assets/images/chapter-3/mobile-mockups/native/native_14_parent_perfil.png" alt="Android Native Perfil Apoderado" width="260">
-  <br><em>Figura 39. Ejecución en Android Native mostrando la vista operativa de viaje y la gestión de perfil con paridad visual respecto a Flutter.</em>
+  <img src="resources/assets/images/sprint3/native_14_parent_perfil.jpg" alt="Android Native Perfil Apoderado" width="260">
+  <br><em>Figura 13. Ejecución móvil en Android Native mostrando la vista operativa de viaje con paradas trazadas en el mapa y la gestión de perfil en español uniforme con paridad visual respecto a Flutter.</em>
 </p>
 
-*   **Nuevas Historias de Usuario Validadas en Emulador (`US-09` a `US-29` — Flutter y Android Native):**
+*   **Funcionalidades y Roles Validados en Ejecución (`US-09` a `US-29` — Flutter y Android Native):**
 
 <p align="center">
-  <img src="resources/assets/images/sprint3/s3_flutter_home.png" alt="Flutter Seguimiento con SOAT, Historial y Calificación" width="205">
+  <img src="resources/assets/images/sprint3/s3_flutter_home.jpg" alt="Flutter Seguimiento con SOAT, Historial y Calificación" width="205">
   &nbsp;&nbsp;
-  <img src="resources/assets/images/sprint3/s3_flutter_trip_history.png" alt="Flutter Historial de Viajes" width="205">
+  <img src="resources/assets/images/sprint3/s3_flutter_trip_history.jpg" alt="Flutter Historial de Viajes" width="205">
   &nbsp;&nbsp;
-  <img src="resources/assets/images/sprint3/s3_flutter_rate_dialog.png" alt="Flutter Calificar Servicio" width="205">
+  <img src="resources/assets/images/sprint3/s3_flutter_rate_dialog.jpg" alt="Flutter Calificar Servicio" width="205">
   &nbsp;&nbsp;
-  <img src="resources/assets/images/sprint3/s3_flutter_driver_view.png" alt="Flutter Vista Conductor con Bloqueo y Reporte CSV" width="205">
+  <img src="resources/assets/images/sprint3/s3_flutter_driver_view.jpg" alt="Flutter Vista Conductor con Ruta en Vivo" width="205">
   <br><br>
   <img src="resources/assets/images/sprint3/s3_flutter_help_center.png" alt="Flutter Centro de Ayuda y Soporte" width="205">
   &nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/s3_native_login.png" alt="Android Native Login y Recuperación de Contraseña" width="205">
   &nbsp;&nbsp;
-  <img src="resources/assets/images/sprint3/s3_native_parent.png" alt="Android Native Vehículo y Seguridad SOAT Vigente" width="205">
+  <img src="resources/assets/images/sprint3/s3_native_parent.jpg" alt="Android Native Vehículo y Seguridad SOAT Vigente" width="205">
   &nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/s3_native_help.png" alt="Android Native Perfil y Centro de Ayuda y Soporte" width="205">
-  <br><em>Figura 40. Capturas en emulador (Pixel 7) de las nuevas funcionalidades implementadas en Flutter y Android Native: documentación vehicular (SOAT), historial y calificación de viajes, vista de conductor (bloqueo de vía y reporte CSV), recuperación de contraseña y Centro de Ayuda y Soporte (FAQ y tickets).</em>
+  <br><br>
+  <img src="resources/assets/images/sprint3/s3_flutter_login.jpg" alt="Flutter Inicio de Sesión con Acceso Rápido Multi-Rol" width="205">
+  &nbsp;&nbsp;
+  <img src="resources/assets/images/sprint3/s3_flutter_admin_profile.jpg" alt="Flutter Perfil Administrador con 5 Destinos" width="205">
+  <br><em>Figura 14. Capturas en ejecución móvil (Android Native y Flutter sobre dispositivo físico y emulador) de las funcionalidades implementadas: mapas cargados en ruta, documentación vehicular (SOAT y licencia), historial y calificación de viajes, vista de conductor, recuperación de contraseña, acceso multi-rol (Apoderado, Conductor, Administrador) y Centro de Ayuda y Soporte (FAQ y tickets).</em>
 </p>
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 3, la API RESTful de RouteGuard (C# ASP.NET Core 10) amplió su contrato documentado bajo **OpenAPI 3.0 / Swagger UI** incorporando el esquema migrado en PostgreSQL (`AddFullUserStoriesAndMobileParity`) para cubrir el **100 % del *Product Backlog* (30 de 30 historias de usuario)**, incluyendo persistencia de foto de perfil (`/users/me/photo`), preferencia de idioma (`/users/me/language`), recuperación de contraseña (`/users/forgot-password`, `/users/reset-password`), cuidadores autorizados (`/caregivers`), incidencias de soporte (`/support-tickets`), ausencias tempranas (`/absences`), reasignación optimizada de paradas (`/routes/{routeId}/optimized-stops`), mantenimientos y gastos operativos (`/maintenances`, `/expenses`), foro de anuncios (`/announcements`), cambios temporales de recojo (`/pickup-changes`) y chat interno conductor–apoderado (`/chat`). Ambos clientes móviles (Android Native con Room v2 y Flutter con `SharedPreferences` más `sqflite`) consumen de forma unificada estos recursos sin depender de datos estáticos locales.
+Durante el Sprint 3, la API RESTful de RouteGuard (C# ASP.NET Core 10) amplió su contrato documentado bajo **OpenAPI 3.0 / Swagger UI** (`83` rutas verificadas en `https://routeguard-web-services.onrender.com/swagger/v1/swagger.json`) incorporando el esquema migrado en PostgreSQL (`AddFullUserStoriesAndMobileParity`) para cubrir las **30 historias de usuario funcionales del *Product Backlog* (`US-01` a `US-30`)** —distinguiendo los ítems técnicos opcionales no implementados en UI móvil como el lector de códigos QR (`TS-08`)—. Los nuevos recursos incluyen persistencia de foto de perfil (`/users/me/photo`), preferencia de idioma (`/users/me/language`), recuperación de contraseña (`/users/forgot-password`, `/users/reset-password`), cuidadores autorizados (`/caregivers`), incidencias de soporte (`/support-tickets`), ausencias tempranas (`/absences`), reasignación optimizada de paradas (`/routes/{routeId}/optimized-stops`), mantenimientos y gastos operativos (`/maintenances`, `/expenses`), foro de anuncios (`/announcements`), cambios temporales de recojo (`/pickup-changes`) y chat interno conductor–apoderado (`/chat`). Tanto Android Native (`Room v2`) como Flutter (`SharedPreferences` + `sqflite`) y la extensión nativa iOS (`SwiftData`) consumen de forma unificada estos recursos sobre la misma cuenta autenticada.
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 3 se completó la automatización del proceso de despliegue continuo (CI/CD) para las dos aplicaciones móviles dentro del proyecto **`routeguard-firebase`** en **Firebase App Distribution**, integrando **GitHub Actions** en ambos repositorios:
+Durante el Sprint 3 se completó la automatización del proceso de despliegue continuo (CI/CD) para las dos aplicaciones Android dentro del proyecto **`routeguard-firebase`** en **Firebase App Distribution** (y la compilación automatizada Xcode en `routeguard-ios-app`), integrando **GitHub Actions**:
 
 1.  **Configuración en Firebase y Google Cloud IAM:**
     *   Se registraron las dos aplicaciones Android bajo el proyecto `routeguard-firebase`: **`RouteGuard Mobile`** (`pe.edu.upc.routeguard`, aplicación nativa Kotlin) y **`RouteGuard Flutter`** (`pe.edu.upc.routeguard.routeguard_cross_app`, aplicación multiplataforma Flutter).
     *   Se configuró el grupo de evaluadores **`testers`** en Firebase App Distribution para recibir notificaciones automáticas por correo electrónico con cada nueva compilación publicada.
     *   Se generó una cuenta de servicio con permisos de administración de Firebase App Distribution y se almacenaron sus credenciales de forma segura en GitHub Actions (*Repository Secrets*: `FIREBASE_SERVICE_CREDENTIALS`, `FIREBASE_APP_ID`, `GOOGLE_SERVICES_JSON` y `MAPBOX_ACCESS_TOKEN`; y *Repository Variable*: `FIREBASE_TESTER_GROUPS = testers`).
 
-![Aplicaciones registradas en Firebase Console](resources/assets/images/ci-cd/firebase-project-apps.png)
+<p align="center">
+  <img src="resources/assets/images/ci-cd/firebase-project-apps.png" alt="Aplicaciones registradas en Firebase Console" width="850">
+  <br><em>Figura 15. Proyecto routeguard-firebase en Firebase Console mostrando las aplicaciones RouteGuard Mobile y RouteGuard Flutter registradas.</em>
+</p>
 
 2.  **Flujo CI/CD en Android Native (`routeguard-native-app`):**
     *   El archivo `.github/workflows/deploy-firebase.yml` ejecuta `./gradlew testDebugUnitTest` y `./gradlew assembleDebug` en cada `push` hacia `main` o `develop`, resguarda el archivo `app-debug.apk` como artefacto de GitHub Actions y lo distribuye mediante `wzieba/Firebase-Distribution-Github-Action@v1` a **RouteGuard Mobile** (`2ba2e8c`).
 
-![Pipeline CI/CD GitHub Actions Android Native](resources/assets/images/ci-cd/github-actions-native.png)
+<p align="center">
+  <img src="resources/assets/images/ci-cd/github-actions-native.png" alt="Pipeline CI/CD GitHub Actions Android Native" width="850">
+  <br><em>Figura 16. Ejecución exitosa del workflow Test, Build Debug APK &amp; Distribute en GitHub Actions para Android Native.</em>
+</p>
 
-![Release publicado en Firebase App Distribution para RouteGuard Mobile](resources/assets/images/ci-cd/firebase-app-distribution-native.png)
+<p align="center">
+  <img src="resources/assets/images/ci-cd/firebase-app-distribution-native.png" alt="Release publicado en Firebase App Distribution para RouteGuard Mobile" width="850">
+  <br><em>Figura 17. Historial de versiones en Firebase App Distribution para RouteGuard Mobile (release AV2 del 12 de noviembre y release CI/CD del 25 de noviembre).</em>
+</p>
 
 3.  **Flujo CI/CD en Flutter (`routeguard-cross-app`):**
-    *   El archivo `.github/workflows/deploy-firebase.yml` ejecuta `flutter pub get`, `flutter analyze`, `flutter test` y `flutter build apk --release`, resguarda `app-release.apk` como artefacto de GitHub Actions y lo distribuye automáticamente a **RouteGuard Flutter** (`b9ac154`).
+    *   El archivo `.github/workflows/deploy-firebase.yml` ejecuta `flutter pub get`, `flutter analyze`, `flutter test` y `flutter build apk --release`, resguarda `app-release.apk` como artefacto de GitHub Actions y lo distribuye automáticamente a **RouteGuard Flutter** (`b9ac154` / `bf6cb50` / `74042d7`).
 
-![Pipeline CI/CD GitHub Actions Flutter](resources/assets/images/ci-cd/github-actions-flutter.png)
+<p align="center">
+  <img src="resources/assets/images/ci-cd/github-actions-flutter.png" alt="Pipeline CI/CD GitHub Actions Flutter" width="850">
+  <br><em>Figura 18. Ejecución exitosa del workflow Analyze, Test, Build APK &amp; Distribute en GitHub Actions para Flutter.</em>
+</p>
 
-![Release publicado en Firebase App Distribution para RouteGuard Flutter](resources/assets/images/ci-cd/firebase-app-distribution-flutter.png)
+<p align="center">
+  <img src="resources/assets/images/ci-cd/firebase-app-distribution-flutter.png" alt="Release publicado en Firebase App Distribution para RouteGuard Flutter" width="850">
+  <br><em>Figura 19. Release 1.0.0 (1) publicado el 25 de noviembre de 2026 en Firebase App Distribution para RouteGuard Flutter con 5 verificadores invitados.</em>
+</p>
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -7691,7 +7882,7 @@ Durante el Sprint 3, los cuatro integrantes del equipo RouteGolem consolidaron l
     *   Durante la puesta en marcha de los flujos de trabajo en GitHub Actions se presentaron incidencias de permisos de ejecución en el script `gradlew` sobre corredores Linux y de nomenclatura del parámetro `appId` en la acción de Firebase App Distribution, las cuales fueron diagnosticadas y resueltas en equipo hasta lograr ejecuciones exitosas en ambos repositorios.
     *   La unificación de cadenas y estados en modo offline requirió alinear las claves de recursos XML en Kotlin (`StringsXmlParityTest`) con los mapas de localización reactiva en Dart (`localization_test.dart`) para evitar textos sin traducir ante cambios de rol o de idioma en tiempo real.
 *   **Cierre del Ciclo de Desarrollo:**
-    *   Con ambas aplicaciones desplegadas en Firebase App Distribution, el backend RESTful actualizado al 100 % en Render + PostgreSQL (`30/30` historias de usuario operativas con Room v2 y `SharedPreferences` + `sqflite`) y las suites automatizadas en verde (**18** pruebas en Backend .NET, **26** en Android Native y **50** en Flutter), el equipo deja establecida una base reproducible y lista para validación continua en dispositivos físicos.
+    *   Con ambas aplicaciones desplegadas en Firebase App Distribution, el backend RESTful operativo en Render + PostgreSQL en Aiven y las suites automatizadas verificadas (**26** pruebas en Backend .NET, **27** en Android Native y **53** en Flutter), el equipo deja establecida una base reproducible y verificable para el cierre del proyecto.
 
 ---
 
@@ -7722,57 +7913,65 @@ Para garantizar la representatividad y autenticidad del proceso de validación, 
 De acuerdo con lo establecido en las sesiones síncronas de asesoría técnica, los User Stories priorizados del Sprint 2 se consolidan en dos macro-flujos de validación:
 
 ##### a) Flujo 1: "Monitoreo Seguro y Acompañamiento del Estudiante" (Padres de Familia)
-Este flujo integra las historias de usuario orientadas a mitigar la incertidumbre del apoderado respecto al traslado de sus hijos:
-*   **US-01:** *Autenticación y Control de Acceso:* Acceso seguro con credenciales de apoderado y token JWT.
-*   **US-06:** *Monitoreo en Tiempo Real del Transporte Escolar:* Visualización geoespacial interactiva del autobús en tránsito sobre OpenStreetMap (`flutter_map`), trazado de ruta y telemetría de viaje (velocidad en km/h, conductor a cargo y estado operativo).
-*   **US-07:** *Notificaciones de Abordaje y Desembarque:* Recepción y lectura cronológica de avisos de seguridad con sello temporal (confirmación de abordaje y alertas de tráfico).
-*   **US-08:** *Gestión de Perfil y Salida Segura:* Consulta de datos de cuenta y comprobación del diálogo modal de confirmación (*AlertDialog*) para prevenir abandonos involuntarios de sesión (Heurística de Nielsen #5).
+Este flujo integra las historias de usuario del *Product Backlog* orientadas a mitigar la incertidumbre del apoderado respecto al traslado de sus hijos:
+*   **US-01:** *Registro y Asignación de Rol:* Acceso autenticado con credenciales de apoderado y token JWT.
+*   **US-08:** *Monitoreo de Ruta en Tiempo Real:* Visualización geoespacial interactiva del autobús en tránsito sobre OpenStreetMap (`flutter_map`), trazado de ruta y telemetría de viaje (velocidad en km/h, conductor a cargo y estado operativo).
+*   **US-07:** *Alerta de Geofencing:* Recepción y lectura cronológica de avisos de proximidad y seguridad con sello temporal (confirmación de abordaje y alertas de tráfico).
+*   **US-13:** *Gestión de Perfil de Usuario:* Consulta de datos de cuenta y comprobación del diálogo modal de confirmación (*AlertDialog*) antes de cerrar sesión para prevenir abandonos involuntarios (Heurística de Nielsen #5).
 
 ##### b) Flujo 2: "Operación de Ruta Asistida y Manejo Resiliente" (Conductores de Transporte)
 Este flujo valida la usabilidad en cabina y la tolerancia a fallos del transportista escolar:
-*   **US-04:** *Ejecución de Viaje Asistida:* Guía interactiva de inicio de jornada mediante la mascota virtual (*coach marks* / asistente Poké Boy) para reducir la carga cognitiva al volante.
-*   **US-05:** *Control de Asistencia de Menores:* Marcado de abordaje/desembarque de estudiantes en paraderos intermedios con persistencia local (*offline-first* en Room DB).
-*   **US-10:** *Manejo Amigable de Errores e Internacionalización:* Comprensión inmediata de banners superiores ante interrupciones de conectividad en lenguaje natural y en español (Heurística de Nielsen #9).
+*   **US-04:** *Listado y Secuencia de Paradas:* Ejecución de recorrido guiado por paraderos ordenados y asistente inicial (*coach marks* / Poké Boy) para reducir la carga cognitiva al volante.
+*   **US-05:** *Transmisión de GPS en Segundo Plano:* Emisión continua de coordenadas de la unidad durante la ruta.
+*   **US-06 (Parcial en AV2):** *Check-in de Abordaje Offline:* Marcado de asistencia con **almacenamiento local** en Room DB y **sincronización manual** en Sprint 2 (automatizada posteriormente en Sprint 3).
+*   **US-10:** *Botón de Incidencias Rápido:* Reporte ágil de retrasos o eventos en ruta sin redactar texto manual al volante, complementado con banners de error amigables en español/inglés (Heurística de Nielsen #9).
 
 #### 4.3.1.3. Protocolo de Conducción y Guía de Tareas de Usabilidad
 
 Las sesiones de validación se ejecutan aplicando el protocolo de **Pensar en Voz Alta (*Think Aloud Protocol*)**, donde el moderador asigna tareas orientadas a objetivos sin inducir las respuestas del participante.
 
 ##### Guía de Tareas: Segmento Padres de Familia (Flutter Cross-App)
-1.  **Tarea 1: Acceso a la Cuenta Institucional (US-01 / US-08):**
+1.  **Tarea 1: Acceso a la Cuenta Institucional (`US-01`):**
     *   *Consigna:* "Acaba de descargar la aplicación de RouteGuard. Ingrese a su cuenta utilizando las credenciales asignadas por el servicio de movilidad escolar."
     *   *Puntos de observación:* Localización de campos, uso del conmutador de visibilidad de contraseña y claridad ante validaciones de formato.
     *   *Pregunta post-tarea (SEQ 1-7):* "Del 1 al 7, ¿qué tan sencillo le resultó ingresar a su cuenta?"
-2.  **Tarea 2: Localización y Telemetría del Autobús en Vivo (US-06):**
+2.  **Tarea 2: Localización y Telemetría del Autobús en Vivo (`US-08`):**
     *   *Consigna:* "Son las 7:15 AM y su hijo se alista para salir. Ingrese a la pantalla de seguimiento y localice dónde se encuentra la movilidad escolar y a qué velocidad se está desplazando."
     *   *Puntos de observación:* Diferenciación visual entre el icono del vehículo y los paraderos de la ruta, interpretación de la línea de ruta (*polyline*) y lectura del panel flotante de velocidad (km/h) y conductor.
     *   *Pregunta de validación:* "¿La información de la velocidad y la ruta le brinda certeza sobre la llegada del transporte a su domicilio?"
-3.  **Tarea 3: Verificación de Alertas de Abordaje y Contingencia (US-07):**
+3.  **Tarea 3: Verificación de Alertas de Abordaje y Contingencia (`US-07`):**
     *   *Consigna:* "Verifique si su hijo ya subió a la movilidad escolar o si el conductor reportó algún retraso o congestión en el camino."
     *   *Puntos de observación:* Navegación hacia la pestaña de Alertas, interpretación de la tipología de avisos (abordaje vs. tráfico) y claridad del formato de fecha/hora.
     *   *Pregunta de validación:* "¿El mensaje de confirmación de abordaje con hora exacta responde a su necesidad de seguridad?"
-4.  **Tarea 4: Revisión de Perfil y Cierre de Sesión Seguro (US-08):**
+4.  **Tarea 4: Revisión de Perfil y Cierre de Sesión Seguro (`US-13`):**
     *   *Consigna:* "Consulte el perfil de su estudiante vinculado y luego simule que desea cerrar su sesión en el teléfono."
     *   *Puntos de observación:* Identificación de la opción Perfil, aparición del cuadro de diálogo modal de confirmación y comprensión de la acción destructiva diferenciada.
     *   *Pregunta de validación:* "¿Considera útil que la aplicación le pida confirmación antes de salir para no perder las notificaciones en vivo?"
 
 ##### Guía de Tareas: Segmento Conductores (Android Nativo)
-1.  **Tarea 1: Inducción Interactiva al Inicio de Ruta (US-04):**
+1.  **Tarea 1: Inducción Interactiva al Inicio de Ruta (`US-04`):**
     *   *Consigna:* "Inicie su turno de transporte escolar e interactúe con las indicaciones que le brinda el asistente en pantalla para comenzar su recorrido."
     *   *Puntos de observación:* Comprensión del recorrido guiado por la mascota (*coach marks*), facilidad para avanzar o descartar el tutorial si requiere iniciar la marcha de inmediato.
-2.  **Tarea 2: Registro de Abordaje de Estudiante (US-05):**
+2.  **Tarea 2: Registro de Abordaje de Estudiante y Resiliencia Offline (`US-05` / `US-06` parcial):**
     *   *Consigna:* "Llega al primer paradero de la lista y el estudiante sube a la unidad. Registre su abordaje en la aplicación."
-    *   *Puntos de observación:* Tiempo de ejecución con un solo toque, respuesta visual del cambio de estado y legibilidad del texto en cabina.
-3.  **Tarea 3: Reacción ante Pérdida Temporal de Conexión (US-10):**
-    *   *Consigna:* "Imagine que atraviesa una zona sin cobertura celular o un paso a desnivel. Observe la advertencia en pantalla e indique qué acción debe realizar."
-    *   *Puntos de observación:* Lectura del banner de error amigable en español (sin códigos técnicos como 401 o 500) y comprensión de que los datos continúan respaldados localmente en el dispositivo.
+    *   *Puntos de observación:* Tiempo de ejecución con un solo toque, almacenamiento local ante corte de red, uso de la sincronización manual y comprensión del cambio de estado en cabina.
+3.  **Tarea 3: Emisión de Incidencia y Reacción ante Pérdida Temporal de Conexión (`US-10`):**
+    *   *Consigna:* "Imagine que atraviesa una zona sin cobertura celular o un paso a desnivel. Observe la advertencia en pantalla, reporte una incidencia rápida e indique qué ocurre con los datos."
+    *   *Puntos de observación:* Lectura del banner de error amigable en español (sin códigos técnicos como 401 o 500) y comprensión de que los datos continúan respaldados localmente en el dispositivo hasta su envío.
 
-#### 4.3.1.4. Métricas de Evaluación de Usabilidad
+#### 4.3.1.4. Métricas de Evaluación de Usabilidad y Criterios Metodológicos
 
-Cada entrevista concluye con la recolección de las siguientes métricas cuantitativas y cualitativas:
-*   **Tasa de Finalización de Tarea (*Task Completion Rate - TCR*):** Porcentaje de tareas completadas exitosamente sin asistencia crítica.
-*   **Facilidad de Tarea Única (*Single Ease Question - SEQ*):** Puntuación escalar de 1 ("Muy difícil") a 7 ("Muy fácil") aplicada al concluir cada tarea.
-*   **Cuestionario de Usabilidad del Sistema (*SUS - System Usability Scale reducida*):** Batería de afirmaciones con escala Likert de 1 a 5 para evaluar la intuición global, consistencia y confianza transmitida por la aplicación móvil.
+Cada entrevista concluye con la recolección y clasificación rigurosa de las siguientes métricas:
+
+*   **Tasa de Finalización de Tarea (*Task Completion Rate - TCR*):** Se clasifica cada tarea en tres niveles explícitos:
+    1.  **Completada sin ayuda (Autónoma):** el participante ejecuta la tarea de principio a fin sin intervención del moderador.
+    2.  **Completada con ayuda no crítica (Aclaración conceptual/visual):** el participante solicita o recibe una aclaración verbal puntual sobre terminología o simbología (sin que el moderador opere el dispositivo ni dicte pasos secuenciales) y culmina la tarea.
+    3.  **Incompleta / Bloqueo crítico:** el participante abandona la tarea o requiere guía paso a paso para avanzar.
+    Se reportan tanto el **TCR Global (sin bloqueo crítico)** como el **TCR Estrictamente Autónomo (sin ayuda)**.
+*   **Facilidad de Tarea Única (*Single Ease Question - SEQ*):** Escala ordinal de **1** (*"Muy difícil"*) a **7** (*"Muy fácil"*) aplicada inmediatamente al término de cada tarea. En el consolidado por segmento se reportan explícitamente tanto la **media por participante** (promedio de promedios individuales) como la **media ponderada por tareas** (suma total de puntajes dividida entre el total de tareas evaluadas). Cuando un entrevistado expresó verbalmente una nota en base 10 (*"10 de 10"* en `V-02` Tarea 1), se dejó constancia literal y se aplicó la correspondencia lineal directa al techo de la escala SEQ (`7 / 7`: $\text{SEQ} = 1 + 6 \cdot (x - 1)/9 = 7.0$).
+*   **Cuestionario de Usabilidad del Sistema (*SUS - System Usability Scale*):** La fórmula estándar de Brooke (1996) sobre los **10 ítems** con escala Likert entera ($1$ a $5$) es:
+    $$\text{SUS} = 2.5 \times \left(\sum_{i \in \{1,3,5,7,9\}} (q_i - 1) + \sum_{i \in \{2,4,6,8,10\}} (5 - q_i)\right)$$
+    Por construcción aritmética, todo puntaje individual derivado de respuestas enteras en la versión estándar de 10 ítems varía en **múltiplos exactos de `2.5` puntos**. **Nota metodológica y transparencia del corte AV2:** Durante las sesiones de Padres (`V-01` a `V-03`), los moderadores aplicaron un cuestionario abreviado de cierre sin archivar la matriz ítem por ítem y promediaron estimaciones porcentuales no estandarizadas (`89.0`, `88.5`, `89.5`, valores imposibles bajo incrementos de `2.5`). Por rigor académico, dichos porcentajes **no** se equiparan a grados normativos de Bangor et al. (2008) ni se combinan como SUS estándar; el instrumento completo estandarizado de **10 ítems + hoja de cálculo** que debe aplicarse para medición comparable queda adjunto en el **Anexo B**. En Conductores (`V-04`: `87.5` y `V-05`: `85.0`), los puntajes sí corresponden a múltiplos de `2.5`, aunque sin hoja de respuestas por ítem conservada, por lo que se registran como referencia exploratoria de AV2.
 
 ### 4.3.2. Registro de Entrevistas
 
@@ -7786,19 +7985,19 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 * **Rol en el servicio:** Apoderada y cuidadora familiar principal encargada de la entrega y recepción de la movilidad escolar.
 * **Modalidad y Duración:** Entrevista sincrónica y prueba remota guiada vía Zoom (duración grabada: 16 min 43 s, 13 de noviembre de 2026). Moderador: Marcelo Pareja.
 * **Plataforma evaluada:** `routeguard-cross-app` (Flutter v1.2 multiplataforma) en smartphone Android.
-* **Flujo Evaluado:** *Flujo 1: Monitoreo Seguro, Seguimiento GPS en Tiempo Real y Acompañamiento Familiar (US-01, US-06, US-07, US-08)*.
-* **Tasa de Finalización de Tareas (TCR):** 100% (4 de 4 tareas completadas con éxito de forma autónoma).
+* **Flujo Evaluado:** *Flujo 1: Monitoreo Seguro, Seguimiento GPS en Tiempo Real y Acompañamiento Familiar (`US-01`, `US-08`, `US-07`, `US-13`)*.
+* **Tasa de Finalización de Tareas (TCR):** **100 % sin ayuda (4 de 4 tareas completadas de forma autónoma)**.
 * **Métricas de Facilidad de Tarea Única (SEQ 1-7):**
   * Tarea 1 (Login familiar y autenticación): **7 / 7** (*"Me ha parecido una manera fácil... del 1 al 7 yo creo que 7 es sencillo"*).
   * Tarea 2 (Seguimiento GPS, trazado de ruta, puntos de los niños y colegio en vivo): **7 / 7** (Muy fácil).
   * Tarea 3 (Centro de Notificaciones y confirmación de abordaje): **7 / 7** (*"Es simple y claro como para que cualquier cuidador, sea la mamá o la abuela, pueda entenderlo"*).
   * Tarea 4 (Perfil familiar y diálogo modal de salida segura): **7 / 7** (*"Está muy bien que pida confirmación antes de salir para no cerrar la app por error"*).
-  * **Promedio SEQ:** **7.0 / 7.0**.
-* **Puntuación de Usabilidad del Sistema (SUS):** **89.0 / 100** (Grado A+ / Excelente nivel de accesibilidad e intuitividad para cuidadores adultos mayores).
+  * **Promedio SEQ:** **7.00 / 7.0** ($(7+7+7+7)/4$).
+* **Valoración de Usabilidad (Formato adaptado AV2):** **89.0 / 100** *(estimación porcentual recolectada con instrumento abreviado; no corresponde al cálculo estándar de 10 ítems en incrementos de 2.5 — ver nota metodológica 4.3.1.4 y Anexo B)*.
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-carmen-apoderada.jpg" alt="Validación con Apoderada Carmen López de Aljovín" width="750">
-  <br><em>Figura 41. Sesión sincrónica de validación de la app multiplataforma Flutter con Doña Carmen López de Aljovín (Apoderada y cuidadora familiar, 62 años, Santiago de Surco).</em>
+  <br><em>Figura 20. Sesión sincrónica de validación de la app multiplataforma Flutter con Doña Carmen López de Aljovín (Apoderada y cuidadora familiar, 62 años, Santiago de Surco).</em>
 </p>
 
 * **Testimonios literales de la apoderada (Verbatims reales grabados):**
@@ -7817,20 +8016,20 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 * **Entrevistada:** Doña Roxana Vanessa Ramírez | **Edad:** 38 años | **Rol:** Madre de familia y apoderada con hijos en servicio de movilidad escolar privada.
 * **Modalidad y Duración:** Entrevista remota y prueba de usabilidad sincrónica en video 1080p (duración grabada: 07 min 02 s, 13 de noviembre de 2026). **Moderador:** Nickolas Ramirez Ruíz.
 * **Plataforma evaluada:** `routeguard-cross-app` (Flutter v1.2 multiplataforma) en smartphone Android.
-* **Flujo Evaluado:** *Flujo 1: Monitoreo Seguro, Seguimiento GPS en Tiempo Real y Acompañamiento Familiar (US-01, US-02, US-03, US-08)*.
-* **Tasa de Finalización de Tareas (TCR):** 100% (5 de 5 tareas completadas con éxito de forma autónoma).
+* **Flujo Evaluado:** *Flujo 1: Monitoreo Seguro, Seguimiento GPS en Tiempo Real y Acompañamiento Familiar (`US-01`, `US-08`, `US-07`, `US-13`)*.
+* **Tasa de Finalización de Tareas (TCR):** **100 % global (5 de 5 tareas completadas)** — **80.0 % sin ayuda (4/5 autónomas)** y **20.0 % con aclaración no crítica (1/5)**: en la Tarea 3 (minuto 03:20) requirió aclaración del moderador para distinguir qué marcador correspondía al vehículo escolar en el mapa.
 * **Métricas de Facilidad de Tarea Única (SEQ 1-7):**
-  * Tarea 1 (Inicio de sesión y visibilidad de contraseña): **7 / 7** (10/10 en facilidad percibida; consideró la interfaz muy limpia y directa).
+  * Tarea 1 (Inicio de sesión y visibilidad de contraseña): **7 / 7** *(la entrevistada expresó verbalmente "10/10"; convertido linealmente al techo de la escala SEQ 1–7 aplicada en el protocolo: $\text{SEQ} = 1 + 6 \cdot (10-1)/9 = 7.0$)*.
   * Tarea 2 (Tutorial y bienvenida interactiva con coach marks): **7 / 7** (Comprendió las tres secciones clave y avanzó con el botón 'Entendido').
-  * Tarea 3 (Seguimiento GPS en vivo de la ruta 'Ruta San Martín' y puntos de parada): **6 / 7** (Visualizó el trayecto y la información básica de sus hijos y colegio; sugirió diferenciar mejor el icono del vehículo).
+  * Tarea 3 (Seguimiento GPS en vivo de la ruta 'Ruta San Martín' y puntos de parada — *con aclaración visual sobre el ícono azul*): **6 / 7**.
   * Tarea 4 (Centro de Alertas de pánico y avisos con hora exacta de inicio/fin): **7 / 7** (Destacó la certeza que transmite tener la marca temporal precisa).
   * Tarea 5 (Perfil familiar y navegación de soporte): **7 / 7**.
-  * **Promedio SEQ:** **6.80 / 7.0**.
-* **Puntuación de Usabilidad del Sistema (SUS):** **88.5 / 100** (Grado A, Usabilidad excelente).
+  * **Promedio SEQ:** **6.80 / 7.0** ($(7+7+6+7+7)/5 = 34/5$).
+* **Valoración de Usabilidad (Formato adaptado AV2):** **88.5 / 100** *(estimación porcentual recolectada con instrumento abreviado; ver nota metodológica 4.3.1.4 y Anexo B)*.
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-roxana-apoderada.jpg" alt="Validación con Madre de Familia Roxana Vanessa Ramírez moderada por Nickolas Ramirez" width="750">
-  <br><em>Figura 42. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Nickolas Ramirez Ruíz con Doña Roxana Vanessa Ramírez (Madre de familia, 38 años).</em>
+  <br><em>Figura 21. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Nickolas Ramirez Ruíz con Doña Roxana Vanessa Ramírez (Madre de familia, 38 años).</em>
 </p>
 
 * **Fricciones de Usabilidad Detectadas y Recuperación del Usuario (Error Recovery):**
@@ -7849,20 +8048,20 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 * **Entrevistada:** Doña Miriam De los Santos | **Distrito:** Santiago de Surco | **Rol:** Madre de familia y apoderada con hijo en edad escolar usuario del servicio de movilidad escolar privada.
 * **Modalidad y Duración:** Entrevista remota y prueba de usabilidad sincrónica en video 1080p (duración grabada: 07 min 19 s, 13 de noviembre de 2026). **Moderador:** Mathias Marcelo De la Cruz De los Santos.
 * **Plataforma evaluada:** `routeguard-cross-app` (Flutter v1.2 multiplataforma) en smartphone Android.
-* **Flujo Evaluado:** *Flujo 1: Monitoreo Seguro, Seguimiento GPS en Tiempo Real y Acompañamiento Familiar (US-01, US-02, US-03, US-08)*.
-* **Tasa de Finalización de Tareas (TCR):** 100% (5 de 5 tareas completadas con éxito de forma autónoma).
+* **Flujo Evaluado:** *Flujo 1: Monitoreo Seguro, Seguimiento GPS en Tiempo Real y Acompañamiento Familiar (`US-01`, `US-08`, `US-07`, `US-13`)*.
+* **Tasa de Finalización de Tareas (TCR):** **100 % sin ayuda en las 5 tareas ejecutadas (5/5)** *(nota: durante la revisión abierta posterior en el minuto 06:10, el moderador atendió una consulta sobre el acceso a datos de contacto del conductor en el mapa)*.
 * **Métricas de Facilidad de Tarea Única (SEQ 1-7):**
   * Tarea 1 (Inicio de sesión y autenticación familiar): **7 / 7** (Comprendió de inmediato la interfaz y el mensaje de bienvenida).
-  * Tarea 2 (Seguimiento cartográfico GPS y telemetría de velocidad en vivo): **7 / 7** (Excelente; valoró la indicación en km/h del estado de marcha/detenido y la próxima parada).
+  * Tarea 2 (Seguimiento cartográfico GPS y telemetría de velocidad en vivo): **7 / 7** (Valoró la indicación en km/h del estado de marcha/detenido y la próxima parada).
   * Tarea 3 (Centro de Alertas de contingencia y confirmaciones de abordaje con hora exacta): **7 / 7** (Comprobó la notificación de incidentes en ruta y la certeza de saber cuándo subió su hijo).
   * Tarea 4 (Consulta de perfil institucional y tutoriales): **7 / 7**.
   * Tarea 5 (Cierre de sesión modal seguro): **7 / 7** (Aseguró que la confirmación evita desconexiones involuntarias).
-  * **Promedio SEQ:** **6.85 / 7.0**.
-* **Puntuación de Usabilidad del Sistema (SUS):** **89.5 / 100** (Grado A+, Excelente nivel de confianza y usabilidad para padres que trabajan).
+  * **Promedio SEQ:** **7.00 / 7.0** ($(7+7+7+7+7)/5 = 35/5$).
+* **Valoración de Usabilidad (Formato adaptado AV2):** **89.5 / 100** *(estimación porcentual recolectada con instrumento abreviado; no comparable directamente con la escala estándar de 10 ítems en incrementos de 2.5 — ver nota metodológica 4.3.1.4 y Anexo B)*.
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-miriam-apoderada.jpg" alt="Validación con Madre de Familia Miriam De los Santos moderada por Mathias De la Cruz" width="750">
-  <br><em>Figura 43. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Mathias Marcelo De la Cruz De los Santos con Doña Miriam De los Santos (Madre de familia, Surco).</em>
+  <br><em>Figura 22. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Mathias Marcelo De la Cruz De los Santos con Doña Miriam De los Santos (Madre de familia, Surco).</em>
 </p>
 
 * **Fricciones de Usabilidad Detectadas y Recuperación del Usuario (Error Recovery):**
@@ -7885,20 +8084,20 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 * **Entrevistado:** Don Luis Johnny Jesús Mendoza | **Edad:** 57 años | **Distrito:** Lurín / Surco | **Unidad:** Van Mercedes-Benz Sprinter (Capacidad: 15 escolares) | **Experiencia:** 5 años en transporte corporativo y escolar (*Transportes JCM SAC*).
 * **Modalidad y Duración:** Entrevista remota y prueba sincrónica con captura de pantalla y webcam (duración grabada: 06 min 19 s de videollamada + 06 min 23 s de screencast móvil, 13 de noviembre de 2026). **Moderador:** Jhony Manuel Francia Torres.
 * **Plataforma evaluada:** `routeguard-native-app` (Android nativo Kotlin + Jetpack Compose) en smartphone Android en modo cabina de conductor.
-* **Flujo Evaluado:** *Flujo 2: Operación de Ruta Asistida, Checklist de Abordaje y Manejo Resiliente Offline-First (US-04, US-05, US-10, US-09)*.
-* **Tasa de Finalización de Tareas (TCR):** 100% (5 de 5 tareas completadas con éxito de forma autónoma).
+* **Flujo Evaluado:** *Flujo 2: Operación de Ruta Asistida, Checklist de Abordaje y Manejo Resiliente Offline (`US-04`, `US-05`, `US-10`, `US-06` parcial)*.
+* **Tasa de Finalización de Tareas (TCR):** **100 % sin ayuda (5 de 5 tareas completadas de forma autónoma)**. *(Observación funcional: en la Tarea 3 completó la subida offline de forma **manual**, señalando como brecha de diseño la ausencia de sincronización automática exigida por `US-06` Escenario 2).*
 * **Métricas de Facilidad de Tarea Única (SEQ 1-7):**
   * Tarea 1 (Inicio de sesión y arranque de ruta 'Ruta San Martín - Turno Mañana'): **7 / 7** (Inició el recorrido en menos de 15 segundos sin bloqueos).
-  * Tarea 2 (Monitoreo y pase de lista de estudiantes - 'Subió' / 'No asistió'): **7 / 7** (Excelente; tiempo promedio de marcación: 2.1 segundos por alumno con confirmación táctil).
-  * Tarea 3 (Resiliencia ante corte de red / Modo Offline y subida de pendientes): **6 / 7** (Completó el registro de asistencia sin conexión y comprobó la cola de subida).
+  * Tarea 2 (Monitoreo y pase de lista de estudiantes - 'Subió' / 'No asistió'): **7 / 7** (Tiempo promedio de marcación: 2.1 segundos por alumno con confirmación táctil).
+  * Tarea 3 (Almacenamiento local ante corte de red y sincronización manual de pendientes): **6 / 7** (Completó el registro local y la subida manual, aunque criticó la falta de envío automático al recuperar señal).
   * Tarea 4 (Envío de reporte de incidencia vehicular / alerta preventiva a padres): **7 / 7** (Apreció la rapidez del botón directo desde la lista sin redactar texto en plena conducción).
   * Tarea 5 (Finalización formal de la ruta): **7 / 7** (Cierre de ruta exitoso).
-  * **Promedio SEQ:** **6.80 / 7.0**.
-* **Puntuación de Usabilidad del Sistema (SUS):** **87.5 / 100** (Usabilidad sobresaliente, Grado A).
+  * **Promedio SEQ:** **6.80 / 7.0** ($(7+7+6+7+7)/5 = 34/5$).
+* **Valoración de Usabilidad (Referencia SUS AV2):** **87.5 / 100** *(valor múltiplo de 2.5 consistente con Brooke 1996, sin matriz desglosada por ítem archivada — ver Anexo B)*.
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-manuel-conductor.jpg" alt="Validación con Conductor Escolar moderada por Manuel Francia" width="750">
-  <br><em>Figura 44. Sesión sincrónica de validación de usabilidad de la cabina de conductor y resiliencia offline moderada por Jhony Manuel Francia Torres con transportista escolar.</em>
+  <br><em>Figura 23. Sesión sincrónica de validación de usabilidad de la cabina de conductor y resiliencia offline moderada por Jhony Manuel Francia Torres con transportista escolar.</em>
 </p>
 
 * **Fricciones de Usabilidad Detectadas y Recuperación del Usuario (Error Recovery):**
@@ -7918,19 +8117,19 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 * **Entrevistado:** Don Iván Oscco Cosío | **Edad:** 51 años | **Experiencia:** 25 años como conductor de movilidad escolar independiente en Lima Metropolitana.
 * **Modalidad y Duración:** Entrevista remota y prueba sincrónica vía Zoom (duración grabada: 11 min 12 s, 12 de noviembre de 2026). Moderador: Marcelo Pareja.
 * **Plataforma evaluada:** `routeguard-native-app` (Android nativo Kotlin + Jetpack Compose) en modo cabina de conductor.
-* **Flujo Evaluado:** *Flujo 2: Operación de Ruta Asistida, Checklist de Abordaje y Manejo Resiliente*.
-* **Tasa de Finalización de Tareas (TCR):** 100% (4 de 4 tareas completadas con éxito).
+* **Flujo Evaluado:** *Flujo 2: Operación de Ruta Asistida y Checklist de Abordaje (`US-04`, `US-05`, `US-10`)*. *(Nota: la sesión V-05 no incluyó prueba práctica de corte de red / modo offline).*
+* **Tasa de Finalización de Tareas (TCR):** **100 % global (4 de 4 tareas completadas)** — **75.0 % sin ayuda (3/4 autónomas)** y **25.0 % con aclaración no crítica (1/4)**: en la Tarea 2 (minuto 03:00), el moderador aclaró el significado y sujeto del término *Check-in* antes de que el conductor ejecutara el marcado.
 * **Métricas de Facilidad de Tarea Única (SEQ 1-7):**
   * Tarea 1 (Navegación e inducción inicial interactiva): **6 / 7**.
-  * Tarea 2 (Checklist de abordaje [Subió] / [No asistió] con feedback visual): **7 / 7**.
+  * Tarea 2 (Checklist de abordaje [Subió] / [No asistió] — *con aclaración terminológica del moderador*): **7 / 7**.
   * Tarea 3 (Publicación de aviso y reporte de incidencia en ruta): **7 / 7**.
   * Tarea 4 (Comprensión del estado de viaje y alerta preventiva): **7 / 7**.
-  * **Promedio SEQ:** **6.75 / 7.0**.
-* **Puntuación de Usabilidad del Sistema (SUS):** **85.0 / 100** (Grado A, altamente intuitiva y adaptada a conductores veteranos).
+  * **Promedio SEQ:** **6.75 / 7.0** ($(6+7+7+7)/4 = 27/4$).
+* **Valoración de Usabilidad (Referencia SUS AV2):** **85.0 / 100** *(valor múltiplo de 2.5 consistente con Brooke 1996, sin matriz desglosada por ítem archivada — ver Anexo B)*.
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-ivan-oscco.jpg" alt="Validación con Conductor Don Iván Oscco" width="750">
-  <br><em>Figura 45. Sesión sincrónica de validación de usabilidad de la cabina de conductor con Don Iván Oscco Cosío (Conductor Escolar, 25 años de experiencia).</em>
+  <br><em>Figura 24. Sesión sincrónica de validación de usabilidad de la cabina de conductor con Don Iván Oscco Cosío (Conductor Escolar, 25 años de experiencia).</em>
 </p>
 
 * **Fricción de Usabilidad Detectada y Recuperación del Usuario (Error Recovery):**
@@ -7949,13 +8148,14 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 
 #### 4.3.2.3. Matriz Consolidada de Métricas de Usabilidad (Sprint 2 - Hito AV2)
 
-| Métrica de Usabilidad | Segmento Padres (Flutter, 3 pruebas) | Segmento Conductores (Android Nativo, 2 pruebas) | Objetivo del Proyecto | Estado / Veredicto |
-| :--- | :---: | :---: | :---: | :---: |
-| **Task Completion Rate (TCR)** | **100%** (14/14 tareas) | **100%** (9/9 tareas) | $\ge 90\%$ | **Superado** |
-| **Single Ease Question (SEQ Promedio)** | **6.88 / 7.0** | **6.78 / 7.0** | $\ge 5.5 / 7.0$ | **Superado** |
-| **System Usability Scale (SUS)** | **89.0 / 100** (Rango A+) | **86.25 / 100** (Rango A) | $\ge 75.0$ | **Excelente (Grado A+)** |
-| **Tiempo promedio por marcación** | N/A | **2.1 segundos** | $\le 5.0$ seg | **Superado** |
-| **Satisfacción con Modo Offline** | N/A | **100% de confianza** | $\ge 90\%$ | **Superado** |
+| Métrica de Usabilidad | Segmento Padres (Flutter, n = 3) | Segmento Conductores (Android Nativo, n = 2) | Criterio Metodológico Aplicado | Estado / Lectura Real |
+| :--- | :---: | :---: | :--- | :--- |
+| **TCR Global (sin bloqueo crítico)** | **100 %** (14/14 tareas) | **100 %** (9/9 tareas) | Tareas concluidas (con o sin aclaración conceptual puntual) | **Logrado** (0 abandonos) |
+| **TCR Estrictamente Autónomo (sin ayuda)** | **92.9 %** (13/14 tareas; 1 con aclaración visual en V-02) | **88.9 %** (8/9 tareas; 1 con aclaración terminológica en V-05) | Tareas terminadas sin intervención del moderador | **Supera meta 90 % en Padres; oportunidad de mejora en terminología de cabina** |
+| **Single Ease Question (SEQ Promedio)** | **6.93 / 7.0** *(por participante: $(7.00+6.80+7.00)/3 = 6.93$; por tarea: $97/14 = 6.93$)* | **6.78 / 7.0** *(por participante: $(6.80+6.75)/2 = 6.78$; por tarea: $61/9 = 6.78$)* | Escala 1–7 (V-03 corregido a `7.00`; V-02 T1 `10/10` convertido linealmente a `7.0`) | **Supera umbral $\ge 5.5 / 7.0$** |
+| **Usabilidad Percibida / SUS (AV2)** | **89.0 / 100** *(promedio exploratorio `[89.0, 88.5, 89.5]` en formato adaptado no estándar)* | **86.25 / 100** *(promedio `[87.5, 85.0]` en múltiplos de 2.5, sin registro por ítem)* | Fórmula completa de 10 ítems de Brooke (1996) pendiente de re-aplicación formal (ver **Anexo B**) | **Percepción favorable; requiere medición formal con 10 ítems completos** |
+| **Tiempo promedio por marcación** | N/A | **2.1 s** (V-04) / **&lt; 2.5 s** (V-05) | Observación directa en cronometraje de video de validación | **Cumple meta $\le 5.0$ s** |
+| **Evaluación de Modo Offline (`US-06`)** | N/A | **Verificado en V-04 (1/2 sesiones)**; no evaluado en V-05 | Persistencia local Room confirmada; sincronización manual cuestionada (automatizada en Sprint 3) | **Parcial en AV2** *(retirada afirmación previa "100 % de confianza" sin pregunta registrada)* |
 
 
 
@@ -8306,7 +8506,7 @@ Los errores identificados son puntuados tomando en cuenta la escala de severidad
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/heuristics-flutter/01-login-sin-crear-cuenta.png" alt="Problema 1 - Login sin opción de crear cuenta" width="700">
-  <br><em>Figura 46. Pantalla de inicio de sesión en Flutter sin acceso directo para el registro de nuevos usuarios.</em>
+  <br><em>Figura 25. Pantalla de inicio de sesión en Flutter sin acceso directo para el registro de nuevos usuarios.</em>
 </p>
 
 * **Problema:**  
@@ -8328,7 +8528,7 @@ Los errores identificados son puntuados tomando en cuenta la escala de severidad
   <br>
   <img src="resources/assets/images/chapter-4/heuristics-flutter/02c-perfil-bottom-nav.png" alt="Problema 2 - Perfil" width="380">
   <img src="resources/assets/images/chapter-4/heuristics-flutter/02d-turno-bottom-nav.png" alt="Problema 2 - Recorrido Conductor" width="380">
-  <br><em>Figura 47. Barra de navegación inferior con excesiva dispersión horizontal entre ítems en las vistas de Seguimiento, Alertas, Perfil y Recorrido.</em>
+  <br><em>Figura 26. Barra de navegación inferior con excesiva dispersión horizontal entre ítems en las vistas de Seguimiento, Alertas, Perfil y Recorrido.</em>
 </p>
 
 * **Problema:**  
@@ -8346,7 +8546,7 @@ Los errores identificados son puntuados tomando en cuenta la escala de severidad
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/heuristics-flutter/03-turno-botones-con-subio.png" alt="Problema 3 - Botones en tarjetas con estado Subió" width="700">
-  <br><em>Figura 48. Persistencia innecesaria de botones de acción en tarjetas de estudiantes cuyo abordaje ya fue registrado.</em>
+  <br><em>Figura 27. Persistencia innecesaria de botones de acción en tarjetas de estudiantes cuyo abordaje ya fue registrado.</em>
 </p>
 
 * **Problema:**  
@@ -8365,26 +8565,28 @@ Adicionalmente, como parte integral del plan de mejora de la experiencia de usua
 
 ##### A. Matriz Consolidada de Tratamiento y Subsanación de Hallazgos Heurísticos y Validación de Usuarios
 
-###### A.1. Subsanación de Hallazgos Heurísticos de la Aplicación Android Nativa (Auditoría RuwaLabs #1 a #16)
+###### A.1. Subsanación y Verificación Individual de Hallazgos Heurísticos (Auditoría RuwaLabs #1 a #16)
 
-| ID | Hallazgo Heurístico (RuwaLabs) | Severidad | Estado | Solución Técnica Implementada por RouteGuard |
-|---|---|:---:|:---:|---|
-| **#1** | Falta de Términos y Condiciones en el registro de administrador | **4** | **Subsanado** | Se agregó un componente `Checkbox` con estado reactivo en `RegisterAdministratorViewModel` (`acceptedTerms`), enlace interactivo de marca y un `AlertDialog` modal en Jetpack Compose que despliega los Términos de Servicio y Políticas de Privacidad y GPS escolar. El botón de registro permanece inhabilitado hasta su aceptación explícita. |
-| **#2** | Sin opción visible para recuperar contraseña en Login | **3** | **Subsanado** | Se implementó el enlace textual interactivo *"¿Olvidaste tu contraseña?"* / *"Forgot your password?"* alineado a la derecha en `LoginScreen`, desplegando un diálogo accesible con el protocolo de restablecimiento seguro vía administración institucional y soporte oficial (`soporte@routeguard.pe`). |
-| **#3** | Sin botón de volver en pantalla de registro de administrador | **3** | **Subsanado** | El componente de cabecera reutilizable `BrandHeader` integra el icono de navegación vectorial con acción `onBack()` delegada al controlador de navegación de Jetpack Compose (`NavHost`), permitiendo regresar fluidamente al Login. |
-| **#4** | Cierre de sesión accidental en barra de navegación principal | **3** | **Subsanado** | Siguiendo las directrices de Nielsen Heuristic #4 (Prevención de errores) y Material Design 3 (entre 3 y 5 destinos de navegación), se removió la acción directa de "Salir" de la barra inferior y se creó el destino dedicado **Mi Perfil** (`ProfileScreen.kt` en `identityaccessmanagement`). La barra inferior cuenta ahora con exactamente 5 pestañas para Administrador y 3 para Conductor/Padre. Para cerrar sesión, el usuario accede a su perfil y presiona el botón protegido por diálogo modal de confirmación (`AlertDialog`). |
-| **#5** | Tarjeta de estudiante con título genérico "Estudiante" | **3** | **Subsanado** | La tarjeta `WaypointCard` y la lista de pasajeros en cabina renderizan dinámicamente el nombre y apellido completos del estudiante, su dirección domiciliaria y la hora programada de recogida. |
-| **#6** | Subtítulo "Viaje en curso · 0 a bordo…" cortado | **3** | **Subsanado** | Se rediseñó la cabecera en `RouteMapScreen.kt` separando el título del viaje y sustituyendo la cadena continua por una fila responsive de chips de estado de Material Design 3 (chip azul para 'a bordo', chip rojo suave para 'ausentes' y chip gris para 'total'), eliminando cualquier truncamiento o solapamiento en cualquier factor de forma o densidad de pantalla. |
-| **#7** | "Turno Manana" sin ñ en rutas y notificaciones | **2** | **Subsanado** | Se corrigió en la base de datos PostgreSQL y en los seeders de .NET 10 (`FleetSeeder.cs` y `NotificationSeeder.cs`), unificando la denominación a *"Ruta San Martín - Turno Mañana"* con tilde y carácter 'ñ' normativo. |
-| **#8** | Dato de ubicación desactualizado sin alerta visual | **2** | **Subsanado** | En `FollowTripScreen.kt` (Android) y `live_tracking_screen.dart` (Flutter) se incorporó un chip de alerta visual (`Surface` con `colorScheme.errorContainer` / `AppTheme.errorContainer` e icono de advertencia) que se activa automáticamente cuando la última señal GPS supera los 3 minutos de antigüedad (>180 s) o la velocidad es nula sin refresco, notificando: *"Ubicación GPS desactualizada (>3 min). Posible pérdida de cobertura móvil del conductor"*. |
-| **#9** | Marcador rojo sin leyenda y etiquetas del mapa solapadas | **2** | **Subsanado** | Se implementó en `RouteGuardMap.kt` (Android) y en `live_monitor_screen.dart` / `live_tracking_screen.dart` (Flutter) una tarjeta flotante de **Leyenda del Mapa** semi-transparente que detalla la codificación visual de los marcadores (vehículo en ruta, próxima parada, parada pendiente, parada visitada y unidades de flota); asimismo, se aplicó halo blanco exterior en las etiquetas vectoriales para evitar solapamientos con la cartografía. |
-| **#10** | Sin búsqueda ni filtros en las listas de entidades | **2** | **Subsanado** | Se integró un campo de búsqueda reactiva en `StakeholdersScreen.kt` (filtrado de conductores por nombre/licencia/teléfono, padres por nombre/email/hijos y grupos escolares), en `RoutesScreen.kt` (búsqueda dinámica de rutas por nombre) y en `RegisterChildScreen.kt` (búsqueda y filtrado dinámico de padres al vincular estudiante); y en la app Flutter en `stakeholders_screen.dart` y `routes_screen.dart`. |
-| **#11** | Texto secundario muy pequeño y de bajo contraste | **2** | **Subsanado** | Se actualizaron las variables de color a `MaterialTheme.colorScheme.onSurfaceVariant` y tamaños a escala `bodyMedium` / `labelMedium`, garantizando un ratio de contraste superior a 4.5:1 conforme al estándar WCAG 2.1 nivel AA. |
-| **#12** | Vista Padre sin contacto al conductor ni ETA de la parada | **2** | **Subsanado** | En `FollowTripScreen.kt` (Android) y `live_tracking_screen.dart` (Flutter) se incorporó un botón de acción rápida *"Llamar al conductor"* con integración de telefonía nativa (`Intent.ACTION_DIAL` a `tel:+51987654321`) y se despliega explícitamente el tiempo estimado de llegada (ETA) de la parada asignada a los hijos del apoderado. |
-| **#13** | Título "Registrar padre de familia" vs. botón "Registrar padre" | **1** | **Subsanado** | Se estandarizó la etiqueta del botón en `StakeholdersScreen.kt` a *"Registrar padre de familia"*, manteniendo total consistencia terminológica con el formulario `RegisterParentScreen.kt`. |
-| **#14** | Mayúsculas inconsistentes en datos de muestra | **1** | **Subsanado** | Se normalizaron las cadenas en bases de datos y repositorios de prueba asegurando la capitalización en formato Nombre Propio (Title Case) para nombres y placas vehiculares estandarizadas. |
-| **#15** | Color verde de selección compitiendo con el azul de marca | **1** | **Subsanado** | Se personalizó el indicador de pestaña seleccionada en `NavigationBarItemDefaults.colors(indicatorColor = MaterialTheme.colorScheme.primaryContainer)` y los `FilterChip` con `selectedContainerColor = MaterialTheme.colorScheme.primaryContainer`, alineándolos rigurosamente con el azul institucional de RouteGuard (`#1B365D`). |
-| **#16** | "Seleccionado en el mapa" ambiguo y escala confusa | **1** | **Subsanado** | En `LiveMonitorScreen.kt` (Android) y `live_monitor_screen.dart` (Flutter) se reemplazó el texto ambiguo por la etiqueta explicativa *"📍 Vehículo seleccionado en el mapa (marcador destacado)"*, vinculándolo directamente a la leyenda del mapa y eliminando barras decorativas sueltas. |
+Cada uno de los 16 hallazgos reportados para la aplicación Android Nativa fue verificado individualmente indicando las aplicaciones alcanzadas, la evidencia verificable (archivo, *commit* o captura) y el resultado real de comprobación, aclarando expresamente que **el Hallazgo #4 eliminó la acción "Salir" de la barra inferior** para reubicar el cierre de sesión *dentro* de la pantalla `Mi Perfil` (con diálogo modal de confirmación), mientras que **el Hallazgo #8 corresponde únicamente a la alerta visual de señal GPS desactualizada** (sin existir ninguna pestaña persistente de cierre de sesión en la barra inferior).
+
+| ID | Hallazgo Heurístico (RuwaLabs) | Sev. | Aplicación(es) | Solución Técnica Implementada | Evidencia y Resultado de Comprobación |
+|---|---|:---:|:---:|---|---|
+| **#1** | Falta de Términos y Condiciones en registro de administrador | **4** | Android Nativo / Flutter | Se agregó `Checkbox` reactivo (`acceptedTerms`), enlace a términos legales y diálogo modal bloqueando el registro sin aceptación explícita. | **Comprobado (AV2):** `RegisterAdministratorViewModel.kt`, commit `ce29e1c`; capturas `heuristic_es_03` / `04`. En Flutter: `login_screen.dart` (F-#1). |
+| **#2** | Login sin opción "¿Olvidaste tu contraseña?" | **3** | Android Nativo / Flutter | Enlace interactivo *"¿Olvidaste tu contraseña?"* con modal/flujo de recuperación y consumo de `/api/v1/users/forgot-password`. | **Comprobado (AV2 y TB2):** commit `ce29e1c` (modal informativo en AV2; flujo API completo en TB2 `a7d5a23` / `aa9f698`), capturas `heuristic_es_01` / `02` y `s3_native_login.png`. |
+| **#3** | Registro sin botón de volver al login | **3** | Android Nativo / Flutter | `BrandHeader` incorpora navegación `onBack()` hacia `NavHost` en Android y enlace de retorno en modal Flutter. | **Comprobado (AV2):** `BrandHeader.kt` en `RegisterAdministratorScreen.kt`; retorno funcional probado en emulador Pixel 7. |
+| **#4** | "Salir" en barra inferior principal a un toque sin confirmación | **3** | Android Nativo / Flutter | Se **retiró completamente** "Salir" de la barra inferior, quedando 5 destinos para Administrador y 3 para Conductor/Padre. El cierre de sesión vive ahora *dentro* de `ProfileScreen` protegido por `AlertDialog` de confirmación. | **Comprobado (AV2):** commit `01d1b0b` (`ProfileScreen.kt`, `MainShell.kt`) y `be5d649` (Flutter); capturas `heuristic_es_06` / `07`. |
+| **#5** | Tarjeta de estudiante con título genérico "Estudiante" | **3** | Android Nativo / Flutter | `WaypointCard` y `driver_trip_screen.dart` renderizan nombre completo del alumno, grado/dirección y hora programada. | **Comprobado (AV2 y TB2):** `RouteMapScreen.kt` y `driver_trip_screen.dart`; capturas `07_driver_trip_screen.png`. |
+| **#6** | Subtítulo "Viaje en curso · 0 a bordo…" cortado | **3** | Android Nativo / Flutter | Reemplazo de texto concatenado por fila *responsive* de chips Material 3 (*a bordo*, *ausentes*, *total*) y barra de progreso en cabina. | **Comprobado (AV2 y TB2):** `RouteMapScreen.kt`; sin truncamiento observado en emulador Pixel 7. |
+| **#7** | "Turno Manana" sin ñ en rutas y notificaciones | **2** | Backend Seeders / Móviles | Unificación ortográfica a *"Ruta San Martín - Turno Mañana"* en `FleetSeeder.cs`, `NotificationSeeder.cs` y datos demo locales. | **Comprobado (AV2 y TB2):** `FleetSeeder.cs` y commit `c0fcbda`; validado en `V-02` y `07_driver_trip_screen.png`. |
+| **#8** | Dato de ubicación desactualizado sin alerta visual | **2** | Android Nativo / Flutter | Chip/banner de advertencia visual en `FollowTripScreen.kt` y `live_tracking_screen.dart` cuando la última telemetría GPS supera 180 s o ante pérdida de cobertura móvil. | **Comprobado (Parcial en AV2; consolidado en TB2):** lógica de aviso de antigüedad implementada en `FollowTripScreen.kt` / `live_tracking_screen.dart` y banner visual verificado en dispositivo móvil (`heuristic_es_08_stale_gps_alert.jpg`, sección 4.3.3.3 D.4; no guarda relación con cierre de sesión). |
+| **#9** | Marcador rojo sin leyenda y etiquetas solapadas | **2** | Android Nativo / Flutter | Tarjeta flotante **Leyenda del Mapa** diferenciando vehículo, próxima parada, pendiente y visitada; ajuste de etiquetas en ruta. | **Comprobado (AV2 y TB2):** `RouteGuardMap.kt` y `live_tracking_screen.dart` (`Mapa sigue rutas reales`, commit `914d755`). |
+| **#10** | Sin búsqueda ni filtros en listas (conductores, rutas, vincular padre) | **2** | Android Nativo / Flutter | Campos reactivos de búsqueda integrados en `StakeholdersScreen`, `RoutesScreen` y vinculación de padres en ambos clientes. | **Comprobado (TB2; parcial en AV2):** en el corte AV2 figuraba propuesto en tabla 3.1.2.4; implementado en vistas móviles durante `3f0d564` y `36f5fc0`. |
+| **#11** | Texto secundario muy pequeño y de bajo contraste | **2** | Android Nativo / Flutter | Actualización de tokens de color (`onSurfaceVariant`) y jerarquía tipográfica `bodyMedium` / `labelMedium` orientada al contraste legible en pantalla móvil. | **Comprobado por inspección visual (AV2):** actualización de tema Material 3 (*sin auditoría instrumental automatizada de cobertura WCAG total*). |
+| **#12** | Vista Padre sin contacto al conductor ni ETA de la parada | **2** | Android Nativo / Flutter | Botón directo *"Llamar al conductor"* (`ACTION_DIAL` / `url_launcher`) y visualización de hora estimada en tarjeta del mapa. | **Comprobado (TB2; derivado de feedback AV2 V-03):** implementado en commits `68c7aa6` y `36f5fc0` tras retroalimentación de validación. |
+| **#13** | Título "Registrar padre de familia" vs. botón "Registrar padre" | **1** | Android Nativo | Estandarización terminológica en `StakeholdersScreen.kt` y `RegisterParentScreen.kt` a *"Registrar padre de familia"*. | **Comprobado (AV2):** verificación en código XML `strings.xml` / `StringsXmlParityTest`. |
+| **#14** | Mayúsculas inconsistentes en datos de muestra | **1** | Backend Seeders / Móviles | Normalización en Title Case de nombres propios y placas vehiculares en `IamSeeder.cs` / `FleetSeeder.cs`. | **Comprobado (AV2 y TB2):** verificado en respuesta viva de `GET /api/v1/drivers` sobre Aiven PostgreSQL. |
+| **#15** | Color verde de selección compitiendo con el azul de marca | **1** | Android Nativo / Flutter | Unificación de `NavigationBarItemDefaults` y `FilterChip` hacia `primaryContainer` azul institucional (`#1B365D`). | **Comprobado (AV2):** commit `ce29e1c`, verificación en `01_login_screen.png` / `10_parent_notifications_screen.png`. |
+| **#16** | "Seleccionado en el mapa" ambiguo y escala confusa | **1** | Android Nativo / Flutter | Etiqueta explícita vinculada a leyenda del mapa en `LiveMonitorScreen` y simplificación visual de indicadores superpuestos. | **Comprobado (AV2 y TB2):** `LiveMonitorScreen.kt` y `live_monitor_screen.dart`. |
 
 ###### A.2. Subsanación de Hallazgos Heurísticos de la Aplicación Multiplataforma Flutter (Auditoría RuwaLabs #1 a #3)
 
@@ -8462,36 +8664,47 @@ A continuación, se presentan las capturas directas del emulador Pixel 7 (Androi
 | <img src="imagenes/heuristic_es_04_terms_dialog.png" width="320"/> | <img src="imagenes/heuristic_en_04_terms_dialog.png" width="320"/> |
 | *Modal con Términos y Condiciones legales* | *Modal with Terms & Conditions legal disclaimer* |
 
-###### 3. Pantalla de Perfil de Usuario y Cierre de Sesión Protegido (Hallazgos #4, #8 y #15 - Severidades 3, 2 y 1)
+###### 3. Pantalla de Perfil de Usuario y Cierre de Sesión Protegido (Hallazgos #4 y #15 - Severidades 3 y 1)
 
-Para prevenir toques accidentales que cierren la sesión inesperadamente (Heurística de Usabilidad #4: Prevención de Errores) y cumplir estrictamente las directrices de Material Design 3 de Android (máximo 5 destinos en la barra de navegación), la opción directa de "Salir" fue eliminada de la barra inferior. En su lugar se introdujo la pantalla de **Mi Perfil** (`ProfileScreen.kt` en el contexto `identityaccessmanagement`), dejando la barra con exactamente 5 pestañas para el perfil de Administrador (`Personas`, `Rutas`, `En vivo`, `Planes`, `Perfil`) y 3 para Conductor y Padre.
+Para prevenir toques accidentales que cierren la sesión inesperadamente (Heurística de Usabilidad #4: Prevención de Errores) y cumplir estrictamente las directrices de Material Design 3 de Android (máximo 5 destinos en la barra de navegación), **la opción directa de "Salir" fue eliminada de la barra inferior y no existe ninguna pestaña persistente de cierre de sesión**. En su lugar se introdujo la pantalla de **Mi Perfil** (`ProfileScreen.kt` en el contexto `identityaccessmanagement`), dejando la barra inferior con 5 destinos para el perfil de Administrador (`Personas`, `Rutas`, `En vivo`, `Planes`, `Perfil`) y 3 para Conductor (`Viaje`, `Alertas`, `Perfil`) y Padre (`Seguimiento`, `Alertas`, `Perfil`).
 
-Desde la pantalla de perfil, el usuario puede consultar su identidad, rol institucional y organización, acceder nuevamente a la Guía interactiva del asistente tutorial y activar el botón de "Cerrar sesión", el cual despliega el diálogo modal de confirmación antes de finalizar la sesión:
+Desde la vista interna de **Mi Perfil**, el usuario consulta su identidad, rol institucional y organización, y puede presionar el botón de *"Cerrar sesión"*, el cual despliega el diálogo modal de confirmación antes de finalizar la sesión *(nota: el Hallazgo #8 corresponde únicamente al indicador de señal GPS desactualizada en el mapa)*:
 
-| Pantalla de Mi Perfil (`ProfileScreen`) | Diálogo Modal de Confirmación de Salida |
+| Vista Interna `ProfileScreen` (dentro de pestaña Perfil) | Diálogo Modal de Confirmación de Salida |
 |:---:|:---:|
 | <img src="imagenes/heuristic_es_06_profile_screen.png" width="320"/> | <img src="imagenes/heuristic_es_07_profile_signout_dialog.png" width="320"/> |
-| *Pestaña Perfil con datos de usuario, guía interactiva y botón de cierre* | *Diálogo modal de confirmación con acción destructiva diferenciada* |
+| *Vista interna de Perfil con datos de usuario, guía interactiva y botón de salida* | *Diálogo modal de confirmación con acción destructiva diferenciada* |
+
+###### 4. Indicador Visual de Señal GPS Desactualizada (Hallazgo #8 - Severidad 2)
+
+<p align="center">
+  <img src="imagenes/heuristic_es_08_stale_gps_alert.jpg" alt="Banner de ubicación GPS desactualizada en Android Native" width="300">
+  <br><em>Figura 28. Evidencia en dispositivo físico de la subsanación del Hallazgo #8: alerta visual roja ante señal GPS desactualizada por pérdida de cobertura móvil del conductor.</em>
+</p>
 
 
 # Conclusiones
 
-### Conclusiones y recomendaciones
+### Conclusiones por Hito y Recomendaciones
 
+Para mantener rigor metodológico, se diferencian expresamente las entrevistas de descubrimiento de problemática (Capítulo II), las pruebas moderadas de usabilidad sobre software funcional (Sección 4.3 — Hito AV2), el cierre técnico multiplataforma (Hito TB2) y los beneficios aún esperados que requieren medición longitudinal en campo.
 
-1. Las entrevistas de validación confirmaron que la problemática es real: tanto padres (Manuel, Máximo) como transportistas (Luis Johnny) dependen de canales informales como WhatsApp y llamadas, validando la propuesta de valor de RouteGuard centrada en automatizar la comunicación y el monitoreo pasivo.
+#### 1. Resultados de las Entrevistas de Descubrimiento (Capítulo II)
+*   Las 6 entrevistas exploratorias iniciales (3 padres de familia y 3 conductores) evidenciaron que la coordinación informal basada en llamadas y grupos de WhatsApp genera incertidumbre en las familias y sobrecarga operativa en los transportistas mientras conducen, validando la pertinencia de separar la experiencia móvil según el rol en la *User Task Matrix*.
 
-2. El *Domain-Driven Design* aplicado permitió delimitar con claridad los seis Bounded Contexts del sistema, identificando a *Trip Execution & Monitoring* como el Core Domain, lo que asegura que el mayor esfuerzo de ingeniería se concentre en la funcionalidad que diferencia a RouteGuard de sus competidores.
+#### 2. Conclusiones del Hito AV2 (Sprint 2 — Pruebas de Usabilidad y Subsanación Heurística)
+*   **Resultados observados en las pruebas de producto (Sección 4.3.2):** En las 5 sesiones sincrónicas moderadas (`n = 3` padres en Flutter y `n = 2` conductores en Android Nativo), el TCR global alcanzó el **100 %** sin bloqueos críticos, mientras que el **TCR estrictamente autónomo sin ayuda fue de 92.9 % (`13/14`) en Padres y 88.9 % (`8/9`) en Conductores**, debido a dos aclaraciones conceptuales puntuales del moderador (identificación visual del marcador vehicular en `V-02` y comprensión del término *Check-in* en `V-05`). El promedio SEQ recalculado fue de **`6.93 / 7.0`** en Padres y **`6.78 / 7.0`** en Conductores.
+*   **Brecha funcional y limitaciones métricas identificadas en AV2:** Se constató en `V-04` que el modo offline (`US-06`) contaba con persistencia local en Room y sincronización manual, pero **no con sincronización automática** al recuperar conectividad (Escenario 2 no aceptado en Sprint 2, difiriendo `US-06` a Sprint 3 para un cumplimiento efectivo del **88.4 % / 38 de 43 SP**). Asimismo, los valores porcentuales exploratorios recogidos en Padres (`89.0`, `88.5`, `89.5`) mediante un formato adaptado no estándar no permiten equivalencia directa con el puntaje SUS estándar de Brooke (1996), razón por la cual se formaliza el instrumento completo de 10 ítems en el **Anexo B**.
+*   **Percepciones declaradas por los participantes:** Los apoderados entrevistados manifestaron que el mapa en vivo, la velocidad y el historial temporal de alertas les transmiten tranquilidad y confianza; los conductores valoraron el registro táctil en 2.1–2.5 s sin redacción de mensajes al volante y propusieron mejorar la visibilidad de acciones en cabina y automatizar la sincronización offline y el descenso grupal al llegar al colegio.
+*   **Límites declarados de pruebas, accesibilidad y seguridad:** La batería inicial de 5 pruebas en Flutter (`AV2`) solo verificaba serialización JSON y renderizado de login; la subsanación de los 16 hallazgos heurísticos mejoró la prevención de errores (salida protegida, términos legales) y el contraste tipográfico hacia pautas WCAG 2.1 AA, pero **no constituye una certificación exhaustiva de accesibilidad ni una auditoría de seguridad por penetración**.
 
-3. Dividir el ecosistema en dos aplicaciones nativa para el conductor con soporte offline y GPS en segundo plano, y multiplataforma pasiva para el padre responde a las diferencias de uso evidenciadas en el *User Task Matrix* y los *User Journey Maps* de ambos segmentos.
+#### 3. Consolidación Técnica y Recomendaciones (Hito TB2 — Sprint 3)
+*   **Resultados verificados en compilaciones de cierre:** Se ampliaron las pruebas automatizadas sobre repositorios identificados (**26/26** en `routeguard-web-services` `.NET 10`, **27/27** en `routeguard-native-app` y **56/56** en `routeguard-cross-app`), se automatizó la distribución APK continua hacia Firebase App Distribution y se verificó en vivo la operación de la API en **Render Cloud + Aiven PostgreSQL** (`HTTP 200 Healthy` y consultas autenticadas).
+*   **Beneficios esperados sujetos a validación longitudinal:** La reducción del 90 % en llamadas de consulta y mejoras sostenidas en siniestralidad o retención SaaS planteadas en el Lean UX Canvas siguen siendo **hipótesis esperadas**, cuya verificación exige un piloto productivo prolongado con flotas reales y re-aplicación formal del cuestionario SUS completo (**Anexo B**).
 
-4. La priorización del *Product Backlog* por valor temprano aseguró que las historias del Core Domain (autenticación, sincronización offline, GPS y monitoreo en tiempo real) queden al inicio del desarrollo, antes que funcionalidades secundarias.
+---
 
-**Conclusión del equipo (TB1).** 
-
-Pasar del modelado al producto desplegado obligó a cada integrante a aprender herramientas nuevas (CI/CD en la nube, diseño de interfaces, pruebas automatizadas, arquitectura de información) y a revisar su propio trabajo con criterios externos. El equipo concluye que el aprendizaje autónomo y el contraste con evidencia (código, métricas, usuarios) fueron lo que permitió detectar y corregir deficiencias antes de la entrega.
-
-
+### Videos de Entrega Oficiales
 
 ### Video App Validation
 
@@ -8508,7 +8721,7 @@ El video de **App Validation** documenta las sesiones de validación formal de u
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/video-app-validation.png" alt="Miniatura Video App Validation" width="700">
-  <br><em>Figura 49. Validación de la aplicación móvil de seguimiento en tiempo real con padres de familia y conductores escolares.</em>
+  <br><em>Figura 29. Validación de la aplicación móvil de seguimiento en tiempo real con padres de familia y conductores escolares.</em>
 </p>
 
 ### Video About the product
@@ -8522,7 +8735,7 @@ El video **About the Product** expone la visión integral de RouteGuard, su prop
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/video-about-product.png" alt="Miniatura Video About the Product" width="700">
-  <br><em>Figura 50. Demostración funcional y propuesta de valor de la plataforma RouteGuard.</em>
+  <br><em>Figura 30. Demostración funcional y propuesta de valor de la plataforma RouteGuard.</em>
 </p>
 
 ### Video About the team
@@ -8536,7 +8749,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/video-about-team.png" alt="Miniatura Video About the Team" width="700">
-  <br><em>Figura 51. Presentación del equipo RouteGolem, marco de trabajo ágil y aprendizajes de ingeniería.</em>
+  <br><em>Figura 31. Presentación del equipo RouteGolem, marco de trabajo ágil y aprendizajes de ingeniería.</em>
 </p>
 
 
@@ -8546,6 +8759,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 * **API (Application Programming Interface):** Conjunto de definiciones y protocolos que permite la comunicación entre la aplicación móvil y los servicios web del backend.
 * **APK (Android Application Package):** Formato de archivo empaquetado utilizado por el sistema operativo Android para distribuir e instalar aplicaciones móviles.
+* **AV2 (Avance 2):** Segundo hito académico del proyecto correspondiente al cierre del Sprint 2 (corte: 13 de noviembre de 2026).
 * **Bounded Context:** Límite explícito dentro de *Domain-Driven Design* donde un modelo de dominio particular y su *Ubiquitous Language* aplican de manera consistente.
 * **CI/CD (Continuous Integration / Continuous Delivery):** Práctica de ingeniería de software que automatiza la compilación, ejecución de pruebas y despliegue continuo ante cada cambio en el repositorio.
 * **DDD (Domain-Driven Design):** Enfoque de diseño de software centrado en modelar fielmente el dominio del negocio y sus reglas en colaboración con expertos del dominio.
@@ -8553,26 +8767,39 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 * **i18n (Internationalization):** Proceso de diseñar y preparar una aplicación para soportar múltiples idiomas y convenciones regionales (como `en-US` y `es-419`).
 * **JWT (JSON Web Token):** Estándar abierto basado en JSON para transmitir de forma segura información de autenticación y autorización entre cliente y servidor.
 * **LACX (Leader, Approver, Collaborator, eXecutor):** Matriz de asignación de responsabilidades utilizada para coordinar el liderazgo y ejecución por aspecto dentro de cada Sprint.
+* **Offline-First:** Estrategia de arquitectura móvil en la que las operaciones de lectura y registro se persisten primero localmente en el dispositivo (`Room DB` o `sqflite`) para operar sin conectividad y sincronizarse posteriormente con el servidor.
+* **OpenAPI / Swagger:** Especificación estandarizada para describir, documentar y probar contratos de API RESTful de forma interactiva.
 * **RESTful API:** Estilo de arquitectura para servicios web basado en el protocolo HTTP, recursos identificables por URI y operaciones estándar (`GET`, `POST`, `PUT`, `DELETE`).
+* **Room DB / sqflite:** Bibliotecas de persistencia local basadas en SQLite para Android Nativo (Jetpack Room) y Flutter (`sqflite`), empleadas para respaldo local de viajes y colas de sincronización.
+* **SEQ (Single Ease Question):** Cuestionario post-tarea de un solo ítem en escala ordinal de 1 (*Muy difícil*) a 7 (*Muy fácil*) que mide la facilidad percibida tras completar una tarea específica.
+* **SUS (System Usability Scale):** Escala estandarizada de 10 ítems Likert (1–5) propuesta por Brooke (1996) que genera una puntuación global de 0 a 100 en incrementos de 2.5 puntos.
+* **TB2 (Trabajo Final 2 / Release Review):** Hito final de entrega del curso correspondiente al Sprint 3 (paridad visual multi-rol, internacionalización reactiva y CI/CD móvil).
+* **TCR (Task Completion Rate):** Tasa porcentual de tareas completadas por los participantes durante una prueba de usabilidad (distinguiendo tareas autónomas sin ayuda frente a asistidas).
 * **Value Object:** Objeto inmutable del dominio definido únicamente por sus atributos y sin identidad propia.
+* **WCAG 2.1 (Web Content Accessibility Guidelines):** Pautas internacionales de accesibilidad digital publicadas por el W3C para garantizar legibilidad, contraste y áreas táctiles mínimas.
 
 <div style="page-break-after: always;"></div>
 
 # Bibliografía
 
-**Dominio de negocio**
+**Dominio de negocio y literatura científica verificada**
 
+* Alexandra, H., Amri, M. U., Putri, F. E., Paramita, A. J., Nainggolan, R., & Tobing, F. A. T. (2026). Implementation of Ergonomic Criteria for Evaluating the Logistic Mobile App User Interface Design. *IJNMT (International Journal of New Media Technology)*, 12(2), 158–166. https://doi.org/10.31937/ijnmt.v12i2.4593
 * Autoridad de Transporte Urbano para Lima y Callao [ATU]. (2024). *Reporte anual de fiscalización y formalización del transporte especial de estudiantes*. Gobierno del Perú.
-* Chen, L., & Davis, M. (2025). Passive monitoring and geofencing in child logistics: Impacts on parental anxiety and user engagement. *Journal of Interactive Mobile Technologies*, 19(1), 78-95. https://doi.org/10.1016/j.jimt.2025.02.012
-* García, M., López, R., & Torres, P. (2024). Smart mobility in developing cities: Challenges in private school transportation logistics. *Journal of Urban Technology and Smart Cities*, 12(3), 45-62. https://doi.org/10.1080/10630732.2024.1234567
+* Dingus, T. A., Guo, F., Lee, S., Antin, J. F., Perez, M., Buchanan-King, M., & Hankey, J. (2016). Driver crash risk factors and prevalence evaluation using naturalistic driving data. *Proceedings of the National Academy of Sciences*, 113(10), 2636–2641. https://doi.org/10.1073/pnas.1513271113
+* Feng, R., Zhang, J., Wu, Y., Wu, R., & Yao, B. (2023). School accessibility evaluation under mixed-load school bus routing problem strategies. *Transport Policy*, 131, 75–86. https://doi.org/10.1016/j.tranpol.2022.12.001
+* Kumar, P., & M., R. (2018). Location Based Parental Control-Child Tracking App Using Android Mobile Operating System. *2018 4th International Conference on Computing Communication and Automation (ICCCA)*, 1–4. https://doi.org/10.1109/ccaa.2018.8777612
 * Ministerio de Educación [MINEDU]. (2023). *Resultados del Censo Educativo 2022-2023: Matrícula y tendencias en zonas urbanas*. Gobierno del Perú.
-* Smith, J., & Johnson, A. (2025). Cognitive load and mobile distraction among commercial drivers: A real-time monitoring approach. *International Journal of Transportation Safety*, 41(2), 112-128. https://doi.org/10.1016/j.ijts.2025.01.005
+* Raj, J. T., & Sankar, J. (2017). IoT based smart school bus monitoring and notification system. *2017 IEEE Region 10 Humanitarian Technology Conference (R10-HTC)*, 89–92. https://doi.org/10.1109/r10-htc.2017.8288913
+* Redelmeier, D. A., & Tibshirani, R. J. (1997). Association between Cellular-Telephone Calls and Motor Vehicle Collisions. *New England Journal of Medicine*, 336(7), 453–458. https://doi.org/10.1056/NEJM199702133360701
+* Wang, K., Yang, Y., Liao, M., & Chen, A. (2025). The School Bus Routing Problem: A comprehensive review. *European Transport Studies*, 2, 100043. https://doi.org/10.1016/j.ets.2025.100043
 
-**Métodos y técnicas de ingeniería de software**
+**Métodos, usabilidad e ingeniería de software**
 
 * Adzic, G. (2012). *Impact Mapping: Making a big impact with software products and projects.* Provoking Thoughts.
+* Bangor, A., Kortum, P. T., & Miller, J. T. (2008). An Empirical Evaluation of the System Usability Scale. *International Journal of Human–Computer Interaction*, 24(6), 574–594. https://doi.org/10.1080/10447310802205776
 * Brandolini, A. (2021). *Introducing EventStorming: An Act of Deliberate Collective Learning.* Leanpub.
-* Chen, Y., & Zhao, M. (2025). Passive monitoring and location-based notifications in family tracking applications. *Journal of Mobile Human-Computer Interaction,* 15(2), 45-60. https://doi.org/10.1016/j.jmhci.2025.104221
+* Brooke, J. (1996). SUS: A 'quick and dirty' usability scale. In P. W. Jordan, B. Thomas, B. A. Weerdmeester, & I. L. McClelland (Eds.), *Usability Evaluation in Industry* (pp. 189–194). Taylor & Francis.
 * Cohn, M. (2004). *User Stories Applied: For Agile Software Development.* Addison-Wesley Professional.
 * Conventional Commits. (2024). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/
 * Cooper, A. (1999). *The Inmates Are Running the Asylum: Why High Tech Products Drive Us Crazy and How to Restore the Sanity.* Sams Publishing.
@@ -8581,7 +8808,6 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 * Enge, E., Spencer, S., & Stricchiola, J. (2015). *The Art of SEO: Mastering Search Engine Optimization* (3rd ed.). O'Reilly Media.
 * Evans, E. (2003). *Domain-Driven Design: Tackling Complexity in the Heart of Software.* Addison-Wesley Professional.
 * Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing Great Products with Agile Teams* (3rd ed.). O'Reilly Media.
-* Kumar, A., & Lee, S. (2024). Role-based task frequency analysis in mobile interface design for logistics. *International Journal of Human-Computer Studies,* 182, 103-118. https://doi.org/10.1016/j.ijhcs.2024.103118
 * Nielsen, J. (1994). *Usability Engineering*. Morgan Kaufmann. (Véase también: *10 usability heuristics for user interface design*, https://www.nngroup.com/articles/ten-usability-heuristics/)
 * Preston-Werner, T. (2013). *Semantic Versioning 2.0.0*. SemVer. https://semver.org/
 * Rosenfeld, L., Morville, P., & Arango, J. (2015). *Information Architecture: For the Web and Beyond* (4th ed.). O'Reilly Media.
@@ -8618,9 +8844,50 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 # Anexos
 
-## Anexo A: Videos de Exposiciones y Validación
+## Anexo A: Videos de Exposiciones y Validación (Hito AV2)
 
-* **Video App Validation (Parte 1):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
-* **Video App Validation (Parte 2):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
+* **Video App Validation (Parte 1 — Padres de Familia):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
+* **Video App Validation (Parte 2 — Conductores Escolares):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
 * **Video About the Product:** [https://youtu.be/3tTIf0rH-jA](https://youtu.be/3tTIf0rH-jA)
 * **Video About the Team:** [https://youtu.be/LM1fuvgD5DM](https://youtu.be/LM1fuvgD5DM)
+
+## Anexo B: Instrumento Estandarizado de Evaluación de Usabilidad (SUS y SEQ)
+
+Para asegurar la trazabilidad metodológica señalada en la Sección 4.3.1.4 y habilitar auditorías cuantitativas comparables en incrementos exactos de `2.5` puntos, se adjunta el instrumento oficial completo basado en la escala **System Usability Scale (SUS)** de Brooke (1996) junto con la escala post-tarea **SEQ (1–7)**:
+
+### B.1. Cuestionario System Usability Scale (10 Ítems — Escala Likert 1 a 5)
+
+*Escala de respuesta por cada enunciado:* **1** = Totalmente en desacuerdo · **2** = En desacuerdo · **3** = Neutral · **4** = De acuerdo · **5** = Totalmente de acuerdo.
+
+| # | Ítem Aplicado (Versión en Español — RouteGuard) | Polaridad | Aporte al Puntaje |
+| :---: | :--- | :---: | :---: |
+| **1** | Creo que me gustaría utilizar esta aplicación con frecuencia durante el servicio escolar. | Positiva (+) | $q_1 - 1$ |
+| **2** | Encontré la aplicación innecesariamente compleja. | Negativa (-) | $5 - q_2$ |
+| **3** | Pensé que la aplicación era fácil de usar. | Positiva (+) | $q_3 - 1$ |
+| **4** | Creo que necesitaría el apoyo de una persona técnica para poder utilizar esta aplicación. | Negativa (-) | $5 - q_4$ |
+| **5** | Encontré que las distintas funciones de la aplicación estaban bien integradas. | Positiva (+) | $q_5 - 1$ |
+| **6** | Pensé que había demasiada inconsistencia en esta aplicación. | Negativa (-) | $5 - q_6$ |
+| **7** | Imagino que la mayoría de las personas aprenderían a usar esta aplicación muy rápidamente. | Positiva (+) | $q_7 - 1$ |
+| **8** | Encontré la aplicación muy incómoda de usar. | Negativa (-) | $5 - q_8$ |
+| **9** | Me sentí muy confiado al utilizar la aplicación. | Positiva (+) | $q_9 - 1$ |
+| **10** | Necesité aprender muchas cosas antes de poder manejarme con esta aplicación. | Negativa (-) | $5 - q_{10}$ |
+
+**Fórmula de cálculo estándar:**
+$$\text{SUS} = 2.5 \times \left(\sum_{i \in \{1,3,5,7,9\}} (q_i - 1) + \sum_{i \in \{2,4,6,8,10\}} (5 - q_i)\right) \in [0, 100]$$
+
+### B.2. Protocolo Post-Tarea SEQ (*Single Ease Question*) y Registro de Offline
+
+* **Pregunta SEQ:** *"En una escala del 1 (Muy difícil) al 7 (Muy fácil), ¿qué tan sencillo le resultó completar esta tarea?"*
+* **Criterio de conversión ante respuesta verbal en escala 1–10:** En caso de que el participante responda espontáneamente en escala decimal ($1..10$), se documenta el valor literal y se aplica transformación lineal $\text{SEQ}_{1-7} = 1 + 6 \cdot \frac{x - 1}{9}$ (p. ej., $10/10 \rightarrow 7.0/7$).
+* **Verificación de Resiliencia Offline (Conductores):** *"Al perder conexión a internet durante la prueba de ruta, ¿pudo registrar el abordaje localmente y comprender cuándo se sincronizaron los datos con el servidor?"* *(Observación: en AV2 esta verificación fue cualitativa en V-04; para auditorías longitudinales posteriores se incorpora registro binario y escala 1–5 específica).*
+
+## Anexo C: Reporte de Desempeño de los Participantes (Hito AV2)
+
+Consolidado del documento oficial `upc-pre-202620-1acc0238-4945-routegolem-performance-av2.pdf` correspondiente al curso **1ACC0238 - Aplicaciones Móviles** (Sección/NRC **4945**, Entrega **AV2**, Grupo **RouteGolem**):
+
+| Ítem | Estudiante | Responsabilidades Asignadas (AV2) | Cumplimiento a tiempo | Calificación asignada |
+| :---: | :--- | :--- | :---: | :---: |
+| **1** | De la Cruz De los Santos, Mathias Marcelo | Backend & Cloud Services, Video About the Product, Validación de Usabilidad | Sí (X) | **20 / 20** |
+| **2** | Francia Torres, Jhony Manuel | Informe, Protocolo de Validación, Video About the Team | Sí (X) | **20 / 20** |
+| **3** | Pareja Calloapaza, Marcelo Fausto | Team Leader, Flutter Cross-App, Validación (2 entrevistas) & Consolidación | Sí (X) | **20 / 20** |
+| **4** | Ramirez Ruíz, Nickolas | Wireframes Figma, Despliegue Firebase, Validación Flutter, Video About the Team | Sí (X) | **20 / 20** |
