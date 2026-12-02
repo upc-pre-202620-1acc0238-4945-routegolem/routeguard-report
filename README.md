@@ -6917,8 +6917,8 @@ La **Tabla 42** detalla la asignación de roles LACX por frente técnico, mientr
         • Redacción de Conclusiones y Recomendaciones del Sprint 2.
       </td>
       <td style="padding: 10px; border: 1px solid #ddd;">
-        <strong>Video About the product</strong><br>
-        (Exposición del valor de negocio, propuesta de valor y demostración integral de las funcionalidades móviles).
+        <strong>Video App Validation (Soporte técnico)</strong><br>
+        (Soporte de telemetría en vivo, entorno backend y demostración de casos de uso durante las pruebas).
       </td>
     </tr>
     <tr>
@@ -6933,8 +6933,8 @@ La **Tabla 42** detalla la asignación de roles LACX por frente técnico, mientr
         • Evidencias de Despliegue en la Nube (4.2.2.8) en Azure y Render.
       </td>
       <td style="padding: 10px; border: 1px solid #ddd;">
-        <strong>Video About the team</strong><br>
-        (Presentación del equipo RouteGolem, roles Scrum, cultura de trabajo colaborativo y lecciones aprendidas).
+        <strong>Video About the product y Video About the team</strong><br>
+        (Presentación del valor de negocio, demostración funcional de RouteGuard, roles Scrum y lecciones aprendidas del equipo).
       </td>
     </tr>
     <tr>
@@ -8729,7 +8729,7 @@ El video de **App Validation** documenta las sesiones de validación formal de u
 El video **About the Product** expone la visión integral de RouteGuard, su propuesta de valor para el ecosistema de movilidad escolar en Lima Metropolitana y una demostración técnica fluida de las dos soluciones móviles (aplicación nativa en Kotlin para el transportista y aplicación multiplataforma en Flutter para el padre de familia).
 
 *   **Participantes:**
-    *   **Mathias De la Cruz De los Santos:** Presentador principal, exposición del problema de negocio, solución tecnológica, demostración funcional de la telemetría GPS y valor diferencial frente a alternativas tradicionales.
+    *   **Jhony Francia Torres:** Presentador principal, exposición del problema de negocio, solución tecnológica, demostración funcional de la telemetría GPS y valor diferencial frente a alternativas tradicionales.
 *   **Enlace de YouTube:** [https://youtu.be/TLBV2ne3YK0](https://youtu.be/TLBV2ne3YK0)
 *   **Duración:** 06:15 minutos.
 
@@ -8887,7 +8887,7 @@ Consolidado del documento oficial `upc-pre-202620-1acc0238-4945-routegolem-perfo
 
 | Ítem | Estudiante | Responsabilidades Asignadas (AV2) | Cumplimiento a tiempo | Calificación asignada |
 | :---: | :--- | :--- | :---: | :---: |
-| **1** | De la Cruz De los Santos, Mathias Marcelo | Backend & Cloud Services, Video About the Product, Validación de Usabilidad | Sí (X) | **20 / 20** |
-| **2** | Francia Torres, Jhony Manuel | Informe, Protocolo de Validación, Video About the Team | Sí (X) | **20 / 20** |
+| **1** | De la Cruz De los Santos, Mathias Marcelo | Backend & Cloud Services, Soporte Video App Validation, Validación de Usabilidad | Sí (X) | **20 / 20** |
+| **2** | Francia Torres, Jhony Manuel | Informe, Protocolo de Validación, Video About the Product & About the Team | Sí (X) | **20 / 20** |
 | **3** | Pareja Calloapaza, Marcelo Fausto | Team Leader, Flutter Cross-App, Validación (2 entrevistas) & Consolidación | Sí (X) | **20 / 20** |
 | **4** | Ramirez Ruíz, Nickolas | Wireframes Figma, Despliegue Firebase, Validación Flutter, Video About the Team | Sí (X) | **20 / 20** |
