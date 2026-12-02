@@ -8744,7 +8744,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 *   **Participantes:**
     *   **Jhony Francia Torres:** Presentador principal, exposición de la dinámica de trabajo colaborativo, distribución de responsabilidades en la matriz LACX y aprendizajes técnicos en arquitectura limpia.
-*   **Enlace de YouTube:** [https://youtu.be/LM1fuvgD5DM](https://youtu.be/LM1fuvgD5DM)
+*   **Enlace de YouTube:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk)
 *   **Duración:** 04:17 minutos.
 
 <p align="center">
@@ -8849,7 +8849,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 * **Video App Validation (Parte 1 — Padres de Familia):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
 * **Video App Validation (Parte 2 — Conductores Escolares):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
 * **Video About the Product:** [https://youtu.be/3tTIf0rH-jA](https://youtu.be/3tTIf0rH-jA)
-* **Video About the Team:** [https://youtu.be/LM1fuvgD5DM](https://youtu.be/LM1fuvgD5DM)
+* **Video About the Team:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk)
 
 ## Anexo B: Instrumento Estandarizado de Evaluación de Usabilidad (SUS y SEQ)
 
