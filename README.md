@@ -7340,6 +7340,13 @@ $ GET https://routeguard-web-services.onrender.com/api/v1/trips (Authorization: 
 ```
 
 <p align="center">
+  <img src="resources/assets/images/chapter-4/sprint2-render-live.jpg" alt="Servicio Docker Live en Render Cloud" width="420">
+  &nbsp;&nbsp;
+  <img src="resources/assets/images/chapter-4/sprint2-aiven-postgres.png" alt="Instancia PostgreSQL 18.7 Running en Aiven" width="420">
+  <br><em>Evidencia de infraestructura activa: servicio Docker Live en Render Cloud (<code>routeguard-web-services</code>) y clúster gestionado PostgreSQL 18.7 en Aiven (<code>pg-b15e590</code>, SSL habilitado).</em>
+</p>
+
+<p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-firebase-app-distribution.png" alt="Consola de Firebase App Distribution" width="850">
   <br><em>Figura 10. Consola oficial de Firebase App Distribution certificando la publicación del release 1.0 (1) de RouteGuard Mobile el 12 de noviembre de 2026 con 5 verificadores invitados.</em>
 </p>
