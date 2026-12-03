@@ -557,7 +557,6 @@ TB2:
   - [Anexo B: Instrumento Estandarizado de Evaluación de Usabilidad (SUS y SEQ)](#anexo-b-instrumento-estandarizado-de-evaluación-de-usabilidad-sus-y-seq)
     - [B.1. Cuestionario System Usability Scale (10 Ítems — Escala Likert 1 a 5)](#b1-cuestionario-system-usability-scale-10-ítems--escala-likert-1-a-5)
     - [B.2. Protocolo Post-Tarea SEQ (*Single Ease Question*) y Registro de Offline](#b2-protocolo-post-tarea-seq-single-ease-question-y-registro-de-offline)
-  - [Anexo C: Reporte de Desempeño de los Participantes (Hito AV2)](#anexo-c-reporte-de-desempeño-de-los-participantes-hito-av2)
 
 <div style="page-break-after: always;"></div>
 
@@ -9261,16 +9260,3 @@ $$\text{SUS} = 2.5 \times \left(\sum_{i \in \{1,3,5,7,9\}} (q_i - 1) + \sum_{i \
 - **Pregunta SEQ:** *"En una escala del 1 (Muy difícil) al 7 (Muy fácil), ¿qué tan sencillo le resultó completar esta tarea?"*
 - **Criterio de conversión ante respuesta verbal en escala 1–10:** En caso de que el participante responda espontáneamente en escala decimal ($1..10$), se documenta el valor literal y se aplica transformación lineal $\text{SEQ}_{1-7} = 1 + 6 \cdot \frac{x - 1}{9}$ (p. ej., $10/10 \rightarrow 7.0/7$).
 - **Verificación de Resiliencia Offline (Conductores):** *"Al perder conexión a internet durante la prueba de ruta, ¿pudo registrar el abordaje localmente y comprender cuándo se sincronizaron los datos con el servidor?"* *(Observación: en AV2 esta verificación fue cualitativa en V-04; para auditorías longitudinales posteriores se incorpora registro binario y escala 1–5 específica).*
-
-## Anexo C: Reporte de Desempeño de los Participantes (Hito AV2)
-
-Consolidado del documento oficial `upc-pre-202620-1acc0238-4945-routegolem-performance-av2.pdf` correspondiente al curso **1ACC0238 - Aplicaciones Móviles** (Sección/NRC **4945**, Entrega **AV2**, Grupo **RouteGolem**):
-
-<p><strong>Tabla 69.</strong> <em>Reporte de Desempeño de los Participantes (Hito AV2)</em></p>
-
-| Ítem | Estudiante | Responsabilidades Asignadas (AV2) | Cumplimiento a tiempo | Calificación asignada |
-| :---: | :--- | :--- | :---: | :---: |
-| **1** | De la Cruz De los Santos, Mathias Marcelo | Backend & Cloud Services, Soporte Video App Validation, Validación de Usabilidad | Sí (X) | **20 / 20** |
-| **2** | Francia Torres, Jhony Manuel | Informe, Protocolo de Validación, Video About the Product & About the Team | Sí (X) | **20 / 20** |
-| **3** | Pareja Calloapaza, Marcelo Fausto | Team Leader, Flutter Cross-App, Validación (2 entrevistas) & Consolidación | Sí (X) | **20 / 20** |
-| **4** | Ramirez Ruíz, Nickolas | Wireframes Figma, Despliegue Firebase, Validación Flutter, Video About the Team | Sí (X) | **20 / 20** |
