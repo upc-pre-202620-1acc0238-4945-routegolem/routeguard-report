@@ -9108,6 +9108,7 @@ El video **About the Product** expone la visión integral de RouteGuard, su prop
 -   **Participantes:**
   -   **Jhony Francia Torres:** Presentador principal, exposición del problema de negocio, solución tecnológica, demostración funcional de la telemetría GPS y valor diferencial frente a alternativas tradicionales.
 -   **Enlace de YouTube:** [https://youtu.be/TLBV2ne3YK0](https://youtu.be/TLBV2ne3YK0)
+-   **Enlace de One Drive** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 -   **Duración:** 06:15 minutos.
 
 <p align="center">
@@ -9120,8 +9121,9 @@ El video **About the Product** expone la visión integral de RouteGuard, su prop
 El video **About the Team** presenta al equipo de ingeniería RouteGolem, detallando los roles Scrum asumidos durante el ciclo de vida del proyecto, la cultura colaborativa soportada por GitFlow y Conventional Commits, las herramientas de integración continua desplegadas y las principales lecciones aprendidas durante el desarrollo del Sprint 2.
 
 -   **Participantes:**
-  -   **Jhony Francia Torres:** Presentador principal, exposición de la dinámica de trabajo colaborativo, distribución de responsabilidades en la matriz LACX y aprendizajes técnicos en arquitectura limpia.
+  -   **Todo el equipo:** Exposición de la dinámica de trabajo colaborativo, distribución de responsabilidades en la matriz LACX y aprendizajes técnicos en arquitectura limpia.
 -   **Enlace de YouTube:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk)
+-   **Enlace de One Drive:**
 -   **Duración:** 04:17 minutos.
 
 <p align="center">
@@ -9225,7 +9227,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 - **Video App Validation (Parte 1 — Padres de Familia):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
 - **Video App Validation (Parte 2 — Conductores Escolares):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
-- **Video About the Product:** [https://youtu.be/TLBV2ne3YK0](https://youtu.be/TLBV2ne3YK0)
+- **Video About the Product:** [https://youtu.be/TLBV2ne3YK0](https://youtu.be/TLBV2ne3YK0) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - **Video About the Team:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk)
 
 ## Anexo B: Instrumento Estandarizado de Evaluación de Usabilidad (SUS y SEQ)
