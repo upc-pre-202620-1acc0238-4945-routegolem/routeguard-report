@@ -981,17 +981,9 @@ Este análisis nos permite conocer las características, ventajas y limitaciones
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Categoría</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Subcategoría</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>RouteGuard</strong> <img src="./resources/assets/images/RouteGuard.png" alt="RouteGuard"></th>
-
-*Figura 5. RouteGuard.*
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>OnTrack School</strong> <img src="./resources/assets/images/OnTrackSchool.png" alt="OnTrack School"></th>
-
-*Figura 6. OnTrack School.*
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>SafeRoute Parent</strong> <img src="./resources/assets/images/SafeRouteParent.png" alt="SafeRoute Parent"></th>
-
-*Figura 7. SafeRoute Parent.*
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>BusRight</strong> <img src="./resources/assets/images/BusRight.png" alt="BusRight"></th>
-
-*Figura 8. BusRight.*
     </tr>
   </thead>
   <tbody>
@@ -1191,7 +1183,7 @@ El objetivo de estas entrevistas es validar la magnitud de los problemas de comu
 - **Screenshot del video:**
   ![Extrevista 1 - Manuel](resources/chapter-2/interviews/manuel.png)
 
-*Figura 9. Extrevista 1 - Manuel.*
+*Figura 5. Extrevista 1 - Manuel.*
 
 **Resumen de la entrevista:**
 Manuel es un padre de familia con un hijo de 13 años, quien contrató el servicio de movilidad escolar debido a la lejanía del centro educativo y la incompatibilidad de sus horarios. A nivel tecnológico, es un usuario activo de canales digitales: utiliza WhatsApp para comunicación, realiza pagos mediante billeteras digitales (Yape) y transferencias bancarias, y emplea aplicaciones de control parental (*Google Family Link*) para rastrear el dispositivo de su hijo. 
@@ -1208,7 +1200,7 @@ Manuel es un padre de familia con un hijo de 13 años, quien contrató el servic
 - **Screenshot del video:**
   ![Extrevista 2 - Luis](resources/chapter-2/interviews/luis.png)
 
-*Figura 10. Extrevista 2 - Luis.*
+*Figura 6. Extrevista 2 - Luis.*
 
 **Resumen de la entrevista:**
 Luis Johnny es conductor y representante de *Transporte JCM SAC*, una empresa con casi 5 años en el rubro dedicada al transporte de personal, turismo y taxis. Actualmente presta servicios corporativos, tanto directos como tercerizados (ej. empresa Netafin), para trasladar personal operativo hacia fábricas y plantas industriales. Su dinámica de trabajo diaria se basa en horarios estrictos y turnos rotativos (Guardias A, B y C). A nivel tecnológico, su principal y única herramienta de coordinación en tiempo real es **WhatsApp**, a través del cual reporta su ubicación a los supervisores de la planta. 
@@ -1225,7 +1217,7 @@ Luis Johnny es conductor y representante de *Transporte JCM SAC*, una empresa co
 - **Screenshot del video:**
   ![Extrevista 3 - Máximo](resources/chapter-2/interviews/maximo.png)
 
-*Figura 11. Extrevista 3 - Máximo.*
+*Figura 7. Extrevista 3 - Máximo.*
 
 **Resumen de la entrevista:**
 Máximo es un padre de familia con un hijo de 7 años. Optó por contratar movilidad escolar privada para optimizar su tiempo frente al complejo tráfico de Lima, permitiéndole dirigirse directamente a su centro de labores. Su perfil es marcadamente tecnológico y analítico; está muy familiarizado con aplicaciones financieras y valora la eficiencia digital, afirmando firmemente que *"quienes no se adaptan a la tecnología en el siglo XXI se quedan atrás"*.
@@ -1242,7 +1234,7 @@ Máximo es un padre de familia con un hijo de 7 años. Optó por contratar movil
 - **Screenshot del video:**
   ![Extrevista 4 - Iván](resources/chapter-2/interviews/ivan.png)
 
-*Figura 12. Extrevista 4 - Iván.*
+*Figura 8. Extrevista 4 - Iván.*
 
 **Resumen de la entrevista:**
 Iván es un conductor independiente con más de 25 años de experiencia en el transporte escolar, operando actualmente con dos unidades móviles (conduce una y delega la otra según la demanda). A nivel tecnológico, utiliza WhatsApp para comunicarse con los padres, Waze y Google Maps (proyectados en una tablet grande) para la navegación, y lleva su control de asistencia mediante una hoja de cálculo en *Google Drive* y una app de *Checklist/Notas*. 
@@ -1259,7 +1251,7 @@ Iván es un conductor independiente con más de 25 años de experiencia en el tr
 - **Screenshot del video:**
   ![Extrevista 5 - Diana](resources/chapter-2/interviews/diana.png)
 
-*Figura 13. Extrevista 5 - Diana.*
+*Figura 9. Extrevista 5 - Diana.*
 
 **Resumen de la entrevista:**
 Diana es una madre de familia trabajadora con un hijo de 8 años. Decidió contratar el servicio de movilidad escolar privada por motivos de tiempo, ya que su jornada laboral le impide realizar los traslados personalmente. Su rutina actual involucra trayectos de 35 a 40 minutos dependiendo del tráfico. A nivel tecnológico, su único canal de interacción con el servicio es un grupo de WhatsApp conformado por las madres del distrito y el personal de la movilidad. 
@@ -1276,7 +1268,7 @@ Diana es una madre de familia trabajadora con un hijo de 8 años. Decidió contr
 - **Screenshot del video:**
   ![Extrevista 6 - Matías](resources/chapter-2/interviews/matias.jpeg)
 
-*Figura 14. Extrevista 6 - Matías.*
+*Figura 10. Extrevista 6 - Matías.*
 
 **Resumen de la entrevista:**
 Matías es un conductor de movilidad escolar que trabaja de forma independiente y administra su propia unidad desde hace 4 años. Gestiona un volumen considerable de pasajeros, manejando dos rutas diarias con un promedio de 10 a 15 alumnos por turno. A nivel tecnológico, sus procesos administrativos son altamente manuales y analógicos; emplea un cuaderno físico para controlar la asistencia de los menores mediante un checklist mensual, y delega los cobros de las pensiones a un archivo de Excel y transferencias bancarias.
@@ -1461,7 +1453,7 @@ El primer arquetipo representa a nuestro segmento operativo. Carlos ilustra al c
 
 ![User Persona - Carlos Mendoza, Conductor](resources/chapter-2/user-personas/carlos-el-tio-mendoza.png)
 
-*Figura 15. User Persona - Carlos Mendoza, Conductor.*
+*Figura 11. User Persona - Carlos Mendoza, Conductor.*
 
 #### B. Segmento 2: El Padre de Familia
 
@@ -1469,7 +1461,7 @@ El segundo arquetipo representa a nuestro cliente final. Valeria ilustra a la ma
 
 ![User Persona - Valeria Rojas, Padre de Familia](resources/chapter-2/user-personas/valeria-rojas.png)
 
-*Figura 16. User Persona - Valeria Rojas, Padre de Familia.*
+*Figura 12. User Persona - Valeria Rojas, Padre de Familia.*
 
 ---
 **Conclusión del Needfinding:**
@@ -1548,14 +1540,14 @@ El recorrido de Carlos evidencia que el momento crítico ocurre durante el tráf
 
 ![User Journey Map - Carlos Mendoza](resources/chapter-2/user-journey-mapping/user-journey-map-carlos-mendoza.png)
 
-*Figura 17. User Journey Map - Carlos Mendoza.*
+*Figura 13. User Journey Map - Carlos Mendoza.*
 
 #### B. Journey Map: El Padre de Familia
 El recorrido de Valeria demuestra cómo la incertidumbre matutina se resuelve mediante la tecnología. El uso de alertas automatizadas por *Geofencing* elimina la necesidad de monitoreo activo, generando un pico de confianza y alivio exactamente en el momento en que el estudiante aborda la unidad.
 
 ![User Journey Map - Valeria Rojas](resources/chapter-2/user-journey-mapping/user-journey-map-valeria-rojas.png)
 
-*Figura 18. User Journey Map - Valeria Rojas.*
+*Figura 14. User Journey Map - Valeria Rojas.*
 
 ### 2.3.4. Empathy Mapping
 
@@ -1568,7 +1560,7 @@ En esta sección se presenta el análisis de empatía realizado para nuestros se
 
 ![Arturo Núñez Empathy Map](./resources/assets/images/Arturo%20Núñez%20Empaty%20map.png)
 
-*Figura 19. Arturo Núñez Empathy Map.*
+*Figura 15. Arturo Núñez Empathy Map.*
 
 ---
 
@@ -1576,7 +1568,7 @@ En esta sección se presenta el análisis de empatía realizado para nuestros se
 
 ![Fernando Nery Empathy Map](./resources/assets/images/Fernando%20Nery%20%20Empaty%20map.png)
 
-*Figura 20. Fernando Nery Empathy Map.*
+*Figura 16. Fernando Nery Empathy Map.*
 
 
 ### 2.3.5. Big Picture EventStorming
@@ -1589,7 +1581,7 @@ A continuación, se presenta la pizarra desarrollada, dividida en las tres fases
 
 ![RouteGuard Big Picture EventStorming](resources/chapter-2/big-picture-eventstorming/big-picture-eventstorming.png)
 
-*Figura 21. RouteGuard Big Picture EventStorming.*
+*Figura 17. RouteGuard Big Picture EventStorming.*
 
 #### Cronología de Eventos de Dominio Identificados:
 
@@ -3547,7 +3539,7 @@ La **Tabla 11** presenta las Épicas del proyecto, estructuradas según nuestros
 
 ![Impact Mapping](resources/chapter-2/Impact%20Mapping/Impact%20Mapping%20-%20Route%20Golem.png)
 
-*Figura 22. Impact Mapping.*
+*Figura 18. Impact Mapping.*
 
 
 ### 2.4.3. Product Backlog
@@ -3937,7 +3929,7 @@ A lo largo del tablero utilizamos cuatro tipos de post-it complementarios, los c
 
 <img src="resources\chapter-2\EventStorming\paleta-colores.png" width="1000">
 
-*Figura 23. Paleta de colores y simbología utilizada en el tablero de EventStorming.*
+*Figura 19. Paleta de colores y simbología utilizada en el tablero de EventStorming.*
  
 #### 2.5.1.1. Candidate Context Discovery
  
@@ -3996,25 +3988,25 @@ A continuación se presenta la evolución progresiva del EventStorm durante la s
  
 <img src="resources\chapter-2\EventStorming\Events.jpg" width="1000">
 
-*Figura 24. EventStorming — Paso 1: Identificación de Domain Events.*
+*Figura 20. EventStorming — Paso 1: Identificación de Domain Events.*
 
 *Paso 2 — Commands:* sobre cada evento se identificó el comando que lo dispara.
  
 <img src="resources\chapter-2\EventStorming\Commands.jpg" width="1000">
 
-*Figura 25. EventStorming — Paso 2: Identificación de Commands.*
+*Figura 21. EventStorming — Paso 2: Identificación de Commands.*
 
 *Paso 3 — Actors:* se determinó qué actor ejecuta cada comando.
  
 <img src="resources\chapter-2\EventStorming\Actors.jpg" width="1000">
 
-*Figura 26. EventStorming — Paso 3: Identificación de Actors.*
+*Figura 22. EventStorming — Paso 3: Identificación de Actors.*
 
 *Paso 4 — Agrupación:* aplicando los eventos pivote como líneas de corte, los eventos se agruparon por los agregados que comparten.
  
 <img src="resources\chapter-2\EventStorming\Design-Level-Event-Storming.jpg" width="1000">
 
-*Figura 27. EventStorming — Paso 4: Agrupación en Bounded Contexts.*
+*Figura 23. EventStorming — Paso 4: Agrupación en Bounded Contexts.*
 
 Este proceso nos llevó a definir los Bounded Contexts descritos en la **Tabla 15**.
  
@@ -4208,7 +4200,7 @@ Como se aprecia en la **Tabla 17**, este proceso requiere múltiples interaccion
  
 ![Escenario 01: Conformación de grupo y asignación a ruta](resources/chapter-2/Domain-Message-Flows/escenario-01-grupo-ruta.png)
 
-*Figura 28. Escenario 01: Conformación de grupo y asignación a ruta.*
+*Figura 24. Escenario 01: Conformación de grupo y asignación a ruta.*
  
 Este es el único cruce del sistema donde la conexión pasa explícitamente por una política (post-it morado) antes del comando destino, en vez de ir directo de evento a comando.
  
@@ -4262,7 +4254,7 @@ Los mensajes involucrados en este escenario se enumeran en la **Tabla 18**.
  
 ![Escenario 02: Activación de ruta e inicio del viaje](resources/chapter-2/Domain-Message-Flows/escenario-02-activacion-inicio.png)
 
-*Figura 29. Escenario 02: Activación de ruta e inicio del viaje.*
+*Figura 25. Escenario 02: Activación de ruta e inicio del viaje.*
  
 `Route Activation Finalized` es evento pivote: marca el punto exacto donde el plan de ruta, propiedad de Fleet & Route Management, deja de poder modificarse en caliente y habilita a Trip Execution & Monitoring a operar sobre él.
  
@@ -4337,7 +4329,7 @@ La **Tabla 19** especifica los mensajes intercambiados en este flujo.
  
 ![Escenario 03: Ubicación en tiempo real y alerta de geocerca](resources/chapter-2/Domain-Message-Flows/escenario-03-geofence.png)
 
-*Figura 30. Escenario 03: Ubicación en tiempo real y alerta de geocerca.*
+*Figura 26. Escenario 03: Ubicación en tiempo real y alerta de geocerca.*
  
 Este escenario sustenta directamente el Objetivo SMART 4 (latencia menor a 5 segundos entre la transmisión de ubicación y la alerta recibida por el padre). A diferencia del Escenario 01, aquí no hay una política intermedia visible en el Miro entre `Location Updated` y la evaluación de geocerca; el paso 4 representa el comando implícito que Notifications & Communication ejecuta al consumir el evento del broker.
  
@@ -4433,7 +4425,7 @@ La **Tabla 20** detalla el flujo de mensajes de este escenario.
  
 ![Escenario 04: Abordaje e incidencia](resources/chapter-2/Domain-Message-Flows/escenario-04-abordaje-incidencia.png)
 
-*Figura 31. Escenario 04: Abordaje e incidencia.*
+*Figura 27. Escenario 04: Abordaje e incidencia.*
  
 Ambas rutas —abordaje e incidencia— llegan a Notifications & Communication como eventos consumidos, sin que Trip Execution & Monitoring conozca la lógica de despacho ni de priorización.
 
@@ -4445,7 +4437,7 @@ El *Bounded Context Canvas* permite representar de forma clara los límites, res
  
 ![Trip Execution and Monitoring Bounded Context Canvas](resources/chapter-2/Bounded-Context-Canvas/The-Bounded-Context-Canvas-Trip.jpg)
 
-*Figura 32. Trip Execution and Monitoring Bounded Context Canvas.*
+*Figura 28. Trip Execution and Monitoring Bounded Context Canvas.*
  
 La **Tabla 21** explica las partes constitutivas de este primer Bounded Context.
 
@@ -4498,7 +4490,7 @@ La **Tabla 21** explica las partes constitutivas de este primer Bounded Context.
  
 ![Fleet and Route Management Bounded Context Canvas](resources/chapter-2/Bounded-Context-Canvas/The-Bounded-Context-Canvas-Fleet.jpg)
 
-*Figura 33. Fleet and Route Management Bounded Context Canvas.*
+*Figura 29. Fleet and Route Management Bounded Context Canvas.*
  
 La **Tabla 22** aborda la definición de este límite de contexto.
 
@@ -4551,7 +4543,7 @@ La **Tabla 22** aborda la definición de este límite de contexto.
  
 ![Stakeholder and Asset Management Bounded Context Canvas](resources/chapter-2/Bounded-Context-Canvas/The-Bounded-Context-Canvas-StakeHolder.jpg)
 
-*Figura 34. Stakeholder and Asset Management Bounded Context Canvas.*
+*Figura 30. Stakeholder and Asset Management Bounded Context Canvas.*
  
 En la **Tabla 23** se describen sus componentes clave.
 
@@ -4604,7 +4596,7 @@ En la **Tabla 23** se describen sus componentes clave.
  
 ![Notifications and Communication Bounded Context Canvas](resources/chapter-2/Bounded-Context-Canvas/The-Bounded-Context-Canvas-Notifications.jpg)
 
-*Figura 35. Notifications and Communication Bounded Context Canvas.*
+*Figura 31. Notifications and Communication Bounded Context Canvas.*
  
 La **Tabla 24** contiene los datos específicos de este canvas.
 
@@ -4657,7 +4649,7 @@ La **Tabla 24** contiene los datos específicos de este canvas.
  
 ![Identity and Access Management Bounded Context Canvas](resources/chapter-2/Bounded-Context-Canvas/The-Bounded-Context-Canvas-IAM.jpg)
 
-*Figura 36. Identity and Access Management Bounded Context Canvas.*
+*Figura 32. Identity and Access Management Bounded Context Canvas.*
  
 Como se explica en la **Tabla 25**, se listan los atributos de este contexto.
 
@@ -4710,7 +4702,7 @@ Como se explica en la **Tabla 25**, se listan los atributos de este contexto.
  
 ![Subscription and Plan Management Bounded Context Canvas](resources/chapter-2/Bounded-Context-Canvas/The-Bounded-Context-Canvas-Suscription.jpg)
 
-*Figura 37. Subscription and Plan Management Bounded Context Canvas.*
+*Figura 33. Subscription and Plan Management Bounded Context Canvas.*
  
 En la **Tabla 26** se desglosan los detalles correspondientes a este Bounded Context.
 
@@ -4781,7 +4773,7 @@ Se descartó. El plan puede cambiar entre la planificación de la ruta y la ejec
  
 ![Context Mapping RouteGuard](resources/chapter-2/ContextMapping.jpg)
 
-*Figura 38. Context Mapping RouteGuard.*
+*Figura 34. Context Mapping RouteGuard.*
  
 *Identity & Access Management* es consumido como **Conformist** por los cinco contextos restantes: todos aceptan su modelo de identidad y rol sin traducción.
  
@@ -4801,7 +4793,7 @@ Este diagrama muestra a RouteGuard como el sistema central que conecta a los tre
 
 ![System Context Diagram](resources/chapter-2/software-architecture/context-diagram.svg)
 
-*Figura 39. System Context Diagram.*
+*Figura 35. System Context Diagram.*
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
@@ -4809,7 +4801,7 @@ Este diagrama se definen los cinco contenedores principales para la interfaz res
 
 ![Container Diagram](resources/chapter-2/software-architecture/container-diagram.svg)
 
-*Figura 40. Container Diagram.*
+*Figura 36. Container Diagram.*
 
 #### 2.5.3.3. Software Architecture Components Level Diagrams
 
@@ -4819,11 +4811,11 @@ A continuación se presenta la vista macro de cada uno de los dos contenedores p
 
 ![Vista general de la aplicación móvil](resources/chapter-2/software-architecture/Components_MobileApp_Macro.svg)
 
-*Figura 41. Vista general de la aplicación móvil.*
+*Figura 37. Vista general de la aplicación móvil.*
 
 ![Vista general del backend REST API](resources/chapter-2/software-architecture/Components_RestApi_Macro.svg)
 
-*Figura 42. Vista general del backend REST API.*
+*Figura 38. Vista general del backend REST API.*
 
 #### 2.5.3.4. Software Architecture Deployment Diagrams
 
@@ -4831,7 +4823,7 @@ Este diagrama describe la distribución del entorno en la nube de RouteGuard: lo
 
 ![Software Architecture Deployment](resources/chapter-2/software-architecture/Deployment-Diagrams.png)
 
-*Figura 43. Software Architecture Deployment.*
+*Figura 39. Software Architecture Deployment.*
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
@@ -4860,11 +4852,11 @@ Este contexto (Core Domain) encapsula toda la ejecución en tiempo real del viaj
 
 ![Tracking Components](resources/chapter-2/software-architecture/components-frontend-tracking.svg)
 
-*Figura 44. Tracking Components.*
+*Figura 40. Tracking Components.*
 
 ![Tracking Components](resources/chapter-2/software-architecture/components-backend-tracking.svg)
 
-*Figura 45. Tracking Components.*
+*Figura 41. Tracking Components.*
 
 #### 2.6.1.6. Code Level Diagrams
 ##### 2.6.1.6.1. Domain Layer Class Diagram
@@ -4872,18 +4864,18 @@ Este contexto (Core Domain) encapsula toda la ejecución en tiempo real del viaj
 **Versión Detallada:**
 ![Tracking Domain Diagram Detailed](resources/chapter-2/software-architecture/tracking-domain-detailed.svg)
 
-*Figura 46. Tracking Domain Diagram Detailed.*
+*Figura 42. Tracking Domain Diagram Detailed.*
 
 **Versión Legible (Simplificada):**
 ![Tracking Domain Diagram Readable](resources/chapter-2/software-architecture/tracking-domain-readable.svg)
 
-*Figura 47. Tracking Domain Diagram Readable.*
+*Figura 43. Tracking Domain Diagram Readable.*
 
 ##### 2.6.1.6.2. Database Design Diagram
 
 ![Tracking DB Diagram](resources/chapter-2/software-architecture/tracking-database.svg)
 
-*Figura 48. Tracking DB Diagram.*
+*Figura 44. Tracking DB Diagram.*
 
 
 ### 2.6.2. Bounded Context: Notifications & Communication
@@ -4910,11 +4902,11 @@ Este contexto reacciona a los eventos del sistema para notificar asíncronamente
 
 ![Notifications Frontend Components](resources/chapter-2/software-architecture/components-frontend-notifications.svg)
 
-*Figura 49. Notifications Frontend Components.*
+*Figura 45. Notifications Frontend Components.*
 
 ![Notifications Backend Components](resources/chapter-2/software-architecture/components-backend-notifications.svg)
 
-*Figura 50. Notifications Backend Components.*
+*Figura 46. Notifications Backend Components.*
 
 #### 2.6.2.6. Code Level Diagrams
 ##### 2.6.2.6.1. Domain Layer Class Diagram
@@ -4922,18 +4914,18 @@ Este contexto reacciona a los eventos del sistema para notificar asíncronamente
 **Versión Detallada:**
 ![Notifications Domain Diagram Detailed](resources/chapter-2/software-architecture/notifications-domain-detailed.svg)
 
-*Figura 51. Notifications Domain Diagram Detailed.*
+*Figura 47. Notifications Domain Diagram Detailed.*
 
 **Versión Legible (Simplificada):**
 ![Notifications Domain Diagram Readable](resources/chapter-2/software-architecture/notifications-domain-readable.svg)
 
-*Figura 52. Notifications Domain Diagram Readable.*
+*Figura 48. Notifications Domain Diagram Readable.*
 
 ##### 2.6.2.6.2. Database Design Diagram
 
 ![Notifications DB Diagram](resources/chapter-2/software-architecture/notifications-database.svg)
 
-*Figura 53. Notifications DB Diagram.*
+*Figura 49. Notifications DB Diagram.*
 
 
 ### 2.6.3. Bounded Context: Identity & Access Management
@@ -4962,11 +4954,11 @@ Este contexto es un *Generic Subdomain* que gestiona el registro, la autenticaci
 
 ![IAM Frontend Components](resources/chapter-2/software-architecture/IAM/Components-Front-IAM.svg)
 
-*Figura 54. IAM Frontend Components.*
+*Figura 50. IAM Frontend Components.*
 
 ![IAM Backend Components](resources/chapter-2/software-architecture/IAM/Components-Back-IAM.svg)
 
-*Figura 55. IAM Backend Components.*
+*Figura 51. IAM Backend Components.*
 
 #### 2.6.3.6. Code Level Diagrams
 
@@ -4975,18 +4967,18 @@ Este contexto es un *Generic Subdomain* que gestiona el registro, la autenticaci
 **Versión Detallada:**
 ![IAM Domain Diagram Detailed](resources/chapter-2/software-architecture/IAM/iam-domain.svg)
 
-*Figura 56. IAM Domain Diagram Detailed.*
+*Figura 52. IAM Domain Diagram Detailed.*
 
 **Versión Legible (Simplificada):**
 ![IAM Domain Diagram Readable](resources/chapter-2/software-architecture/IAM/iam-domain-readable.svg)
 
-*Figura 57. IAM Domain Diagram Readable.*
+*Figura 53. IAM Domain Diagram Readable.*
 
 ##### 2.6.3.6.2. Database Design Diagram
 
 ![IAM DB Diagram](resources/chapter-2/software-architecture/IAM/iam-database.svg)
 
-*Figura 58. IAM DB Diagram.*
+*Figura 54. IAM DB Diagram.*
 
 ### 2.6.4. Bounded Context: Subscription & Plan Management
 
@@ -5013,11 +5005,11 @@ Este contexto es un *Generic Subdomain* que gestiona el registro, la autenticaci
 
 ![Subscription Frontend Components](resources/chapter-2/software-architecture/Subscription/Components-Front-Sub.svg)
 
-*Figura 59. Subscription Frontend Components.*
+*Figura 55. Subscription Frontend Components.*
 
 ![Subscription Backend Components](resources/chapter-2/software-architecture/Subscription/Components-Back-Sub.svg)
 
-*Figura 60. Subscription Backend Components.*
+*Figura 56. Subscription Backend Components.*
 
 #### 2.6.4.6. Code Level Diagrams
 
@@ -5026,18 +5018,18 @@ Este contexto es un *Generic Subdomain* que gestiona el registro, la autenticaci
 **Versión Detallada:**
 ![Subscription Domain Diagram Detailed](resources/chapter-2/software-architecture/Subscription/subscription-domain.svg)
 
-*Figura 61. Subscription Domain Diagram Detailed.*
+*Figura 57. Subscription Domain Diagram Detailed.*
 
 **Versión Legible (Simplificada):**
 ![Subscription Domain Diagram Readable](resources/chapter-2/software-architecture/Subscription/subscription-domain-readable.svg)
 
-*Figura 62. Subscription Domain Diagram Readable.*
+*Figura 58. Subscription Domain Diagram Readable.*
 
 ##### 2.6.4.6.2. Database Design Diagram
 
 ![Subscription DB Diagram](resources/chapter-2/software-architecture/Subscription/subscription-database.svg)
 
-*Figura 63. Subscription DB Diagram.*
+*Figura 59. Subscription DB Diagram.*
 
 ### 2.6.5. Bounded Context: Fleet & Route Management
 
@@ -5063,11 +5055,11 @@ Este contexto es un *Generic Subdomain* que gestiona el registro, la autenticaci
 
 ![Route Frontend Components](resources/chapter-2/software-architecture/components_frontend_fleet.svg)
 
-*Figura 64. Route Frontend Components.*
+*Figura 60. Route Frontend Components.*
 
 ![Route Backend Components](resources/chapter-2/software-architecture/components_backend_fleet.svg)
 
-*Figura 65. Route Backend Components.*
+*Figura 61. Route Backend Components.*
 
 #### 2.6.5.6. Code Level Diagrams
 ##### 2.6.5.6.1. Domain Layer Class Diagram
@@ -5075,18 +5067,18 @@ Este contexto es un *Generic Subdomain* que gestiona el registro, la autenticaci
 **Versión Detallada:**
 ![Route Domain Diagram Detailed](resources/chapter-2/software-architecture/fleet-domain.svg)
 
-*Figura 66. Route Domain Diagram Detailed.*
+*Figura 62. Route Domain Diagram Detailed.*
 
 **Versión Legible (Simplificada):**
 ![Route Domain Diagram Readable](resources/chapter-2/software-architecture/fleet-domain-readable.svg)
 
-*Figura 67. Route Domain Diagram Readable.*
+*Figura 63. Route Domain Diagram Readable.*
 
 ##### 2.6.5.6.2. Database Design Diagram
 
 ![Route DB Diagram](resources/chapter-2/software-architecture/fleet-database.svg)
 
-*Figura 68. Route DB Diagram.*
+*Figura 64. Route DB Diagram.*
 
 
 ### 2.6.6. Bounded Context: Stakeholder & Asset Management
@@ -5118,13 +5110,13 @@ Contiene las implementaciones concretas de los repositorios (`ParentRepositoryIm
 
 ![Componentes Backend - Stakeholder](resources/chapter-2/C4/Components_Back_Stake.svg)
 
-*Figura 69. Componentes Backend - Stakeholder.*
+*Figura 65. Componentes Backend - Stakeholder.*
 
 **Frontend / Mobile**
 
 ![Componentes Frontend - Stakeholder](resources/chapter-2/C4/Components_Front_Stake.svg)
 
-*Figura 70. Componentes Frontend - Stakeholder.*
+*Figura 66. Componentes Frontend - Stakeholder.*
 
 #### 2.6.6.6. Code Level Diagrams
 
@@ -5132,13 +5124,13 @@ Contiene las implementaciones concretas de los repositorios (`ParentRepositoryIm
 
 ![Diagrama de Clases - Stakeholder Domain](resources/chapter-2/C4/stakeholder-domain.svg)
 
-*Figura 71. Diagrama de Clases - Stakeholder Domain.*
+*Figura 67. Diagrama de Clases - Stakeholder Domain.*
 
 ##### 2.6.6.6.2. Database Design Diagram
 
 ![Diagrama de Base de Datos - Stakeholder](resources/chapter-2/C4/stakeholder-database.svg)
 
-*Figura 72. Diagrama de Base de Datos - Stakeholder.*
+*Figura 68. Diagrama de Base de Datos - Stakeholder.*
 
 
 
@@ -5353,21 +5345,15 @@ El sistema de búsqueda de RouteGuard está diseñado de manera asimétrica, ada
   <tr>
     <td align="center" width="33%">
       <img src="resources/assets/images/tb1/puntos.png" alt="Pantalla Agregar parada con el cuadro Buscar dirección" width="220"><br>
-
-*Figura 73. Pantalla Agregar parada con el cuadro Buscar dirección.*
-      <sub><b>Figura 74.</b> Búsqueda de direcciones al crear paradas</sub>
+      <sub><b>Figura 69.</b> Búsqueda de direcciones al crear paradas</sub>
     </td>
     <td align="center" width="33%">
       <img src="resources/assets/images/tb1/mapa.png" alt="Pantalla de detalle de ruta con mapa" width="220"><br>
-
-*Figura 75. Pantalla de detalle de ruta con mapa.*
-      <sub><b>Figura 76.</b> Búsqueda inversa (tocar el mapa)</sub>
+      <sub><b>Figura 70.</b> Búsqueda inversa (tocar el mapa)</sub>
     </td>
     <td align="center" width="33%">
       <img src="resources/assets/images/tb1/datos.png" alt="Pantalla Personas con la pestaña Padres" width="220"><br>
-
-*Figura 77. Pantalla Personas con la pestaña Padres.*
-      <sub><b>Figura 78.</b> Búsqueda dentro de Personas</sub>
+      <sub><b>Figura 71.</b> Búsqueda dentro de Personas</sub>
     </td>
   </tr>
 </table>
@@ -5394,7 +5380,7 @@ Cada perfil solo ve lo que le corresponde. El padre de familia accede a una vist
 
 ![Navegación de la aplicación móvil](resources/assets/images/tb1/flujo.png)
 
-*Figura 79. Navegación de la aplicación móvil.*
+*Figura 72. Navegación de la aplicación móvil.*
 
 
 Técnicas de navegación aplicadas: **barra de navegación inferior por rol** (alcance a un toque), **un grafo de navegación por Bounded Context** (cada módulo gestiona sus propias pantallas), **conservación de estado** al cambiar de pestaña (`saveState`/`restoreState` con `launchSingleTop`), **limpieza de la pila de retroceso** al iniciar y cerrar sesión (`popUpTo ... inclusive`) para que "atrás" nunca regrese a una pantalla protegida, y **solicitud contextual del permiso de notificaciones** en Android 13+.
@@ -5410,14 +5396,14 @@ A continuación, se presentan los wireframes de baja fidelidad que estructuran l
 
 ![Landing Page Wireframe](resources/assets/images/chapter-3/landing-wireframe.png)
 
-*Figura 80. Landing Page Wireframe.*
+*Figura 73. Landing Page Wireframe.*
 
 #### 3.1.3.2. Landing Page Mock-up
 El diseño final de la Landing Page aplica nuestros colores corporativos y tipografías. Busca convencer visualmente al administrador de transportes para iniciar una prueba gratuita y adquirir nuestros planes.
 
 ![Landing Page Mock-up](resources/assets/images/chapter-3/landing-mockup.png)
 
-*Figura 81. Landing Page Mock-up.*
+*Figura 74. Landing Page Mock-up.*
 
 
 ### 3.1.4. Mobile Applications UX/UI Design
@@ -5431,14 +5417,14 @@ Se elaboraron bocetos iniciales de las vistas críticas de la plataforma:
 
 ![Mobile Applications Wireframes](resources/assets/images/chapter-3/mobile-wireframes.png)
 
-*Figura 82. Mobile Applications Wireframes.*
+*Figura 75. Mobile Applications Wireframes.*
 
 #### 3.1.4.2. Mobile Applications Wireflow Diagrams
 Estos diagramas evidencian la interacción entre las pantallas según las decisiones del usuario. Por ejemplo, demuestran cómo la acción simple del conductor ("Registrar Abordaje") desencadena actualizaciones visuales en el flujo de la vista del padre.
 
 ![Mobile Applications Wireflow Diagrams](resources/assets/images/chapter-3/mobile-wireflow.png)
 
-*Figura 83. Mobile Applications Wireflow Diagrams.*
+*Figura 76. Mobile Applications Wireflow Diagrams.*
 
 #### 3.1.4.3. Mobile Applications Mock-ups
 Los diseños de alta fidelidad muestran la interfaz terminada, aplicando la guía de estilos:
@@ -5447,7 +5433,7 @@ Los diseños de alta fidelidad muestran la interfaz terminada, aplicando la guí
 
 ![Mobile Applications Mock-ups](resources/assets/images/chapter-3/mobile-mockups.png)
 
-*Figura 84. Mobile Applications Mock-ups.*
+*Figura 77. Mobile Applications Mock-ups.*
 
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 El *User Flow* diagrama las rutas obligatorias y condicionales (*Happy paths* & *Alternate paths*). Destacan:
@@ -5466,7 +5452,7 @@ Desde la pantalla de inicio de sesión, el usuario ingresa con su correo y contr
 
 ![User Flow - Inicio de sesión y registro de administrador](resources/chapter-2/user-flows/USERFLOW%20-%20LOGIN.png)
 
-*Figura 85. User Flow - Inicio de sesión y registro de administrador.*
+*Figura 78. User Flow - Inicio de sesión y registro de administrador.*
 
 **User Flow 2. Navegación principal del administrador (Home)**
 
@@ -5478,7 +5464,7 @@ Tras iniciar sesión, el administrador llega a *Personas* y, desde la barra infe
 
 ![User Flow - Navegación principal del administrador (Home)](resources/chapter-2/user-flows/USERFLOW%20-%20HOME.png)
 
-*Figura 86. User Flow - Navegación principal del administrador (Home).*
+*Figura 79. User Flow - Navegación principal del administrador (Home).*
 
 **User Flow 3. Consulta de personas**
 
@@ -5490,7 +5476,7 @@ Desde *Conductores, padres y grupos*, el administrador alterna entre las pestañ
 
 ![User Flow - Consulta de personas](resources/chapter-2/user-flows/USERFLOW%20-%20PERSONAS.png)
 
-*Figura 87. User Flow - Consulta de personas.*
+*Figura 80. User Flow - Consulta de personas.*
 
 **User Flow 4. Registro de un conductor**
 
@@ -5502,7 +5488,7 @@ Desde la lista de conductores, *Registrar conductor* abre el formulario con nomb
 
 ![User Flow - Registro de un conductor](resources/chapter-2/user-flows/USERFLOW%20-%20REGISTRAR%20CONDUCTOR.png)
 
-*Figura 88. User Flow - Registro de un conductor.*
+*Figura 81. User Flow - Registro de un conductor.*
 
 **User Flow 5. Registro de un padre o de un estudiante**
 
@@ -5514,7 +5500,7 @@ Desde la pestaña *Padres*, el administrador puede registrar un padre de familia
 
 ![User Flow - Registro de un padre o de un estudiante](resources/chapter-2/user-flows/USERFLOW%20-%20REGISTRAR%20PADRE%20O%20ESTUDIANTE.png)
 
-*Figura 89. User Flow - Registro de un padre o de un estudiante.*
+*Figura 82. User Flow - Registro de un padre o de un estudiante.*
 
 **User Flow 6. Creación de un grupo de estudiantes**
 
@@ -5526,7 +5512,7 @@ El flujo guía paso a paso: asignar un nombre al grupo, elegir los padres, inclu
 
 ![User Flow - Creación de un grupo de estudiantes](resources/chapter-2/user-flows/USERFLOW%20-%20CREAR%20GRUPO.png)
 
-*Figura 90. User Flow - Creación de un grupo de estudiantes.*
+*Figura 83. User Flow - Creación de un grupo de estudiantes.*
 
 **User Flow 7. Información de la ruta**
 
@@ -5538,7 +5524,7 @@ Desde *Flota en vivo*, el administrador puede ver toda la información de una ru
 
 ![User Flow - Información de la ruta](resources/chapter-2/user-flows/USERFLOW%20-%20INFO%20DE%20LA%20RUTA.png)
 
-*Figura 91. User Flow - Información de la ruta.*
+*Figura 84. User Flow - Información de la ruta.*
 
 **User Flow 8. Ruta en vivo**
 
@@ -5550,14 +5536,14 @@ Relaciona las vistas del viaje en curso del conductor (paradas, check-in, alerta
 
 ![User Flow - Ruta en vivo](resources/chapter-2/user-flows/USERFLOW%20-%20RUTA%20EN%20VIVO.png)
 
-*Figura 92. User Flow - Ruta en vivo.*
+*Figura 85. User Flow - Ruta en vivo.*
 
 #### 3.1.4.5. Mobile Applications Prototyping
 Se desarrolló un prototipo interactivo en Figma que simula el movimiento, transiciones y flujos entre pantallas. Este recurso sirvió de base fundamental para validar la solución con los usuarios durante las entrevistas de validación finales.
 
 ![Mobile Applications Prototyping](resources/assets/images/chapter-3/mobile-prototyping.png)
 
-*Figura 93. Mobile Applications Prototyping.*
+*Figura 86. Mobile Applications Prototyping.*
 
 *Video del prototipo en ejecución (YouTube):* [https://youtu.be/co3LZYGSF_w](https://youtu.be/co3LZYGSF_w)
 
@@ -5722,7 +5708,7 @@ Para la gestión de nuestras tareas y User Stories durante este Sprint, utilizam
 
 ![Sprint 1 Board](resources/assets/images/chapter-4/sprint1-board.png)
 
-*Figura 94. Sprint 1 Board.*
+*Figura 87. Sprint 1 Board.*
 
 A continuación, se detalla la descomposición de los User Stories en Technical Tasks. La **Tabla 34** muestra este desglose detallado.
 
@@ -6118,11 +6104,11 @@ La landing está publicada en GitHub Pages y es accesible en la URL [https://upc
 
 ![Landing Page en producción (escritorio)](resources/assets/images/chapter-4/sprint1-landing-desktop.png)
 
-*Figura 95. Landing Page publicada, vista de escritorio (1440 px).*
+*Figura 88. Landing Page publicada, vista de escritorio (1440 px).*
 
 <img src="resources/assets/images/chapter-4/sprint1-landing-mobile.jpg" alt="Landing Page en producción (móvil)" width="300" />
 
-*Figura 96. Landing Page publicada, vista móvil (375 px) con menú de navegación colapsable.*
+*Figura 89. Landing Page publicada, vista móvil (375 px) con menú de navegación colapsable.*
 
 <p><strong>Tabla 37.</strong> <em>Verificación de la ejecución del Landing Page</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
@@ -6311,7 +6297,7 @@ La aplicación Android consume `sign-in` y, según el rol del token, presenta un
 
 ![Aplicación móvil: inicio de sesión y pantallas por rol](resources/assets/images/chapter-4/sprint1-app-roles.png)
 
-*Figura 97. Aplicación Android conectada al backend desplegado: login, registro y navegación por rol (ADMIN, DRIVER, PARENT).*
+*Figura 90. Aplicación Android conectada al backend desplegado: login, registro y navegación por rol (ADMIN, DRIVER, PARENT).*
 
 #### 4.2.1.7. Services Documentation Evidence for Sprint Review
 
@@ -6805,7 +6791,7 @@ Esta sección documenta cómo se despliegan el *Landing Page* y el backend de Ro
 
 ![Pipeline de despliegue de RouteGuard](resources/assets/images/chapter-4/sprint1-deploy-pipeline.png)
 
-*Figura 98. Pipeline de despliegue: GitHub Pages para la landing y GitHub Actions + Azure Container Registry + App Service para el backend.*
+*Figura 91. Pipeline de despliegue: GitHub Pages para la landing y GitHub Actions + Azure Container Registry + App Service para el backend.*
 
 **Despliegue de la Landing Page.** El repositorio `routeguard-landing-page` está configurado en *Settings → Pages* con origen en la rama `develop` y carpeta raíz. Cada cambio incorporado a `develop` se publica automáticamente con HTTPS y CDN de GitHub. La prueba de acceso se muestra a continuación.
 
@@ -6871,11 +6857,11 @@ Las dos capturas siguientes, tomadas del portal de Azure, evidencian la imagen p
 
 ![Azure Container Registry con la imagen publicada](resources/assets/images/chapter-4/sprint1-acr-repository.png)
 
-*Figura 99. Azure Container Registry: repositorio routeguard-platform-wa con las etiquetas latest y el SHA del commit.*
+*Figura 92. Azure Container Registry: repositorio routeguard-platform-wa con las etiquetas latest y el SHA del commit.*
 
 ![Deployment Center del App Service](resources/assets/images/chapter-4/sprint1-deployment-center.png)
 
-*Figura 100. Deployment Center del App Service: contenedor único desde Azure Container Registry, imagen routeguard-platform-wa, etiqueta latest.*
+*Figura 93. Deployment Center del App Service: contenedor único desde Azure Container Registry, imagen routeguard-platform-wa, etiqueta latest.*
 
 La verificación de que el servicio desplegado está operativo se realizó con la ruta de salud de la API y con la documentación Swagger publicada por el mismo servicio.
 
@@ -6888,7 +6874,7 @@ HTTP 200
 
 ![Swagger UI publicado en Azure](resources/assets/images/chapter-4/sprint1-swagger-azure.png)
 
-*Figura 101. Documentación Swagger (OpenAPI 3.0) servida por la API desplegada en Azure.*
+*Figura 94. Documentación Swagger (OpenAPI 3.0) servida por la API desplegada en Azure.*
 
 <p><strong>Tabla 43.</strong> <em>Configuración del entorno de producción (nombres de variables)</em></p>
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #ddd;">
@@ -7277,7 +7263,7 @@ Durante el Sprint 2, la gestión visual se organizó en el tablero **Trello (`Sp
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-board.jpg" alt="Sprint 2 Board" width="850">
-  <br><em>Figura 102. Tablero del Sprint 2 en Trello (Sprint 2 - Routeguard) con 8 ítems completados en Done (38 SP: US-08, US-05, US-07, US-04, TS-05, US-10, US-13, SS-02) y 1 historia parcial en In Process (US-06, 5 SP diferidos al Sprint 3), reflejando el 88.4 % de cumplimiento efectivo.</em>
+  <br><em>Figura 95. Tablero del Sprint 2 en Trello (Sprint 2 - Routeguard) con 8 ítems completados en Done (38 SP: US-08, US-05, US-07, US-04, TS-05, US-10, US-13, SS-02) y 1 historia parcial en In Process (US-06, 5 SP diferidos al Sprint 3), reflejando el 88.4 % de cumplimiento efectivo.</em>
 </p>
 
 > **Distinción obligatoria de sincronización offline (`US-06`):** En el *Product Backlog*, `US-06` (*Check-in de Abordaje Offline*, 5 SP) exige tanto el almacenamiento local sin conexión (Escenario 1) como la **sincronización automática** al recuperar internet (Escenario 2). En el Sprint 2 se completaron únicamente: (1) el **almacenamiento local** en SQLite/Room (`Room DB`) y (2) la **sincronización manual** mediante botón explícito en cabina. La **sincronización automática en segundo plano** no fue alcanzada en el Sprint 2 (fricción reportada en la entrevista V-04), por lo cual `US-06` se registra como **Parcial / No aceptada al corte AV2** y su automatización se trasladó y completó en el Sprint 3.
@@ -7583,21 +7569,21 @@ A continuación se presentan las evidencias visuales del software funcional desp
     La interfaz de inicio de sesión implementa la identidad visual institucional de RouteGuard con el azul marino de marca (`#1B365D`), campos con visibilidad de contraseña conmutable, enlace de recuperación de clave y selector rápido por rol.
     <p align="center">
       <img src="resources/assets/images/flutter-screenshots/01_login_screen.png" alt="Flutter Login Screen" width="320">
-      <br><em>Figura 103. Pantalla de inicio de sesión de RouteGuard Cross-App en Flutter.</em>
+      <br><em>Figura 96. Pantalla de inicio de sesión de RouteGuard Cross-App en Flutter.</em>
     </p>
 
 2.  **Seguimiento GPS en Tiempo Real (OpenStreetMap & flutter_map):**
     Visualización interactiva de la ruta escolar con mapa dinámico provisto por OpenStreetMap. Los marcadores diferencian la posición actual del autobús escolar en tránsito y las paradas asignadas. En la parte inferior, un panel flotante de telemetría indica el conductor, placa, velocidad en tiempo real y estado del viaje.
     <p align="center">
       <img src="resources/assets/images/flutter-screenshots/09_parent_tracking_screen.png" alt="Flutter Live Tracking Screen" width="320">
-      <br><em>Figura 104. Monitoreo GPS en tiempo real en Flutter con trazado de ruta y telemetría vehicular.</em>
+      <br><em>Figura 97. Monitoreo GPS en tiempo real en Flutter con trazado de ruta y telemetría vehicular.</em>
     </p>
 
 3.  **Centro de Alertas y Notificaciones de Seguridad:**
     Canaliza notificaciones clasificadas para los apoderados: alertas de abordaje con sello temporal ("Tu hijo Mateo Gómez ha subido a la unidad"), inicio de recorrido, avisos de tránsito y confirmaciones de llegada segura al colegio.
     <p align="center">
       <img src="resources/assets/images/flutter-screenshots/10_parent_notifications_screen.png" alt="Flutter Alerts Screen" width="320">
-      <br><em>Figura 105. Listado cronológico de alertas de seguridad y confirmaciones de abordaje en Flutter.</em>
+      <br><em>Figura 98. Listado cronológico de alertas de seguridad y confirmaciones de abordaje en Flutter.</em>
     </p>
 
 4.  **Gestión de Perfil y Salida Segura (`US-13`):**
@@ -7606,7 +7592,7 @@ A continuación se presentan las evidencias visuales del software funcional desp
       <img src="resources/assets/images/flutter-screenshots/10b_parent_profile.png" alt="Flutter Profile Screen" width="320">
       &nbsp;&nbsp;&nbsp;&nbsp;
       <img src="resources/assets/images/chapter-4/sprint2-flutter-signout.png" alt="Sign Out Confirmation Dialog" width="320">
-      <br><em>Figura 106. Pantalla de perfil de usuario en Flutter y diálogo modal de confirmación de salida segura.</em>
+      <br><em>Figura 99. Pantalla de perfil de usuario en Flutter y diálogo modal de confirmación de salida segura.</em>
     </p>
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
@@ -7619,7 +7605,7 @@ La API RESTful de RouteGuard construida en C# ASP.NET Core 10 se encuentra despl
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-swagger-render-live.png" alt="Swagger UI en Producción sobre Render Cloud" width="850">
-  <br><em>Figura 107. Interfaz interactiva oficial de Swagger UI servida desde Render Cloud (`routeguard-web-services.onrender.com`), reemplazando la captura de la instancia previa en Azure.</em>
+  <br><em>Figura 100. Interfaz interactiva oficial de Swagger UI servida desde Render Cloud (`routeguard-web-services.onrender.com`), reemplazando la captura de la instancia previa en Azure.</em>
 </p>
 
 Los contratos verificados directamente en la especificación OpenAPI en Render (`/swagger/v1/swagger.json`, 83 rutas publicadas) para los flujos del Sprint 2 son:
@@ -7656,12 +7642,12 @@ $ GET https://routeguard-web-services.onrender.com/api/v1/trips (Authorization: 
   <img src="resources/assets/images/chapter-4/sprint2-render-live.jpg" alt="Servicio Docker Live en Render Cloud" width="420">
   &nbsp;&nbsp;
   <img src="resources/assets/images/chapter-4/sprint2-aiven-postgres.png" alt="Instancia PostgreSQL 18.7 Running en Aiven" width="420">
-  <br><em>Figura 108. Evidencia de infraestructura activa: servicio Docker Live en Render Cloud (<code>routeguard-web-services</code>) y clúster gestionado PostgreSQL 18.7 en Aiven (<code>pg-b15e590</code>, SSL habilitado).</em>
+  <br><em>Figura 101. Evidencia de infraestructura activa: servicio Docker Live en Render Cloud (<code>routeguard-web-services</code>) y clúster gestionado PostgreSQL 18.7 en Aiven (<code>pg-b15e590</code>, SSL habilitado).</em>
 </p>
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-firebase-app-distribution.png" alt="Consola de Firebase App Distribution" width="850">
-  <br><em>Figura 109. Consola oficial de Firebase App Distribution certificando la publicación del release 1.0 (1) de RouteGuard Mobile el 12 de noviembre de 2026 con 5 verificadores invitados.</em>
+  <br><em>Figura 102. Consola oficial de Firebase App Distribution certificando la publicación del release 1.0 (1) de RouteGuard Mobile el 12 de noviembre de 2026 con 5 verificadores invitados.</em>
 </p>
 
 La **Tabla 52** separa la trazabilidad exacta por plataforma y fecha efectiva de despliegue del Sprint 2 (sin atribuir una fecha uniforme falsa a artefactos distintos).
@@ -7840,7 +7826,7 @@ Durante el Sprint 3, la gestión visual se actualizó en el tablero **Trello (`S
   <img src="resources/assets/images/sprint3/sprint3-board.jpg" alt="Sprint 3 Board Kanban" width="850">
   <br><br>
   <img src="resources/assets/images/sprint3/sprint3-board-table.jpg" alt="Sprint 3 Board Tabla Completa" width="850">
-  <br><em>Figura 110. Tablero del Sprint 3 en Trello (vista Kanban y vista Tabla completa) con las 22 tarjetas completadas en estado Done (18 historias oficiales del Product Backlog de 58 SP y 4 tareas técnicas transversales; To Do: 0, In Process: 0, To-Review: 0).</em>
+  <br><em>Figura 103. Tablero del Sprint 3 en Trello (vista Kanban y vista Tabla completa) con las 22 tarjetas completadas en estado Done (18 historias oficiales del Product Backlog de 58 SP y 4 tareas técnicas transversales; To Do: 0, In Process: 0, To-Review: 0).</em>
 </p>
 
 La **Tabla 55** presenta la trazabilidad exacta entre los códigos oficiales del *Product Backlog* (**Tabla 12**), sus Story Points, las tarjetas del tablero Trello y los ítems técnicos ejecutados.
@@ -8109,7 +8095,7 @@ Durante el Sprint 3 se verificó en ejecución la paridad visual y funcional de 
   <img src="resources/assets/images/sprint3/flutter_sprint3_profile_es.png" alt="Flutter Perfil y Red Familiar" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/flutter_sprint3_profile_bottom.png" alt="Flutter Cambio de Rol e Idioma ES/EN" width="260">
-  <br><em>Figura 111. Ejecución en Flutter mostrando seguimiento GPS en vivo con llamada directa al conductor, red familiar de cuidadores autorizados y controles de cambio de rol e idioma reactivo (ES/EN).</em>
+  <br><em>Figura 104. Ejecución en Flutter mostrando seguimiento GPS en vivo con llamada directa al conductor, red familiar de cuidadores autorizados y controles de cambio de rol e idioma reactivo (ES/EN).</em>
 </p>
 
 -   **Aplicación Nativa Android (`routeguard-native-app`):**
@@ -8118,27 +8104,19 @@ Durante el Sprint 3 se verificó en ejecución la paridad visual y funcional de 
   <img src="resources/assets/images/sprint3/native_09_driver_viaje.jpg" alt="Android Native Vista Conductor" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/native_14_parent_perfil.jpg" alt="Android Native Perfil Apoderado" width="260">
-  <br><em>Figura 112. Ejecución móvil en Android Native mostrando la vista operativa de viaje con paradas trazadas en el mapa y la gestión de perfil en español uniforme con paridad visual respecto a Flutter.</em>
+  <br><em>Figura 105. Ejecución móvil en Android Native mostrando la vista operativa de viaje con paradas trazadas en el mapa y la gestión de perfil en español uniforme con paridad visual respecto a Flutter.</em>
 </p>
 
 -   **Funcionalidades y Roles Validados en Ejecución (`US-09` a `US-29` — Flutter y Android Native):**
 
 <p align="center">
   <img src="resources/assets/images/sprint3/s3_flutter_home.jpg" alt="Flutter Seguimiento con SOAT, Historial y Calificación" width="205">
-
-*Figura 113. Flutter Seguimiento con SOAT, Historial y Calificación.*
   &nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/s3_flutter_trip_history.jpg" alt="Flutter Historial de Viajes" width="205">
-
-*Figura 114. Flutter Historial de Viajes.*
   &nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/s3_flutter_rate_dialog.jpg" alt="Flutter Calificar Servicio" width="205">
-
-*Figura 115. Flutter Calificar Servicio.*
   &nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/s3_flutter_driver_view.jpg" alt="Flutter Vista Conductor con Ruta en Vivo" width="205">
-
-*Figura 116. Flutter Vista Conductor con Ruta en Vivo.*
   <br><br>
   <img src="resources/assets/images/sprint3/s3_flutter_help_center.png" alt="Flutter Centro de Ayuda y Soporte" width="205">
   &nbsp;&nbsp;
@@ -8151,7 +8129,7 @@ Durante el Sprint 3 se verificó en ejecución la paridad visual y funcional de 
   <img src="resources/assets/images/sprint3/s3_flutter_login.jpg" alt="Flutter Inicio de Sesión con Acceso Rápido Multi-Rol" width="205">
   &nbsp;&nbsp;
   <img src="resources/assets/images/sprint3/s3_flutter_admin_profile.jpg" alt="Flutter Perfil Administrador con 5 Destinos" width="205">
-  <br><em>Figura 117. Capturas en ejecución móvil (Android Native y Flutter sobre dispositivo físico y emulador) de las funcionalidades implementadas: mapas cargados en ruta, documentación vehicular (SOAT y licencia), historial y calificación de viajes, vista de conductor, recuperación de contraseña, acceso multi-rol (Apoderado, Conductor, Administrador) y Centro de Ayuda y Soporte (FAQ y tickets).</em>
+  <br><em>Figura 106. Capturas en ejecución móvil (Android Native y Flutter sobre dispositivo físico y emulador) de las funcionalidades implementadas: mapas cargados en ruta, documentación vehicular (SOAT y licencia), historial y calificación de viajes, vista de conductor, recuperación de contraseña, acceso multi-rol (Apoderado, Conductor, Administrador) y Centro de Ayuda y Soporte (FAQ y tickets).</em>
 </p>
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
@@ -8169,7 +8147,7 @@ Durante el Sprint 3 se completó la automatización del proceso de despliegue co
 
 <p align="center">
   <img src="resources/assets/images/ci-cd/firebase-project-apps.png" alt="Aplicaciones registradas en Firebase Console" width="850">
-  <br><em>Figura 118. Proyecto routeguard-firebase en Firebase Console mostrando las aplicaciones RouteGuard Mobile y RouteGuard Flutter registradas.</em>
+  <br><em>Figura 107. Proyecto routeguard-firebase en Firebase Console mostrando las aplicaciones RouteGuard Mobile y RouteGuard Flutter registradas.</em>
 </p>
 
 2.  **Flujo CI/CD en Android Native (`routeguard-native-app`):**
@@ -8177,12 +8155,12 @@ Durante el Sprint 3 se completó la automatización del proceso de despliegue co
 
 <p align="center">
   <img src="resources/assets/images/ci-cd/github-actions-native.png" alt="Pipeline CI/CD GitHub Actions Android Native" width="850">
-  <br><em>Figura 119. Ejecución exitosa del workflow Test, Build Debug APK &amp; Distribute en GitHub Actions para Android Native.</em>
+  <br><em>Figura 108. Ejecución exitosa del workflow Test, Build Debug APK &amp; Distribute en GitHub Actions para Android Native.</em>
 </p>
 
 <p align="center">
   <img src="resources/assets/images/ci-cd/firebase-app-distribution-native.png" alt="Release publicado en Firebase App Distribution para RouteGuard Mobile" width="850">
-  <br><em>Figura 120. Historial de versiones en Firebase App Distribution para RouteGuard Mobile (release AV2 del 12 de noviembre y release CI/CD del 25 de noviembre).</em>
+  <br><em>Figura 109. Historial de versiones en Firebase App Distribution para RouteGuard Mobile (release AV2 del 12 de noviembre y release CI/CD del 25 de noviembre).</em>
 </p>
 
 3.  **Flujo CI/CD en Flutter (`routeguard-cross-app`):**
@@ -8190,12 +8168,12 @@ Durante el Sprint 3 se completó la automatización del proceso de despliegue co
 
 <p align="center">
   <img src="resources/assets/images/ci-cd/github-actions-flutter.png" alt="Pipeline CI/CD GitHub Actions Flutter" width="850">
-  <br><em>Figura 121. Ejecución exitosa del workflow Analyze, Test, Build APK &amp; Distribute en GitHub Actions para Flutter.</em>
+  <br><em>Figura 110. Ejecución exitosa del workflow Analyze, Test, Build APK &amp; Distribute en GitHub Actions para Flutter.</em>
 </p>
 
 <p align="center">
   <img src="resources/assets/images/ci-cd/firebase-app-distribution-flutter.png" alt="Release publicado en Firebase App Distribution para RouteGuard Flutter" width="850">
-  <br><em>Figura 122. Release 1.0.0 (1) publicado el 25 de noviembre de 2026 en Firebase App Distribution para RouteGuard Flutter con 5 verificadores invitados.</em>
+  <br><em>Figura 111. Release 1.0.0 (1) publicado el 25 de noviembre de 2026 en Firebase App Distribution para RouteGuard Flutter con 5 verificadores invitados.</em>
 </p>
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
@@ -8214,7 +8192,7 @@ Durante el Sprint 3, los cuatro integrantes del equipo RouteGolem consolidaron l
 
 <p align="center">
   <img src="resources/assets/images/team/github-insights-tb2-pulse.png" alt="GitHub Insights Pulse TB2 (Nov 2 - Dic 2, 2026)" width="850">
-  <br><em>Figura 123. Evidencia de actividad en GitHub Insights (Pulse — 2 de noviembre al 2 de diciembre de 2026): 4 autores, 43 commits (excluyendo merges), 94 archivos modificados, 2,035 líneas agregadas y 167 eliminadas.</em>
+  <br><em>Figura 112. Evidencia de actividad en GitHub Insights (Pulse — 2 de noviembre al 2 de diciembre de 2026): 4 autores, 43 commits (excluyendo merges), 94 archivos modificados, 2,035 líneas agregadas y 167 eliminadas.</em>
 </p>
 
 ---
@@ -8330,7 +8308,7 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-carmen-apoderada.jpg" alt="Validación con Apoderada Carmen López de Aljovín" width="750">
-  <br><em>Figura 124. Sesión sincrónica de validación de la app multiplataforma Flutter con Doña Carmen López de Aljovín (Apoderada y cuidadora familiar, 62 años, Santiago de Surco).</em>
+  <br><em>Figura 113. Sesión sincrónica de validación de la app multiplataforma Flutter con Doña Carmen López de Aljovín (Apoderada y cuidadora familiar, 62 años, Santiago de Surco).</em>
 </p>
 
 - **Testimonios literales de la apoderada (Verbatims reales grabados):**
@@ -8362,7 +8340,7 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-roxana-apoderada.jpg" alt="Validación con Madre de Familia Roxana Vanessa Ramírez moderada por Nickolas Ramirez" width="750">
-  <br><em>Figura 125. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Nickolas Ramirez Ruíz con Doña Roxana Vanessa Ramírez (Madre de familia, 38 años).</em>
+  <br><em>Figura 114. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Nickolas Ramirez Ruíz con Doña Roxana Vanessa Ramírez (Madre de familia, 38 años).</em>
 </p>
 
 - **Fricciones de Usabilidad Detectadas y Recuperación del Usuario (Error Recovery):**
@@ -8394,7 +8372,7 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-miriam-apoderada.jpg" alt="Validación con Madre de Familia Miriam De los Santos moderada por Mathias De la Cruz" width="750">
-  <br><em>Figura 126. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Mathias Marcelo De la Cruz De los Santos con Doña Miriam De los Santos (Madre de familia, Surco).</em>
+  <br><em>Figura 115. Sesión sincrónica de validación de la app multiplataforma Flutter moderada por Mathias Marcelo De la Cruz De los Santos con Doña Miriam De los Santos (Madre de familia, Surco).</em>
 </p>
 
 - **Fricciones de Usabilidad Detectadas y Recuperación del Usuario (Error Recovery):**
@@ -8430,7 +8408,7 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-manuel-conductor.jpg" alt="Validación con Conductor Escolar moderada por Manuel Francia" width="750">
-  <br><em>Figura 127. Sesión sincrónica de validación de usabilidad de la cabina de conductor y resiliencia offline moderada por Jhony Manuel Francia Torres con transportista escolar.</em>
+  <br><em>Figura 116. Sesión sincrónica de validación de usabilidad de la cabina de conductor y resiliencia offline moderada por Jhony Manuel Francia Torres con transportista escolar.</em>
 </p>
 
 - **Fricciones de Usabilidad Detectadas y Recuperación del Usuario (Error Recovery):**
@@ -8462,7 +8440,7 @@ A continuación se presentan los registros oficiales de las sesiones de validaci
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/sprint2-interview-ivan-oscco.jpg" alt="Validación con Conductor Don Iván Oscco" width="750">
-  <br><em>Figura 128. Sesión sincrónica de validación de usabilidad de la cabina de conductor con Don Iván Oscco Cosío (Conductor Escolar, 25 años de experiencia).</em>
+  <br><em>Figura 117. Sesión sincrónica de validación de usabilidad de la cabina de conductor con Don Iván Oscco Cosío (Conductor Escolar, 25 años de experiencia).</em>
 </p>
 
 - **Fricción de Usabilidad Detectada y Recuperación del Usuario (Error Recovery):**
@@ -8592,7 +8570,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Registro sin términos y condiciones](imagenes/01_registro_sin_terminos.png)
 
-*Figura 129. Registro sin términos y condiciones.*
+*Figura 118. Registro sin términos y condiciones.*
 
 ---
 
@@ -8605,7 +8583,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Login sin recuperación de contraseña](imagenes/02_login_sin_olvide_contrasena.png)
 
-*Figura 130. Login sin recuperación de contraseña.*
+*Figura 119. Login sin recuperación de contraseña.*
 
 ---
 
@@ -8618,7 +8596,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Registro sin volver al login](imagenes/03_registro_sin_volver.png)
 
-*Figura 131. Registro sin volver al login.*
+*Figura 120. Registro sin volver al login.*
 
 ---
 
@@ -8631,7 +8609,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Salir sin confirmación](imagenes/04_salir_sin_confirmacion.png)
 
-*Figura 132. Salir sin confirmación.*
+*Figura 121. Salir sin confirmación.*
 
 ---
 
@@ -8644,7 +8622,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Tarjeta de estudiante genérica](imagenes/05_estudiante_generico.png)
 
-*Figura 133. Tarjeta de estudiante genérica.*
+*Figura 122. Tarjeta de estudiante genérica.*
 
 ---
 
@@ -8657,7 +8635,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Subtítulo cortado](imagenes/06_subtitulo_cortado.png)
 
-*Figura 134. Subtítulo cortado.*
+*Figura 123. Subtítulo cortado.*
 
 ---
 
@@ -8670,7 +8648,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Turno Manana sin ñ](imagenes/07_turno_manana.png)
 
-*Figura 135. Turno Manana sin ñ.*
+*Figura 124. Turno Manana sin ñ.*
 
 ---
 
@@ -8683,7 +8661,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Dato de ubicación desactualizado](imagenes/08_dato_desactualizado.png)
 
-*Figura 136. Dato de ubicación desactualizado.*
+*Figura 125. Dato de ubicación desactualizado.*
 
 ---
 
@@ -8696,7 +8674,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Marcador y etiquetas del mapa](imagenes/09_marcador_y_etiquetas.png)
 
-*Figura 137. Marcador y etiquetas del mapa.*
+*Figura 126. Marcador y etiquetas del mapa.*
 
 ---
 
@@ -8713,7 +8691,7 @@ Los errores se puntúan con la siguiente escala de severidad:
   <img src="imagenes/10b_sin_busqueda_rutas.png" alt="Sin búsqueda en rutas" width="250">
   &nbsp;&nbsp;
   <img src="imagenes/10c_sin_busqueda_vincular_padre.png" alt="Sin búsqueda al vincular padre" width="250">
-  <br><em>Figura 138. Ausencia de búsqueda y filtros en listas de conductores, rutas y vinculación de padre (Problema #10).</em>
+  <br><em>Figura 127. Ausencia de búsqueda y filtros en listas de conductores, rutas y vinculación de padre (Problema #10).</em>
 </p>
 
 ---
@@ -8727,7 +8705,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Texto pequeño y bajo contraste](imagenes/11_texto_pequeno.png)
 
-*Figura 139. Texto pequeño y bajo contraste.*
+*Figura 128. Texto pequeño y bajo contraste.*
 
 ---
 
@@ -8740,7 +8718,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Vista Padre sin contacto ni ETA](imagenes/12_padre_sin_contacto_eta.png)
 
-*Figura 140. Vista Padre sin contacto ni ETA.*
+*Figura 129. Vista Padre sin contacto ni ETA.*
 
 ---
 
@@ -8753,7 +8731,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Título y botón inconsistentes](imagenes/13_registrar_padre_titulo_boton.png)
 
-*Figura 141. Título y botón inconsistentes.*
+*Figura 130. Título y botón inconsistentes.*
 
 ---
 
@@ -8768,7 +8746,7 @@ Los errores se puntúan con la siguiente escala de severidad:
   <img src="imagenes/14a_mayusculas_padres.png" alt="Mayúsculas inconsistentes (padres)" width="320">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="imagenes/14b_mayusculas_licencia.png" alt="Mayúsculas inconsistentes (licencia)" width="320">
-  <br><em>Figura 142. Mayúsculas inconsistentes en datos de muestra de padres y licencias (Problema #14).</em>
+  <br><em>Figura 131. Mayúsculas inconsistentes en datos de muestra de padres y licencias (Problema #14).</em>
 </p>
 
 ---
@@ -8782,7 +8760,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Color verde vs. azul de marca](imagenes/15_color_verde_vs_azul.png)
 
-*Figura 143. Color verde vs. azul de marca.*
+*Figura 132. Color verde vs. azul de marca.*
 
 ---
 
@@ -8795,7 +8773,7 @@ Los errores se puntúan con la siguiente escala de severidad:
 
 ![Seleccionado en el mapa y barra de escala](imagenes/16_seleccionado_y_escala.png)
 
-*Figura 144. Seleccionado en el mapa y barra de escala.*
+*Figura 133. Seleccionado en el mapa y barra de escala.*
 
 ---
 
@@ -8887,7 +8865,7 @@ Los errores identificados son puntuados tomando en cuenta la escala de severidad
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/heuristics-flutter/01-login-sin-crear-cuenta.png" alt="Problema 1 - Login sin opción de crear cuenta" width="700">
-  <br><em>Figura 145. Pantalla de inicio de sesión en Flutter sin acceso directo para el registro de nuevos usuarios.</em>
+  <br><em>Figura 134. Pantalla de inicio de sesión en Flutter sin acceso directo para el registro de nuevos usuarios.</em>
 </p>
 
 - **Problema:**  
@@ -8909,7 +8887,7 @@ Los errores identificados son puntuados tomando en cuenta la escala de severidad
   <br>
   <img src="resources/assets/images/chapter-4/heuristics-flutter/02c-perfil-bottom-nav.png" alt="Problema 2 - Perfil" width="380">
   <img src="resources/assets/images/chapter-4/heuristics-flutter/02d-turno-bottom-nav.png" alt="Problema 2 - Recorrido Conductor" width="380">
-  <br><em>Figura 146. Barra de navegación inferior con excesiva dispersión horizontal entre ítems en las vistas de Seguimiento, Alertas, Perfil y Recorrido.</em>
+  <br><em>Figura 135. Barra de navegación inferior con excesiva dispersión horizontal entre ítems en las vistas de Seguimiento, Alertas, Perfil y Recorrido.</em>
 </p>
 
 - **Problema:**  
@@ -8927,7 +8905,7 @@ Los errores identificados son puntuados tomando en cuenta la escala de severidad
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/heuristics-flutter/03-turno-botones-con-subio.png" alt="Problema 3 - Botones en tarjetas con estado Subió" width="700">
-  <br><em>Figura 147. Persistencia innecesaria de botones de acción en tarjetas de estudiantes cuyo abordaje ya fue registrado.</em>
+  <br><em>Figura 136. Persistencia innecesaria de botones de acción en tarjetas de estudiantes cuyo abordaje ya fue registrado.</em>
 </p>
 
 - **Problema:**  
@@ -9045,7 +9023,7 @@ A continuación, se presentan las capturas directas del emulador Pixel 7 (Androi
   <img src="imagenes/heuristic_es_02_forgot_password.png" alt="Modal de restablecimiento de contraseña en español" width="220">
   &nbsp;&nbsp;
   <img src="imagenes/heuristic_en_02_forgot_password.png" alt="Modal de restablecimiento de contraseña en inglés" width="220">
-  <br><em>Figura 148. Evidencia visual bilingüe (es-PE / en-US): pantalla de inicio de sesión y diálogo modal de restablecimiento de contraseña (Hallazgo #2).</em>
+  <br><em>Figura 137. Evidencia visual bilingüe (es-PE / en-US): pantalla de inicio de sesión y diálogo modal de restablecimiento de contraseña (Hallazgo #2).</em>
 </p>
 
 ###### 2. Registro con Términos y Condiciones (Hallazgos #1 y #3 - Severidades 4 y 3)
@@ -9058,7 +9036,7 @@ A continuación, se presentan las capturas directas del emulador Pixel 7 (Androi
   <img src="imagenes/heuristic_es_04_terms_dialog.png" alt="Modal de términos y condiciones en español" width="220">
   &nbsp;&nbsp;
   <img src="imagenes/heuristic_en_04_terms_dialog.png" alt="Modal de términos y condiciones en inglés" width="220">
-  <br><em>Figura 149. Evidencia visual bilingüe (es-PE / en-US): registro con aceptación de términos y condiciones y diálogo modal legal (Hallazgos #1 y #3).</em>
+  <br><em>Figura 138. Evidencia visual bilingüe (es-PE / en-US): registro con aceptación de términos y condiciones y diálogo modal legal (Hallazgos #1 y #3).</em>
 </p>
 
 ###### 3. Pantalla de Perfil de Usuario y Cierre de Sesión Protegido (Hallazgos #4 y #15 - Severidades 3 y 1)
@@ -9071,14 +9049,14 @@ Desde la vista interna de **Mi Perfil**, el usuario consulta su identidad, rol i
   <img src="imagenes/heuristic_es_06_profile_screen.png" alt="Vista interna ProfileScreen" width="320">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="imagenes/heuristic_es_07_profile_signout_dialog.png" alt="Diálogo modal de confirmación de salida" width="320">
-  <br><em>Figura 150. Vista interna de Perfil (ProfileScreen) con datos de usuario, guía interactiva y diálogo modal de confirmación de cierre de sesión (Hallazgos #4 y #15).</em>
+  <br><em>Figura 139. Vista interna de Perfil (ProfileScreen) con datos de usuario, guía interactiva y diálogo modal de confirmación de cierre de sesión (Hallazgos #4 y #15).</em>
 </p>
 
 ###### 4. Indicador Visual de Señal GPS Desactualizada (Hallazgo #8 - Severidad 2)
 
 <p align="center">
   <img src="imagenes/heuristic_es_08_stale_gps_alert.jpg" alt="Banner de ubicación GPS desactualizada en Android Native" width="300">
-  <br><em>Figura 151. Evidencia en dispositivo físico de la subsanación del Hallazgo #8: alerta visual roja ante señal GPS desactualizada por pérdida de cobertura móvil del conductor.</em>
+  <br><em>Figura 140. Evidencia en dispositivo físico de la subsanación del Hallazgo #8: alerta visual roja ante señal GPS desactualizada por pérdida de cobertura móvil del conductor.</em>
 </p>
 
 
@@ -9120,7 +9098,7 @@ El video de **App Validation** documenta las sesiones de validación formal de u
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/video-app-validation.png" alt="Miniatura Video App Validation" width="700">
-  <br><em>Figura 152. Validación de la aplicación móvil de seguimiento en tiempo real con padres de familia y conductores escolares.</em>
+  <br><em>Figura 141. Validación de la aplicación móvil de seguimiento en tiempo real con padres de familia y conductores escolares.</em>
 </p>
 
 ### Video About the product
@@ -9134,7 +9112,7 @@ El video **About the Product** expone la visión integral de RouteGuard, su prop
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/video-about-product.png" alt="Miniatura Video About the Product" width="700">
-  <br><em>Figura 153. Demostración funcional y propuesta de valor de la plataforma RouteGuard.</em>
+  <br><em>Figura 142. Demostración funcional y propuesta de valor de la plataforma RouteGuard.</em>
 </p>
 
 ### Video About the team
@@ -9148,7 +9126,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 <p align="center">
   <img src="resources/assets/images/chapter-4/video-about-team.png" alt="Miniatura Video About the Team" width="700">
-  <br><em>Figura 154. Presentación del equipo RouteGolem, marco de trabajo ágil y aprendizajes de ingeniería.</em>
+  <br><em>Figura 143. Presentación del equipo RouteGolem, marco de trabajo ágil y aprendizajes de ingeniería.</em>
 </p>
 
 
