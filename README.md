@@ -299,7 +299,7 @@ TB2:
     - [Segmento 2: Padres de Familia](#segmento-2-padres-de-familia)
 - [Capítulo II: Requirements Development and Software Solution Design](#capítulo-ii-requirements-development-and-software-solution-design)
   - [2.1. Competidores](#21-competidores)
-      - [2.1.1 Análisis Competitivo](#211-análisis-competitivo)
+    - [2.1.1. Análisis Competitivo](#211-análisis-competitivo)
     - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
       - [Enfoque en la especialización del problema](#enfoque-en-la-especialización-del-problema)
       - [Estrategia de digitalización del sector no estructurado](#estrategia-de-digitalización-del-sector-no-estructurado)
@@ -414,6 +414,7 @@ TB2:
       - [3.1.2.1. Organization Systems](#3121-organization-systems)
         - [A. Estructuras de Organización Visual del Contenido](#a-estructuras-de-organización-visual-del-contenido)
         - [B. Esquemas de Categorización del Contenido](#b-esquemas-de-categorización-del-contenido)
+      - [3.1.2.2. Labelling Systems](#3122-labelling-systems)
       - [3.1.2.3. SEO Tags and Meta Tags](#3123-seo-tags-and-meta-tags)
       - [Landing Page (sitio estático)](#landing-page-sitio-estático)
       - [Web Application](#web-application)
@@ -638,39 +639,63 @@ Tal como se evidencia en la **Tabla 2**, el equipo ha logrado aplicar nuevos apr
 
 ## Objetivos SMART
 
-Para garantizar el desarrollo ordenado y exitoso del ecosistema RouteGuard a lo largo del ciclo académico, el equipo ha establecido los siguientes objetivos bajo los criterios SMART:
+Con el propósito de proyectar un crecimiento profesional continuo tras culminar la carrera de Ingeniería de Software, cada integrante del equipo ha formulado un plan con dos objetivos **SMART** (*Specific, Measurable, Attainable, Relevant, Time-bound*) orientados a su desarrollo profesional después de la graduación:
 
-**Objetivo 1: Validación de Experiencia de Usuario (UX) y Requisitos**
-- Validar la propuesta de valor y las hipótesis establecidas en el *Lean UX* realizando 8 entrevistas a profundidad (4 a conductores y 4 a padres de familia) para elaborar el 100% de los artefactos de Needfinding y el *Product Backlog* antes de la Semana 4 del ciclo académico.
-  - **S (Específico):** Validar propuesta de valor y elaborar artefactos UX.
-  - **M (Medible):** 8 entrevistas exactas y 100% de artefactos completados.
-  - **A (Alcanzable):** Viable dividiendo 2 entrevistas por cada uno de los 4 integrantes.
-  - **R (Relevante):** Fundamental para definir la arquitectura y el diseño del software.
-  - **T (Tiempo):** Antes de la Semana 4 (Hito AV1).
+### De la Cruz De los Santos, Mathias Marcelo
+- **Objetivo 1 (Arquitectura Cloud y DevOps):** Obtener la certificación *AWS Certified Solutions Architect – Associate* o *Microsoft Certified: Azure Solutions Architect Expert* y liderar el diseño de al menos dos arquitecturas cloud escalables en entornos productivos dentro de los primeros **12 meses** posteriores a mi graduación.
+  - **S (Específico):** Certificarme en arquitectura cloud y diseñar arquitecturas productivas escalables.
+  - **M (Medible):** 1 certificación oficial aprobada y 2 arquitecturas desplegadas en producción.
+  - **A (Alcanzable):** Viable combinando experiencia práctica con preparación de 4 horas semanales.
+  - **R (Relevante):** Consolida mi perfil en infraestructura en la nube y sistemas distribuidos.
+  - **T (Tiempo):** Dentro de los 12 meses posteriores a la graduación.
+- **Objetivo 2 (Especialización en Sistemas Geoespaciales y Móviles):** Desarrollar y publicar al menos un paquete o librería open-source orientada a telemetría y mapas en Flutter/Kotlin, alcanzando 100 descargas o estrellas en GitHub durante los primeros **18 meses** tras egresar.
+  - **S:** Publicar una librería open-source de telemetría y mapas móviles.
+  - **M:** 1 repositorio publicado con documentación y al menos 100 descargas o estrellas.
+  - **A:** Factible partiendo de la experiencia adquirida en el ecosistema móvil de RouteGuard.
+  - **R:** Fortalece mi portafolio técnico en movilidad y geoposicionamiento.
+  - **T:** Dentro de los 18 meses posteriores a la graduación.
 
-**Objetivo 2: Arquitectura de Software y Despliegue Inicial (Backend)**
-- Diseñar, programar y desplegar en la nube la arquitectura base de la plataforma, completando el Landing Page y los endpoints RESTful fundamentales del *Identity & Access Management Bounded Context*, cumpliendo la totalidad de los Story Points asignados al Sprint 1 para la Semana 7.
-  - **S:** Despliegue del Landing Page y endpoints de IAM.
-  - **M:** Cumplimiento del 100% de los Story Points del Sprint 1.
-  - **A:** Realizable utilizando frameworks modernos y CI/CD.
-  - **R:** Construye los cimientos para que las aplicaciones móviles puedan conectarse.
-  - **T:** Para la Semana 7 (Hito TB1).
+### Francia Torres, Jhony Manuel
+- **Objetivo 1 (Ingeniería de Calidad y Automatización):** Implementar frameworks completos de pruebas automatizadas (unitarias, integración y E2E) con cobertura mínima del 80 % en al menos tres proyectos empresariales durante mi primer **año** como ingeniero titulado.
+  - **S:** Estandarizar e implementar suites automatizadas de pruebas en proyectos reales.
+  - **M:** Cobertura ≥ 80 % en 3 proyectos productivos.
+  - **A:** Alcanzable aplicando prácticas de QA continuo y xUnit/Flutter Test.
+  - **R:** Asegura entregas confiables y eleva la calidad del software en equipos ágiles.
+  - **T:** En el primer año posterior a la graduación.
+- **Objetivo 2 (Especialización en Fintech y Pagos Digitales):** Completar una especialización en arquitectura de pagos digitales, seguridad PCI-DSS e internacionalización de plataformas SaaS, aplicando dichos estándares en un producto comercial en los primeros **18 meses** tras egresar.
+  - **S:** Especializarme en pasarelas de pago seguras y estándares PCI-DSS/i18n.
+  - **M:** 1 programa de especialización culminado y 1 implementación productiva auditada.
+  - **A:** Realizable sobre la base técnica adquirida con Stripe SDK y localización en .NET.
+  - **R:** Posiciona mi perfil en un sector de alta demanda como Fintech y SaaS.
+  - **T:** Dentro de los 18 meses posteriores a la graduación.
 
-**Objetivo 3: Implementación Nativa de Geolocalización (App Conductores)**
-- Desarrollar la aplicación móvil nativa (Android) para el segmento de transportistas, integrando con éxito los servicios críticos de geolocalización en segundo plano (*Background GPS*) y el modo *offline* para la sincronización de bitácoras, culminando las pruebas de integración para la Semana 11.
-  - **S:** Desarrollo de app nativa con GPS en *background* y soporte *offline*.
-  - **M:** Lograr la sincronización de la bitácora sin pérdida de datos en pruebas.
-  - **A:** Factible enfocando a 2 desarrolladores del equipo en la tecnología nativa.
-  - **R:** Resuelve el mayor "punto de dolor" del conductor: evitar distracciones al volante.
-  - **T:** Para la Semana 11 (Hito TB2).
+### Pareja Calloapaza, Marcelo Fausto
+- **Objetivo 1 (Liderazgo Técnico en Arquitectura DDD y Full-Stack):** Desempeñarme como *Tech Lead* o *Senior Full-Stack Engineer* dirigiendo la transición hacia microservicios basados en *Domain-Driven Design* (DDD) y mensajería asíncrona en al menos un producto en producción dentro de los **24 meses** posteriores a mi graduación.
+  - **S:** Liderar técnicamente la arquitectura DDD y mensajería asíncrona de un producto real.
+  - **M:** 1 sistema productivo migrado o diseñado bajo DDD con métricas de disponibilidad ≥ 99.5 %.
+  - **A:** Alcanzable consolidando mi experiencia en .NET, Kotlin, Flutter y Cloud.
+  - **R:** Alinea mi trayectoria con roles de arquitectura y liderazgo de ingeniería.
+  - **T:** Dentro de los 24 meses posteriores a la graduación.
+- **Objetivo 2 (Automatización CI/CD y Entrega Móvil):** Estandarizar pipelines completos de integración y despliegue continuo (CI/CD) para aplicaciones nativas y multiplataforma en mi entorno laboral, reduciendo el tiempo de liberación de versiones en al menos un 40 % durante mis primeros **12 meses** de ejercicio profesional.
+  - **S:** Diseñar e implantar pipelines CI/CD móviles automatizados.
+  - **M:** Reducción ≥ 40 % en el tiempo de despliegue frente al proceso manual previo.
+  - **A:** Factible aplicando GitHub Actions y distribución automatizada de compilaciones.
+  - **R:** Optimiza la productividad y confiabilidad de los equipos móviles.
+  - **T:** Dentro de los 12 meses posteriores a la graduación.
 
-**Objetivo 4: Ecosistema Cross-Platform y Notificaciones (App Padres)**
-- Desplegar la aplicación *cross-platform* para padres de familia, logrando una comunicación *end-to-end* que procese las coordenadas del conductor y dispare alertas de *Geofencing* y notificaciones *Push* en el dispositivo del padre con una latencia menor a 5 segundos, garantizando un flujo operativo completo para la sustentación final en la Semana 15.
-  - **S:** Integración de notificaciones Push y Geofencing en app cross-platform.
-  - **M:** Latencia menor a 5 segundos desde el envío hasta la alerta.
-  - **A:** Lograble utilizando servicios como Firebase Cloud Messaging.
-  - **R:** Materializa el valor principal del producto: la paz mental de los padres.
-  - **T:** Para la Semana 15 (Trabajo Final - TF).
+### Ramirez Ruíz, Nickolas
+- **Objetivo 1 (Especialización en UX Engineering y Accesibilidad):** Obtener una certificación profesional en diseño UX/accesibilidad digital (como *Google UX Design* o certificación W3C WCAG) y liderar auditorías heurísticas con métricas de usabilidad (SUS ≥ 85) en al menos dos aplicaciones durante los **12 meses** siguientes a mi graduación.
+  - **S:** Certificarme en UX/accesibilidad y ejecutar auditorías de usabilidad medibles.
+  - **M:** 1 certificación obtenida y 2 aplicaciones evaluadas con SUS ≥ 85.
+  - **A:** Realizable combinando mi experiencia en Figma y pruebas de usabilidad.
+  - **R:** Diferencia mi perfil integrando ingeniería de software con experiencia de usuario.
+  - **T:** Dentro de los 12 meses posteriores a la graduación.
+- **Objetivo 2 (Desarrollo Móvil Multiplataforma):** Consolidar mi especialización en desarrollo móvil con Flutter y servicios Firebase publicando al menos dos aplicaciones funcionales en Google Play Store o App Store dentro de los **18 meses** posteriores a egresar.
+  - **S:** Publicar aplicaciones móviles multiplataforma en tiendas oficiales.
+  - **M:** Al menos 2 aplicaciones publicadas y activas en producción.
+  - **A:** Viable aprovechando la base construida en Flutter y Firebase App Distribution.
+  - **R:** Impulsa mi crecimiento profesional en el ecosistema de desarrollo móvil.
+  - **T:** Dentro de los 18 meses posteriores a la graduación.
 
 <div style="page-break-after: always;"></div>
 
@@ -943,7 +968,7 @@ Para el ecosistema de RouteGuard, hemos identificado dos segmentos de usuarios c
 
 ## 2.1. Competidores
 
-#### 2.1.1 Análisis Competitivo
+### 2.1.1. Análisis Competitivo
 
 **¿Por qué llevar a cabo el análisis?**
 
@@ -955,10 +980,18 @@ Este análisis nos permite conocer las características, ventajas y limitaciones
     <tr style="background-color: #003366; color: white;">
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Categoría</th>
       <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">Subcategoría</th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>Figura 5: RouteGuard</strong> <img src="./resources/assets/images/RouteGuard.png" alt="RouteGuard"></th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>Figura 6: OnTrack School</strong> <img src="./resources/assets/images/OnTrackSchool.png" alt="OnTrack School"></th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>Figura 7: SafeRoute Parent</strong> <img src="./resources/assets/images/SafeRouteParent.png" alt="SafeRoute Parent"></th>
-      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>Figura 8: BusRight</strong> <img src="./resources/assets/images/BusRight.png" alt="BusRight"></th>
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>RouteGuard</strong> <img src="./resources/assets/images/RouteGuard.png" alt="RouteGuard"></th>
+
+*Figura 5. RouteGuard.*
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>OnTrack School</strong> <img src="./resources/assets/images/OnTrackSchool.png" alt="OnTrack School"></th>
+
+*Figura 6. OnTrack School.*
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>SafeRoute Parent</strong> <img src="./resources/assets/images/SafeRouteParent.png" alt="SafeRoute Parent"></th>
+
+*Figura 7. SafeRoute Parent.*
+      <th style="padding: 10px; border: 1px solid #ddd; text-align: left;"><strong>BusRight</strong> <img src="./resources/assets/images/BusRight.png" alt="BusRight"></th>
+
+*Figura 8. BusRight.*
     </tr>
   </thead>
   <tbody>
@@ -5207,7 +5240,16 @@ En RouteGuard, la organización de la información se diseñó para reducir la s
 
 
 
-**Criterios.** (1) Máximo dos palabras por etiqueta. (2) Sustantivos para secciones y verbos en infinitivo/imperativo para acciones. (3) Vocabulario tomado del **Ubiquitous Language** (sección 2.3.6): *Viaje, Ruta, Abordaje, Alerta, Grupo*, para que lo que ve el usuario coincida con lo que dice el negocio. (4) Una etiqueta = un concepto, sin sinónimos entre pantallas. (5) Español latinoamericano (`es_419`) con equivalente en inglés (`en_US`), que es el idioma por defecto exigido para la interfaz.
+#### 3.1.2.2. Labelling Systems
+
+El sistema de etiquetado (*Labelling System*) en RouteGuard ha sido construido bajo la premisa de "claridad sobre creatividad", respaldada por las heurísticas de usabilidad de Nielsen (1994). Estas dictan que el sistema debe hablar el lenguaje del usuario con palabras, frases y conceptos familiares. Hemos evitado rigurosamente el uso de jerga técnica (como "Tracking Log" o "Geospatial Data"), optando por términos que reflejen el *Ubiquitous Language* del dominio del transporte escolar.
+
+Las convenciones de etiquetado adoptadas son:
+- **Etiquetas de Navegación:** "Personas", "Rutas", "En vivo", "Planes", "Viaje", "Seguimiento" y "Alertas".
+- **Botones de Acción (Call-to-Action):** Verbos imperativos o directos de máximo dos palabras para evitar ambigüedades, tales como "Iniciar Ruta", "Subió", "No asistió" o "Reportar Incidencia".
+- **Etiquetas de Estado del Sistema:** Descripciones cortas y escaneables como "En Camino", "A Bordo", "Ausente", "Retrasado" o "Finalizado".
+
+**Criterios.** (1) Máximo dos palabras por etiqueta. (2) Sustantivos para secciones y verbos en infinitivo/imperativo para acciones. (3) Vocabulario tomado del **Ubiquitous Language** (sección 2.3.6): *Viaje, Ruta, Abordaje, Alerta, Grupo*, para que lo que ve el usuario coincida con lo que dice el negocio. (4) Una etiqueta = un concepto, sin sinónimos entre pantallas. (5) Soporte bilingüe en inglés (`en_US`, idioma por defecto) y español latinoamericano (`es_419`) en el Landing Page, las aplicaciones móviles y los servicios web.
 
 <p><strong>Tabla 28.</strong> <em>Etiquetas de Navegación e Interfaz por Idioma (es_419 / en_US)</em></p>
 
@@ -5215,7 +5257,7 @@ En RouteGuard, la organización de la información se diseñó para reducir la s
 |---|---|---|---|
 | Navegación del Landing | Problema | Problem | Por qué existe RouteGuard |
 | | Solución | Solution | Qué propone el producto |
-| | Funciones *(hoy figura como "Features")* | Features | Capacidades concretas |
+| | Funciones | Features | Capacidades concretas |
 | | Planes | Plans | Costos y suscripción |
 | | Producto | Product | Capturas de la app |
 | | Equipo | Team | Quién lo construye |
@@ -5229,9 +5271,11 @@ En RouteGuard, la organización de la información se diseñó para reducir la s
 | | Alertas | Alerts | Llegada, retraso |
 | Acción global | Salir | Sign out | Cerrar sesión |
 
-> **Hallazgo a corregir.** El Landing es 100 % en español pero conserva la etiqueta en inglés **"Features"** y el `aria-label="Toggle dark mode"` del botón de tema. Para ser coherente con la regla de *una etiqueta = un idioma* conviene pasar a "Funciones" y exponer ambos textos desde una tabla i18n.
+> **Consistencia multilingüe (i18n).** Todas las etiquetas del Landing Page, las aplicaciones móviles (Android Native, Flutter e iOS) y la API REST se gestionan mediante diccionarios de localización en `en_US` y `es_419`, garantizando la regla de *una etiqueta = un concepto* en ambos idiomas sin mezclar términos entre vistas.
 
 #### 3.1.2.3. SEO Tags and Meta Tags
+
+Para asegurar la visibilidad y el posicionamiento orgánico del modelo de negocio, RouteGuard implementa una estrategia de metadatos tanto en la Landing Page estática como en las tiendas de aplicaciones, basándose en las mejores prácticas de optimización de motores de búsqueda (Enge, Spencer, & Stricchiola, 2015).
 
 #### Landing Page (sitio estático)
 
@@ -5291,6 +5335,7 @@ No aplica: el proyecto no contempla una Web Application (ver alcance al inicio d
 
 #### 3.1.2.4. Searching Systems
 
+El sistema de búsqueda de RouteGuard está diseñado de manera asimétrica, adaptándose a la profundidad de información que cada rol necesita manejar. Dado que los padres interactúan con un volumen de datos reducido, la aplicación prioriza el escaneo visual directo. Por otro lado, para los Administradores de Flota, que deben gestionar decenas de alumnos y vehículos, el *Searching System* es fundamental para una toma de decisiones gerencial rápida (Rosenfeld et al., 2015).
 
 **Landing Page — sin buscador (decisión justificada).** Es una página única con siete secciones y navegación por anclas; con ese volumen de información un buscador agrega ruido en lugar de ayudar. La necesidad de "encontrar algo" se resuelve con la barra de navegación fija.
 
@@ -5329,6 +5374,12 @@ No aplica: el proyecto no contempla una Web Application (ver alcance al inicio d
 
 #### 3.1.2.5. Navigation Systems
 
+El sistema de navegación establece las vías por las cuales los usuarios exploran y consumen los servicios de RouteGuard. Se ha priorizado la ergonomía y la prevención de errores, asegurando que los usuarios (especialmente los conductores al volante) tengan acceso inmediato a las funciones principales y cuenten siempre con una ruta de salida segura (Nielsen, 1994).
+
+Los patrones de navegación integrados son:
+- **Bottom Navigation Bar (Móvil):** Navegación global posicionada en la parte inferior de la pantalla (según *Material Design*), permitiendo el acceso directo a las vistas principales de cada rol (*Personas/Rutas/En vivo/Planes*, *Viaje/Alertas* y *Seguimiento/Alertas*, además de *Perfil*) con una sola mano.
+- **Sticky Header (Landing Page):** Navegación persistente superior que guía a los visitantes por el recorrido de conversión (*Problema*, *Solución*, *Funciones*, *Planes*, *Producto*, *Equipo*) sin importar cuánto se desplacen hacia abajo.
+- **Botones de Retorno y Limpieza de Pila:** Flechas de retroceso evidentes en flujos profundos de la aplicación móvil y limpieza de la pila de navegación al cerrar sesión para impedir el retorno a pantallas protegidas.
 
 La navegación de RouteGuard está pensada para que cada usuario llegue rápido a lo que necesita, sin pasos innecesarios. En el sitio web de presentación (Landing Page) el visitante recorre la propuesta de valor en orden: primero el problema, luego la solución, las funciones, los planes, el producto y el equipo. Una barra superior fija, visible durante todo el recorrido, permite saltar directamente a cada sección, y el desplazamiento entre ellas es suave. Los botones de llamada a la acción, ubicados al inicio y al cierre de la página, guían al visitante hacia el contacto o la prueba del producto. Además, el sitio ofrece un conmutador de tema claro/oscuro que recuerda la preferencia del usuario.
 
