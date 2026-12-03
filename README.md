@@ -7889,7 +7889,12 @@ Durante el Sprint 3, los cuatro integrantes del equipo RouteGolem consolidaron l
     *   Durante la puesta en marcha de los flujos de trabajo en GitHub Actions se presentaron incidencias de permisos de ejecución en el script `gradlew` sobre corredores Linux y de nomenclatura del parámetro `appId` en la acción de Firebase App Distribution, las cuales fueron diagnosticadas y resueltas en equipo hasta lograr ejecuciones exitosas en ambos repositorios.
     *   La unificación de cadenas y estados en modo offline requirió alinear las claves de recursos XML en Kotlin (`StringsXmlParityTest`) con los mapas de localización reactiva en Dart (`localization_test.dart`) para evitar textos sin traducir ante cambios de rol o de idioma en tiempo real.
 *   **Cierre del Ciclo de Desarrollo:**
-    *   Con ambas aplicaciones desplegadas en Firebase App Distribution, el backend RESTful operativo en Render + PostgreSQL en Aiven y las suites automatizadas verificadas (**26** pruebas en Backend .NET, **27** en Android Native y **53** en Flutter), el equipo deja establecida una base reproducible y verificable para el cierre del proyecto.
+    *   Con ambas aplicaciones desplegadas en Firebase App Distribution, el backend RESTful operativo en Render + PostgreSQL en Aiven y las suites automatizadas verificadas (**26** pruebas en Backend .NET, **27** en Android Native y **56** en Flutter), el equipo deja establecida una base reproducible y verificable para el cierre del proyecto.
+
+<p align="center">
+  <img src="resources/assets/images/team/github-insights-tb2-pulse.png" alt="GitHub Insights Pulse TB2 (Nov 2 - Dic 2, 2026)" width="850">
+  <br><em>Evidencia de actividad en GitHub Insights (Pulse — 2 de noviembre al 2 de diciembre de 2026): 4 autores, 43 commits (excluyendo merges), 94 archivos modificados, 2,035 líneas agregadas y 167 eliminadas.</em>
+</p>
 
 ---
 
