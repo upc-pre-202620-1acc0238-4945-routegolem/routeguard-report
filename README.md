@@ -505,6 +505,7 @@ AV2:
     - [Videos de Entrega Oficiales](#videos-de-entrega-oficiales)
     - [Video App Validation](#video-app-validation)
     - [Video About the product](#video-about-the-product)
+    - [Video About the product (One-Drive)](#https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
     - [Video About the team](#video-about-the-team)
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
