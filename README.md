@@ -549,7 +549,6 @@ TB2:
     - [Videos de Entrega Oficiales](#videos-de-entrega-oficiales)
     - [Video App Validation](#video-app-validation)
     - [Video About the product](#video-about-the-product)
-    - [Video About the product (One-Drive)](#https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
     - [Video About the team](#video-about-the-team)
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
@@ -9124,7 +9123,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 -   **Participantes:**
   -   **Todo el equipo:** Exposición de la dinámica de trabajo colaborativo, distribución de responsabilidades en la matriz LACX y aprendizajes técnicos en arquitectura limpia.
 -   **Enlace de YouTube:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk)
--   **Enlace de One Drive:**
+-   **Enlace de One Drive:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCn-GtaKAPCQLwwkixA2vRrARLq8pK-aAnwi4rAENhCtZ4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hgKFk0](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCn-GtaKAPCQLwwkixA2vRrARLq8pK-aAnwi4rAENhCtZ4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hgKFk0)
 -   **Duración:** 04:17 minutos.
 
 <p align="center">
@@ -9229,7 +9228,7 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 - **Video App Validation (Parte 1 — Padres de Familia):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
 - **Video App Validation (Parte 2 — Conductores Escolares):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
 - **Video About the Product:** [https://youtu.be/TLBV2ne3YK0](https://youtu.be/TLBV2ne3YK0) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-- **Video About the Team:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk)
+- **Video About the Team:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCn-GtaKAPCQLwwkixA2vRrARLq8pK-aAnwi4rAENhCtZ4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hgKFk0](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCn-GtaKAPCQLwwkixA2vRrARLq8pK-aAnwi4rAENhCtZ4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hgKFk0)
 
 ## Anexo B: Instrumento Estandarizado de Evaluación de Usabilidad (SUS y SEQ)
 
