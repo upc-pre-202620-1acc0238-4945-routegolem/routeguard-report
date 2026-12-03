@@ -245,6 +245,12 @@ Como se detalla en la **Tabla 1**, a continuación se presentan las versiones de
       <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
       <td style="padding: 10px; border: 1px solid #ddd;">Subsanación integral de observaciones de AV2 y auditoría completa del Sprint 3 para la entrega final TB2: carátula oficial de TB2, conciliación cronológica hasta el 30/11/2026, trazabilidad exacta de códigos US y Story Points en Sprint 2 (38/43 SP) y Sprint 3 (58 SP, 18 US del Product Backlog), unificación de conteos de pruebas (26 .NET, 27 Native, 53 Flutter), transparencia de métricas SUS/SEQ/TCR, evidencias vivas de Render + Aiven, sustitución de DOIs verificados en Crossref y renumeración correlativa de figuras y tablas.</td>
     </tr>
+    <tr>
+      <td style="padding: 10px; border: 1px solid #ddd;"><strong>4.0</strong></td>
+      <td style="padding: 10px; border: 1px solid #ddd;">1/12/2026</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Marcelo Pareja</td>
+      <td style="padding: 10px; border: 1px solid #ddd;">Segunda parte de la subsanación integral de observaciones de AV2 y auditoría completa del Sprint 3 para la entrega final TB2: Revisión final de todo el documento e inclusión de vinculos en One Drive de los videos faltantes, reasignación de numeros a Figuras y Tablas.</td>
+    </tr>
   </tbody>
 </table>
 <p style="margin-top: 10px;"><em>Nota: Historial detallado de las modificaciones realizadas en el informe. Corte del Hito AV2: 13/11/2026. Corte de cierre Hito TB2 y correcciones AV2: 30/11/2026.</em></p>
@@ -9088,10 +9094,12 @@ El video de **App Validation** documenta las sesiones de validación formal de u
 
 -   **Parte 1:**
   -   **Enlace de YouTube:** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
+  -   **Enlace de OneDrive** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCB0wPDBLQYSIXUU1td5K6HAZOO_4hxf2OjjXn5ecAfE2k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9j7Ydv](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCB0wPDBLQYSIXUU1td5K6HAZOO_4hxf2OjjXn5ecAfE2k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9j7Ydv)
   -   **Participantes y Moderadores:** Marcelo Pareja Calloapaza, Nickolas Ramirez Ruíz, Mathias De la Cruz De los Santos, Jhony Manuel Francia Torres.
   -   **Contenido:** Sesiones sincrónicas de prueba guiada, navegación interactiva y validación de flujos de negocio en las aplicaciones de RouteGuard con usuarios finales.
 -   **Parte 2:**
   -   **Enlace de YouTube:** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
+  -   **Enlace de OneDrive** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQDPlunjwnjyRqc4xZCq3WFCAWEw-qMFt44j7jf434cT1wQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=he5Ki4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQDPlunjwnjyRqc4xZCq3WFCAWEw-qMFt44j7jf434cT1wQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=he5Ki4)
   -   **Participantes y Moderadores:** Marcelo Pareja Calloapaza, Nickolas Ramirez Ruíz, Mathias De la Cruz De los Santos, Jhony Manuel Francia Torres.
   -   **Contenido:** Continuación de las pruebas de usabilidad, evaluación de tareas críticas, gestión de alertas y resiliencia del sistema ante contingencias operativas.
 
@@ -9224,8 +9232,8 @@ El video **About the Team** presenta al equipo de ingeniería RouteGolem, detall
 
 ## Anexo A: Videos de Exposiciones y Validación (Hito AV2)
 
-- **Video App Validation (Parte 1 — Padres de Familia):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis)
-- **Video App Validation (Parte 2 — Conductores Escolares):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI)
+- **Video App Validation (Parte 1 — Padres de Familia):** [https://youtu.be/HkJ7oVC4pis](https://youtu.be/HkJ7oVC4pis) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCB0wPDBLQYSIXUU1td5K6HAZOO_4hxf2OjjXn5ecAfE2k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9j7Ydv](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCB0wPDBLQYSIXUU1td5K6HAZOO_4hxf2OjjXn5ecAfE2k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9j7Ydv)
+- **Video App Validation (Parte 2 — Conductores Escolares):** [https://youtu.be/C8YxwnOsweI](https://youtu.be/C8YxwnOsweI) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQDPlunjwnjyRqc4xZCq3WFCAWEw-qMFt44j7jf434cT1wQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=he5Ki4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQDPlunjwnjyRqc4xZCq3WFCAWEw-qMFt44j7jf434cT1wQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=he5Ki4)
 - **Video About the Product:** [https://youtu.be/TLBV2ne3YK0](https://youtu.be/TLBV2ne3YK0) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417329_upc_edu_pe/IQDkiZbeQtciR7WDTnwjY2iVASO-o82AQNN9SKxOEi3neFc?e=NpvQXi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - **Video About the Team:** [https://youtu.be/-bGLxhTjbsk](https://youtu.be/-bGLxhTjbsk) - [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCn-GtaKAPCQLwwkixA2vRrARLq8pK-aAnwi4rAENhCtZ4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hgKFk0](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411627_upc_edu_pe/IQCn-GtaKAPCQLwwkixA2vRrARLq8pK-aAnwi4rAENhCtZ4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hgKFk0)
 
